@@ -1,5 +1,5 @@
 import { motion } from "framer-motion"
-import { useRef, useState } from 'react';
+import { useRef, useState, type FormEvent } from 'react';
 import emailjs from '@emailjs/browser';
 
 export const Contact = () => {
@@ -8,11 +8,13 @@ export const Contact = () => {
     const serviceId = import.meta.env.VITE_SERVICE_ID;
     const templateId = import.meta.env.VITE_TEMPLATE_ID;
 
-    const form = useRef(null);
+    const form = useRef<HTMLFormElement | null>(null);
     const [isSubmitted, setIsSubmitted] = useState(false);
 
-    const sendEmail = (e) => {
+    const sendEmail = (e: FormEvent<HTMLFormElement>) => {
         e.preventDefault();
+
+        if (!form.current) return;
 
         emailjs
             .sendForm(serviceId, templateId, form.current, {
@@ -22,7 +24,7 @@ export const Contact = () => {
                 () => {
                     console.log('SUCCESS!');
                     setIsSubmitted(true);
-                    form.current.reset();
+                    form.current?.reset();
                 },
                 (error) => {
                     console.log('FAILED...', error.text);
