@@ -104,11 +104,20 @@ export const Submission = () => {
                         <div className="bg-white rounded-lg shadow-md w-full max-w-2xl p-6 md:p-10">
 
                             <form
-                                name="manuscript" 
-                                method="POST" 
+                                name="manuscript"
+                                method="POST"
                                 data-netlify="true"
-                            
+                                netlify-honeypot="bot-field"
+                                encType="multipart/form-data"
+
                             className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
+
+                                <input type="hidden" name="form-name" value="manuscript" />
+                                <p className="hidden">
+                                    <label>
+                                        Don't fill this out: <input name="bot-field" />
+                                    </label>
+                                </p>
 
                                 <div className="flex flex-col gap-1.5">
                                     <label className="font-semibold text-ink">
