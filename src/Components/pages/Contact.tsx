@@ -1,37 +1,14 @@
 import { motion } from "framer-motion"
-import { useRef, useState, type FormEvent } from 'react';
-import emailjs from '@emailjs/browser';
+import { useRef, useState} from 'react';
 
 export const Contact = () => {
 
-    const emailApi = import.meta.env.VITE_EMAIL_API;
-    const serviceId = import.meta.env.VITE_SERVICE_ID;
-    const templateId = import.meta.env.VITE_TEMPLATE_ID;
 
-    const form = useRef<HTMLFormElement | null>(null);
     const [isSubmitted, setIsSubmitted] = useState(false);
 
-    const sendEmail = (e: FormEvent<HTMLFormElement>) => {
-        e.preventDefault();
+    
 
-        if (!form.current) return;
 
-        emailjs
-            .sendForm(serviceId, templateId, form.current, {
-                publicKey: emailApi,
-            })
-            .then(
-                () => {
-                    console.log('SUCCESS!');
-                    setIsSubmitted(true);
-                    form.current?.reset();
-                },
-                (error) => {
-                    console.log('FAILED...', error.text);
-                    setIsSubmitted(false);
-                },
-            );
-    };
 
 
     const fadeUp = {
@@ -140,9 +117,22 @@ export const Contact = () => {
                     <motion.aside>
                         <div className="bg-white rounded-lg shadow-md w-full max-w-2xl p-6 md:p-10">
 
-                            <form id="contact-form" ref={form}  onSubmit={sendEmail} className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
+                            <form
+                                name="contact"
+                                method="POST"
+                                data-netlify="true"
+                                netlify-honeypot="bot-field"
+                                className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
+
+                                <input type="hidden" name="form-name" value="contact" />
+                                <p className="hidden">
+                                    <label>
+                                        Don't fill this out: <input name="bot-field" />
+                                    </label>
+                                </p>
 
 
+                               
 
                                 <div className="flex flex-col gap-1.5">
                                     <label className="font-semibold text-ink">
@@ -193,7 +183,8 @@ export const Contact = () => {
                                     <label className="font-semibold text-ink">Inquiry Type <span className="text-burgundy">*</span></label>
                                     <select
                                         name="inquiry"
-                                        defaultValue="" required
+                                        defaultValue={[]}
+                                        required
                                         className="border border-line rounded-md h-11 px-3 text-ink focus:outline-none focus:ring-2 focus:ring-gold  cursor-pointer transition">
                                         <option value="" disabled hidden>Select a category</option>
                                         <option value="childrens">Author / Manuscript</option>
@@ -219,7 +210,6 @@ export const Contact = () => {
 
                                 <button
                                     type="submit"
-                                    value="Send"
                                     className="col-span-1 md:col-span-2 bg-navy hover:bg-navy-2 text-white font-mono text-sm tracking-wide py-3 rounded-md transition-colors">
                                     Submit Inquiry
                                 </button>
@@ -241,8 +231,8 @@ export const Contact = () => {
 
                 </motion.div>
             </motion.section>
-            
+
         </>
-        
+
     )
 }

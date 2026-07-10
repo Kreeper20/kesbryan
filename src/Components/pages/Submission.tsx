@@ -1,8 +1,18 @@
 import { motion } from "framer-motion"
+import { useState, type ChangeEvent } from "react";
 
 
 export const Submission = () => {
 
+    const [fileName, setFileName] = useState<string | null>(null);
+
+    const handleFileChange = (e: ChangeEvent<HTMLInputElement>) => {
+        if (e.target.files && e.target.files.length > 0) {
+            setFileName(e.target.files[0].name);
+        } else {
+            setFileName(null);
+        }
+    };
 
     const fadeUp = {
         initial: { opacity: 0, y: 20 },
@@ -162,8 +172,8 @@ export const Submission = () => {
                                 <div className="flex flex-col gap-1.5">
                                     <label className="font-semibold text-ink">Category <span className="text-burgundy">*</span></label>
                                     <select
-                                        name="category[]"
-                                        defaultValue="" required
+                                         multiple={true}
+                                         defaultValue={[]} required
                                         className="border border-line rounded-md h-11 px-3 text-ink focus:outline-none focus:ring-2 focus:ring-gold  cursor-pointer transition">
                                         <option value="" disabled hidden>Select a category</option>
                                         <option value="childrens">Children's</option>
@@ -186,14 +196,21 @@ export const Submission = () => {
                                         placeholder="What is the book about?"
                                         className="border border-line rounded-md p-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-gold resize-none transition" />
                                 </div>
-                                <p>
-                                    <label>
-                                        <span>Add file:</span>
-                                        <input name="file" type="file" />
+                                <div className="col-span-1 md:col-span-2 flex flex-col gap-1.5">
+                                    <label htmlFor="file-upload" className="font-semibold text-ink">
+                                        Manuscript File <span className="text-burgundy">*</span>
+                                        <span className="text-xs font-normal text-gold"> — PDF, DOC, or DOCX</span>
                                     </label>
-                                </p>
-
-
+                                    <label htmlFor="file-upload" className="relative cursor-pointer bg-white border border-line rounded-md h-11 px-3 flex items-center text-muted-2 focus-within:ring-2 focus-within:ring-gold transition">
+                                        <span className="block truncate">
+                                            {fileName || "Select your manuscript file"}
+                                        </span>
+                                        <input id="file-upload" name="file" type="file" className="sr-only" onChange={handleFileChange} required accept=".pdf,.doc,.docx" />
+                                        <span className="absolute inset-y-0 right-0 flex items-center pr-3 text-sm font-medium text-navy hover:text-gold">
+                                            Browse
+                                        </span>
+                                    </label>
+                                </div>
 
 
                                 <button
