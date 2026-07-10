@@ -77,7 +77,6 @@ export const Submission = () => {
                         <h3 className="text-3xl font-semibold font-serif text-navy md:text-4xl">Submission guidelines</h3>
                         <p className=" text-sm md:text-lg text-navy">
                             We guide a book through every stage of publishing with care and craft.
-
                         </p>
 
                         <div className="mt-6 ">
@@ -105,9 +104,11 @@ export const Submission = () => {
                         <div className="bg-white rounded-lg shadow-md w-full max-w-2xl p-6 md:p-10">
 
                             <form
-                                 method="POST" data-netlify="true"
-                                name="fileForm" encType="multipart/form-data" 
-                                className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
+                                name="manuscript" 
+                                method="POST" 
+                                data-netlify="true"
+                            
+                            className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
 
                                 <div className="flex flex-col gap-1.5">
                                     <label className="font-semibold text-ink">
@@ -117,18 +118,23 @@ export const Submission = () => {
                                         name="name"
                                         type="text"
                                         required
+                                        autoComplete="username"
+                                        autoCapitalize="words"
                                         placeholder="Your name"
                                         className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-gold transition" />
                                 </div>
 
                                 <div className="flex flex-col gap-1.5">
-                                    <label htmlFor="email" className="font-semibold text-ink">
+                                    <label  className="font-semibold text-ink">
                                         Email <span className="text-burgundy">*</span>
                                     </label>
                                     <input
+
                                         name="email"
                                         type="email"
                                         required
+                                        autoComplete="email"
+                                        autoCapitalize="none"
                                         placeholder="you@email.com"
                                         className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-gold transition" />
                                 </div>
