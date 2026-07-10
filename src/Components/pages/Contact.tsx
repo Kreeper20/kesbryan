@@ -1,10 +1,10 @@
 import { motion } from "framer-motion"
-import { useRef, useState} from 'react';
+import { useState} from 'react';
 
 export const Contact = () => {
 
 
-    const [isSubmitted, setIsSubmitted] = useState(false);
+    const [isSubmitted] = useState(false);
 
     
 
