@@ -122,7 +122,7 @@ export const Submission = () => {
 
                             className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
 
-                                <input type="hidden" name="form-name" value="manuscript" />
+                                <input type="hidden" name="manuscriptpo" value="manuscript" />
                                 <p className="hidden">
                                     <label>
                                         Don't fill this out: <input name="bot-field" />
@@ -172,12 +172,13 @@ export const Submission = () => {
                                 <div className="flex flex-col gap-1.5">
                                     <label className="font-semibold text-ink">Category <span className="text-burgundy">*</span></label>
                                     <select
-                                         multiple={true}
-                                         defaultValue={[]} required
+                                        name="category"
+                                        required
+                                        defaultValue=""
                                         className="border border-line rounded-md h-11 px-3 text-ink focus:outline-none focus:ring-2 focus:ring-gold  cursor-pointer transition">
                                         <option value="" disabled hidden>Select a category</option>
-                                        <option value="childrens">Children's</option>
-                                        <option value="ya">Young Adult</option>
+                                        <option value="Childrens">Children</option>
+                                        <option value="Young Adult">Young Adult</option>
                                         <option value="fiction">Fiction</option>
                                         <option value="nonfiction">Non-Fiction</option>
                                     </select>

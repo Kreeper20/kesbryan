@@ -127,9 +127,9 @@ export const Hero = () => {
                         whileInView={{opacity: 1, y: 0, scale: 1}}
                         transition={{ duration:2}} 
                     >
-                        <Titles title="World of Alphabets" description="Bryan Nursery Series, Book Three, Age 5+." author="J. Asawanta, Winifred Ejiro" image={alphabet} />
-                        <Titles title="World of Numbers" description="Bryan Nursery Series, Book 3, Age 5." author="Josephine Asawanta, Ray Akhidenor, Bryan Ose-Iyoha" image={book3} />
-                        <Titles title="How to Effectively Maximize Your Time" description="Meditation on Time through the ages." author="I. N. Emmanuel, BA" image={book2} />
+                        <Titles title="World of Alphabets" description="Bryan Nursery Series, Book Three" author="J. Asawanta" image={alphabet} />
+                        <Titles title="World of Numbers" description="Bryan Nursery Series, Book 3" author="Josephine Asawanta"image={book3} />
+                        <Titles title="Effectively Maximize Your Time" description="Meditation on Time through the ages." author="I. N. Emmanuel, BA" image={book2} />
                         <Titles title="The Prayer Closet" description="Faith and devotional title on personal prayer." author="Etim Asuquo Ndekhedehe" image={book4} />
                     </motion.div>
 

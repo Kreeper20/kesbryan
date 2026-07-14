@@ -89,27 +89,7 @@ export const Contact = () => {
                             className=" text-sm md:text-lg text-navy">
                             Tell us a little about what you need, a <br className="hidden md:block" />manuscript question, a trade or school order, or a general inquiry.
 
-                        </motion.p>
-
-                        <div className="mt-6 ">
-                            <div className=" border-t border-b border-navy/20 ">
-                                <dl className="w-full  divide-y divide-navy/20">
-                                    {[
-                                        [0o1, "Manuscript Format", "Please submit your manuscript in a standard format (PDF, DOC, or DOCX) with clear headings and consistent formatting."],
-                                        [0o2, "Synopsis", "Include a brief synopsis of your book (1-2 paragraphs) that highlights the main plot points and themes."],
-                                        [0o3, "Author Bio", "Provide a short author biography (3-5 sentences) that includes relevant writing experience and background information."],
-                                        [0o4, "Contact Information", "Include your full name, email address, and phone number so we can reach you regarding your submission."],
-                                    ].map(([num, title, description]) => (
-                                        <div key={num} className="flex flex-col gap-2 py-4">
-                                            <dt className="text-sm font-mono text-gold">{title}</dt>
-                                            <dd className="mt-1 text-sm text-navy">{description}</dd>
-                                        </div>
-                                    ))}
-                                </dl>
-                            </div>
-                        </div>
-
-
+                        </motion.p
                     </motion.section>
 
 
@@ -124,7 +104,7 @@ export const Contact = () => {
                                 netlify-honeypot="bot-field"
                                 className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
 
-                                <input type="hidden" name="form-name" value="contact" />
+                                <input type="hidden" name="contactpo" value="contact" />
                                 <p className="hidden">
                                     <label>
                                         Don't fill this out: <input name="bot-field" />
@@ -165,7 +145,7 @@ export const Contact = () => {
 
                                 <div className="flex flex-col gap-1.5">
                                     <label className="font-semibold text-ink">
-                                        Organisation {" "}
+                                        Organisation
                                         <span className="text-xs font-normal text-gold">— Optional</span>
                                     </label>
 

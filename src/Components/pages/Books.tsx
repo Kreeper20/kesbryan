@@ -1,4 +1,4 @@
-import { alphabet, book10, book11, book12, book13, book15, book17, book18, book19, book2, book20, book21, book22, book3, book4, book5, book6, book7, book8, book9 } from "../../assets/Books/Imports"
+import { alphabet, book10, book11, book12, book13, book15, book17, book19, book2, book20, book21, book22, book3, book4, book5, book6, book7, book8, book9 } from "../../assets/Books/Imports"
 import { Titles } from "../ui/Titles"
 import { Link } from 'react-router-dom'
 import { motion } from "framer-motion"
@@ -65,27 +65,26 @@ export const Books = () => {
                     transition={{ duration: 0.55, ease: 'easeOut', delay: 0.15 }}
 
                     className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36 text-left items-center ">
-                    <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                        <Titles title="World of Alphabets" description="Bryan Nursery Series, Book 2, Age 4." author="Wilson Okoh, Josephine Asawanta, Bryan Ose-Iyoha" image={book15} />
-                        <Titles title="World of Alphabets" description="Bryan Nursery Series, Book Three, Age 5+." author="J. Asawanta, Winifred Ejiro" image={alphabet} />
-                        <Titles title="World of Alphabets" description="Bryan Nursery Series, Book 3, Age 5." author="Wilson Okoh, Josephine Asawanta, Bryan Ose-Iyoha" image={book18} />
-                        <Titles title="World of Numbers" description="Bryan Nursery Series, Book 1, Age 3." author="Josephine Asawanta, Ray Akhidenor, Bryan Ose-Iyoha" image={book11} />
-                        <Titles title="World of Numbers" description="Bryan Nursery Series, Book 2, Age 4." author="Josephine Asawanta, Ray Akhidenor, Bryan Ose-Iyoha" image={book12} />
-                        <Titles title="World of Numbers" description="Bryan Nursery Series, Book 3, Age 5." author="Josephine Asawanta, Ray Akhidenor, Bryan Ose-Iyoha" image={book3} />
-                        <Titles title="A King Is Born" description="Bryan Series illustrated story title." author="Author not listed on cover" image={book13} />
+                    <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8">
+                        <Titles title="World of Alphabets" description="Bryan Nursery Series, Book 2." author="Josephine Asawanta" image={book15} />
+                        <Titles title="World of Alphabets" description="Bryan Nursery Series, Book 3." author=" Josephine Asawanta" image={alphabet} />
+                        <Titles title="World of Numbers" description="Bryan Nursery Series, Book 1." author="Ray Akhidenor" image={book11} />
+                        <Titles title="World of Numbers" description="Bryan Nursery Series, Book 2." author=" Ray Akhidenor" image={book12} />
+                        <Titles title="World of Numbers" description="Bryan Nursery Series, Book 3." author=" Ray Akhidenor" image={book3} />
+                        <Titles title="Copy Writing" description="Bryan Nursery Series, Book 2." author=" Winifred Ejiro" image={book8} />
+                        <Titles title="Copy Writing" description="Bryan Nursery Series, Book 3." author=" Winifred Ejiro" image={book9} />
+                        <Titles title="Creative Art" description="Bryan Nursery Series, Book 1." author=" Winifred Ejiro" image={book6} />
+                        <Titles title="Creative Art" description="Bryan Nursery Series, Book 3." author=" Winifred Ejiro" image={book7} />
+                        <Titles title="Health Science" description="Bryan Nursery Series, Book 2." author=" Jenny Edeghonghon" image={book5} />
+                        <Titles title="Health Science" description="Bryan Nursery Series, Book 3." author=" Jenny Edeghonghon" image={book20} />
+                        <Titles title="A King Is Born" description="Bryan Series illustrated story title." author="" image={book13} />
                         <Titles title="Age of Innocence" description="Literary title by Okoemu Barnabas." author="Okoemu Barnabas" image={book10} />
                         <Titles title="How to Effectively Maximize Your Time" description="Meditation on Time through the ages." author="I. N. Emmanuel, BA" image={book2} />
-                        <Titles title="The Chosen Orphan" description="Bryan Series illustrated story title." author="Author not listed on cover" image={book22} />
+                        <Titles title="The Chosen Orphan" description="Bryan Series illustrated story title." author="" image={book22} />
                         <Titles title="The Prayer Closet" description="Faith and devotional title on personal prayer." author="Etim Asuquo Ndekhedehe" image={book4} />
                         <Titles title="The Praying Heart" description="Devotional title on prayer life." author="Etim Asuquo Ndekhedehe" image={book19} />
                         <Titles title="The War Lock" description="Fiction title with graphic cover art." author="Ebadan Itohan Stephanie" image={book21} />
                         <Titles title="Tortoise in the Market" description="Bryan Series story set in Ukpogo Market." author="Bryan Ose-Iyoha" image={book17} />
-                        <Titles title="Copy Writing" description="Bryan Nursery Series, Book 2, Age 4." author="J. Asawanta, Winifred Ejiro" image={book8} />
-                        <Titles title="Copy Writing" description="Bryan Nursery Series, Book 3, Age 5." author="J. Asawanta, Winifred Ejiro" image={book9} />
-                        <Titles title="Creative Art" description="Bryan Nursery Series, Book 1, Age 3." author="J. Asawanta, Winifred Ejiro" image={book6} />
-                        <Titles title="Creative Art" description="Bryan Nursery Series, Book 3, Age 5." author="J. Asawanta, Winifred Ejiro" image={book7} />
-                        <Titles title="Health Science" description="Bryan Nursery Series, Book 2, Age 4+." author="J.O. Asawanta, Winifred Ejiro, Jenny Edeghonghon" image={book5} />
-                        <Titles title="Health Science" description="Bryan Nursery Series, Book 3, Age 5+." author="J.O. Asawanta, Winifred Ejiro, Jenny Edeghonghon" image={book20} />
                         
 
 
