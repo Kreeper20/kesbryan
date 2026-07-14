@@ -1,5 +1,6 @@
 import { motion } from "framer-motion"
 import { useState} from 'react';
+import { ContactBoxes } from "../ui/ContactBoxes";
 
 export const Contact = () => {
 
@@ -68,8 +69,19 @@ export const Contact = () => {
                 </div>
             </motion.section>
 
+           
             <motion.section
                 className="py-16 bg-cream">
+                    <motion.div
+                    initial={{ opacity: 0, scale: 0.96 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ duration: 0.55, ease: 'easeOut', delay: 0.15 }}
+                    className="container grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 md:gap-8 gap-3 mx-auto mb-12 grid-cols-1 px-6 md:px-16 lg:px-24 xl:px-36 text-left ">
+                    <ContactBoxes name="Location" description="Benin City, Edo State, Nigeria" />
+                    <ContactBoxes name="Email" description="kessbryan2007@gmail.com" />
+                    <ContactBoxes name="Phone" description="+234 913 410 3120" />
+                    <ContactBoxes name="Office Hours" description="Monday - Friday: 9AM - 5PM" />
+                </motion.div>
                 <motion.div
                     initial={{ opacity: 0, scale: 0.96 }}
                     animate={{ opacity: 1, scale: 1 }}
@@ -163,7 +175,7 @@ export const Contact = () => {
                                     <label className="font-semibold text-ink">Inquiry Type <span className="text-burgundy">*</span></label>
                                     <select
                                         name="inquiry"
-                                        defaultValue={[]}
+                                        defaultValue=""
                                         required
                                         className="border border-line rounded-md h-11 px-3 text-ink focus:outline-none focus:ring-2 focus:ring-gold  cursor-pointer transition">
                                         <option value="" disabled hidden>Select a category</option>

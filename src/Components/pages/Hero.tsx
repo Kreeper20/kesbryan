@@ -4,6 +4,7 @@ import { Titles } from '../ui/Titles'
 import { alphabet, book, book2, book3, book4 } from '../../assets/Books/Imports'
 import { Focusboxes } from '../ui/Focusboxes'
 import { motion } from 'framer-motion'
+import  { ContactBoxes } from '../ui/ContactBoxes'
 
 export const Hero = () => {
     const fadeUp = {
@@ -317,11 +318,36 @@ export const Hero = () => {
 
                         </article>
                     </aside>
-
-
                 </div>
+                
+            </section>
+             <section className="py-16 bg-cream-2">
+                <div className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36">
+                    <div className="flex items-center gap-3 mb-4">
+                        <span className="block w-7 h-0.5 bg-gold"></span>
+                        <span className=" text-xs font-mono text-gold uppercase">get in touch</span>
+                    </div>
+                    <h2 className="text-3xl font-semibold font-serif text-navy md:text-5xl">Contact Kesbryan</h2>
+                   
+                    <Link to="/Contact" className="mt-4 inline-flex items-center gap-2 text-gold font-mono text-sm hover:text-gold-2 transition-colors">
+                        Contact
+                        <ArrowRight size={16} />
+                    </Link>
+                </div>
+                <motion.div
+                    initial={{ opacity: 0, scale: 0.96 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ duration: 0.55, ease: 'easeOut', delay: 0.15 }}
+                    className="container grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 md:gap-8 gap-3 mx-auto mt-6 grid-cols-1 px-6 md:px-16 lg:px-24 xl:px-36 text-left ">
+                    <ContactBoxes name="Location" description="Benin City, Edo State, Nigeria" />
+                    <ContactBoxes name="Email" description="kessbryan2007@gmail.com" />
+                    <ContactBoxes name="Phone" description="+234 913 410 3120" />
+                    <ContactBoxes name="Office Hours" description="Monday - Friday: 9AM - 5PM" />
+                </motion.div>
+
             </section>
 
+          
         </>
     )
 }

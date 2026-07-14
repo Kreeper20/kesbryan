@@ -65,7 +65,7 @@ export const Books = () => {
                     transition={{ duration: 0.55, ease: 'easeOut', delay: 0.15 }}
 
                     className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36 text-left items-center ">
-                    <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8">
+                    <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
                         <Titles title="World of Alphabets" description="Bryan Nursery Series, Book 2." author="Josephine Asawanta" image={book15} />
                         <Titles title="World of Alphabets" description="Bryan Nursery Series, Book 3." author=" Josephine Asawanta" image={alphabet} />
                         <Titles title="World of Numbers" description="Bryan Nursery Series, Book 1." author="Ray Akhidenor" image={book11} />
