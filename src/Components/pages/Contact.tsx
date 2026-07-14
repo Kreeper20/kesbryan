@@ -89,7 +89,7 @@ export const Contact = () => {
                             className=" text-sm md:text-lg text-navy">
                             Tell us a little about what you need, a <br className="hidden md:block" />manuscript question, a trade or school order, or a general inquiry.
 
-                        </motion.p
+                        </motion.p>
                     </motion.section>
 
 
