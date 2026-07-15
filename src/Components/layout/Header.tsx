@@ -17,7 +17,7 @@ export const Header = () => {
             <motion.div 
             className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
                 <RouterLink to="/" onClick={handleRefresh}>
-                <img src={logo} alt="Kesbryan Logo" className=" h-14 w-lg px-4 py-1 md:w-66 cursor-pointer mt-2" />
+                <img src={logo} alt="Kesbryan Logo" className=" h-14 w-full px-4 py-1 md:w-66 cursor-pointer mt-2" />
                 </RouterLink>
                 <Mobilenav />
             </motion.div>

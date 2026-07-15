@@ -1,14 +1,13 @@
 import { NavLink } from "react-router-dom"
-import { useState } from "react"
-import ClickAwayListener from '@mui/material/ClickAwayListener';
+import { useEffect, useRef, useState } from "react"
 
 
-export const Nav = () => {
+export const Nav = ({ onNavigate }: { onNavigate?: () => void }) => {
 
     const handleRefresh = () => {
-        window.scrollTo({ top: 0, behavior: 'smooth', });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        onNavigate?.();
     }
-
 
     const linkClass = ({ isActive }: { isActive: boolean }) =>
         isActive
@@ -17,36 +16,39 @@ export const Nav = () => {
 
     return (
         <>
-            <NavLink className={linkClass} to="/" onClick={handleRefresh} ></NavLink>
             <NavLink className={linkClass} to="/Books" onClick={handleRefresh}>Books</NavLink>
             <NavLink className={linkClass} to="/Services" onClick={handleRefresh}>Services</NavLink>
             <NavLink className={linkClass} to="/Submission" onClick={handleRefresh}>Submission</NavLink>
             <NavLink className={linkClass} to="/About" onClick={handleRefresh}>About</NavLink>
             <NavLink className={linkClass} to="/Contact" onClick={handleRefresh}>Contact</NavLink>
         </>
-
     )
-
 }
 
 const Mobilenav = () => {
     const [isOpen, setIsOpen] = useState(false)
+    const navRef = useRef<HTMLElement>(null)
 
     const toggleMenu = () => {
         setIsOpen(!isOpen)
     };
 
-    const handleClickAway = () => {
-        setIsOpen(false);
-    };
+    useEffect(() => {
+        const handleClickOutside = (event: MouseEvent) => {
+            if (navRef.current && !navRef.current.contains(event.target as Node)) {
+                setIsOpen(false);
+            }
+        };
 
-    
+        document.addEventListener('mousedown', handleClickOutside);
+        return () => document.removeEventListener('mousedown', handleClickOutside);
+    }, []);
 
     return (
         <>
-            <ClickAwayListener onClickAway={handleClickAway}>
-                <nav className="relative w-full pr-6 md:pr-16 flex justify-end">
-                    <div className="justify-between gap-6  hidden md:flex">
+            <nav ref={navRef}>
+                <div className="relative w-full pr-6 md:pr-16 flex justify-end">
+                    <div className="justify-between gap-6 hidden md:flex">
                         <Nav />
                     </div>
                     <div className="md:hidden mt-2">
@@ -55,33 +57,22 @@ const Mobilenav = () => {
                             className="lg:hidden flex flex-col gap-1.5 p-2"
                             aria-label="Toggle menu"
                         >
-                            <span
-                                className={`block w-6 h-0.5 bg-navy transition-all duration-300 ${isOpen ? 'rotate-45 translate-y-2' : ''
-                                    }`}
-                            />
-                            <span
-                                className={`block w-6 h-0.5 bg-navy transition-all duration-300 ${isOpen ? 'opacity-0' : ''
-                                    }`}
-                            />
-                            <span
-                                className={`block w-6 h-0.5 bg-navy transition-all duration-300 ${isOpen ? '-rotate-45 -translate-y-2' : ''
-                                    }`}
-                            />
+                            <span className={`block w-6 h-0.5 bg-navy transition-all duration-300 ${isOpen ? 'rotate-45 translate-y-2' : ''}`} />
+                            <span className={`block w-6 h-0.5 bg-navy transition-all duration-300 ${isOpen ? 'opacity-0' : ''}`} />
+                            <span className={`block w-6 h-0.5 bg-navy transition-all duration-300 ${isOpen ? '-rotate-45 -translate-y-2' : ''}`} />
                         </button>
                     </div>
-                </nav>
-            </ClickAwayListener>
-
-            {isOpen && (
-                <div className="absolute left-0 right-0 top-full bg-cream/90 flex flex-col px-6 py-4 gap-4 border-t border-line md:hidden">
-                    <Nav />
                 </div>
-            )}
+                <div className={`absolute left-0 right-0 top-full bg-cream/90 flex-col px-6 py-4 gap-4 border-t border-line md:hidden ${isOpen ? 'flex' : 'hidden'}`}>
+                    <Nav onNavigate={() => setIsOpen(false)} />
+                </div>
 
 
+            </nav>
 
         </>
+
     )
 }
 
-export default Mobilenav
+export default Mobilenav;
