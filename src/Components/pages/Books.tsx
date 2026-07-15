@@ -17,6 +17,9 @@ const stagger = {
         },
     },
 }
+const refreshPage = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+};
 
 export const Books = () => {
     return (
@@ -102,10 +105,10 @@ export const Books = () => {
 
 
                     <div className=" mt-3 space-y-2 md:space-y-0 md:flex md:justify-center md:gap-4">
-                        <Link to="/Submission" className="inline-block border group border-line-light bg-navy w-2xs  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
+                        <Link to="/Submission" onClick={refreshPage} className="inline-block border group border-line-light bg-navy w-2xs  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
                             Submit a Manuscript
                         </Link>
-                        <Link to="/Contact" className="inline-block bg-white text-navy px-6 py-3 w-2xs rounded-md hover:bg-white/70 transition-colors">
+                        <Link to="/Contact" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 w-2xs rounded-md hover:bg-white/70 transition-colors">
                             Contact Us
                         </Link>
                     </div>

@@ -21,6 +21,10 @@ export const Hero = () => {
         },
     }
 
+    const refreshPage = () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
     return (
 
         <>
@@ -61,11 +65,11 @@ export const Hero = () => {
                         </motion.p>
 
                         <motion.div variants={fadeUp} className=" mt-3 space-y-3 space-x-3">
-                            <Link to="/Books" className="inline-block bg-navy group text-white px-6 py-3 rounded-md border-line-light border hover:bg-navy-3 transition-colors">
+                            <Link to="/Books" onClick={refreshPage} className="inline-block bg-navy group text-white px-6 py-3 rounded-md border-line-light border hover:bg-navy-3 transition-colors">
                                 Explore our books
                                 <ArrowRight className="inline-block ml-2 hover:transition-transform group-hover:translate-x-1 duration-200" size={16} />
                             </Link>
-                            <Link to="/Submission" className="inline-block border border-line-light text-navy bg-white px-6 py-3 rounded-md hover:bg-white/70 transition-colors">
+                            <Link to="/Submission" onClick={refreshPage} className="inline-block border border-line-light text-navy bg-white px-6 py-3 rounded-md hover:bg-white/70 transition-colors">
                                 Submit a manuscript
                             </Link>
                         </motion.div>
@@ -117,7 +121,7 @@ export const Hero = () => {
                     <p className="text-lg text-navy/90">
                         A selection of books from our list
                     </p>
-                    <Link to="/Books" className="mt-4 inline-flex items-center gap-2 text-gold font-mono text-sm hover:text-gold-2 transition-colors">
+                    <Link to="/Books" onClick={refreshPage} className="mt-4 inline-flex items-center gap-2 text-gold font-mono text-sm hover:text-gold-2 transition-colors">
                         View all titles
                         <ArrowRight size={16} />
                     </Link>
@@ -169,7 +173,7 @@ export const Hero = () => {
                                 <h3 className="text-xl font-semibold text-white font-serif mb-1">Have another idea?</h3>
                                 <p className="text-gold-soft line-clamp-3">We welcome new and innovative concepts that align with our publishing mission.</p>
 
-                                <Link to="/Submission" className="mt-4 inline-flex items-center gap-2 text-gold font-mono text-sm hover:text-gold-2 transition-colors">
+                                <Link to="/Submission" onClick={refreshPage} className="mt-4 inline-flex items-center gap-2 text-gold font-mono text-sm hover:text-gold-2 transition-colors">
                                     Submit Your Ideas
                                     <ArrowRight size={16} />
                                 </Link>
@@ -210,11 +214,11 @@ export const Hero = () => {
                         </div>
 
                         <motion.div variants={fadeUp} className=" mt-4 space-y-2 space-x-3 mb-6">
-                            <Link to="/Submission" className="inline-block border group border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
+                            <Link to="/Submission" onClick={refreshPage} className="inline-block border group border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
                                 Submit a manuscript
                                 <ArrowRight className="inline-block ml-2 hover:transition-transform group-hover:translate-x-1 duration-200" size={16} />
                             </Link>
-                            <Link to="/Services" className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 transition-colors">
+                            <Link to="/Services" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 transition-colors">
                                 Our Services
                             </Link>
 
@@ -273,11 +277,11 @@ export const Hero = () => {
                             We work with schools and institutions on curriculum supply, <br className="hidden md:block" /> educational materials, and bulk orders. <br className="" />  Tell us what you need and our team will respond.                        </p>
 
                         <motion.div variants={fadeUp} className=" mt-3 space-y-3 space-x-3">
-                            <Link to="/Contact" className="inline-block border group border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
+                            <Link to="/Contact" onClick={refreshPage} className="inline-block border group border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
                                 Make an enquiry
                                 <ArrowRight className="inline-block ml-2 hover:transition-transform group-hover:translate-x-1 duration-200" size={16} />
                             </Link>
-                            <Link to="/Services" className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 transition-colors">
+                            <Link to="/Services" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 transition-colors">
                                 Trade & Bulk Orders
                             </Link>
 
@@ -329,7 +333,7 @@ export const Hero = () => {
                     </div>
                     <h2 className="text-3xl font-semibold font-serif text-navy md:text-5xl">Contact Kesbryan</h2>
                    
-                    <Link to="/Contact" className="mt-4 inline-flex items-center gap-2 text-gold font-mono text-sm hover:text-gold-2 transition-colors">
+                    <Link to="/Contact" onClick={refreshPage} className="mt-4 inline-flex items-center gap-2 text-gold font-mono text-sm hover:text-gold-2 transition-colors">
                         Contact
                         <ArrowRight size={16} />
                     </Link>
@@ -338,11 +342,8 @@ export const Hero = () => {
                     initial={{ opacity: 0, scale: 0.96 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.55, ease: 'easeOut', delay: 0.15 }}
-                    className="container grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 md:gap-8 gap-3 mx-auto mt-6 grid-cols-1 px-6 md:px-16 lg:px-24 xl:px-36 text-left ">
-                    <ContactBoxes name="Location" description="Benin City, Edo State, Nigeria" />
-                    <ContactBoxes name="Email" description="kessbryan2007@gmail.com" />
-                    <ContactBoxes name="Phone" description="+234 913 410 3120" />
-                    <ContactBoxes name="Office Hours" description="Monday - Friday: 9AM - 5PM" />
+                    >
+                    <ContactBoxes />
                 </motion.div>
 
             </section>

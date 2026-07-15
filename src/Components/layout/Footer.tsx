@@ -1,16 +1,22 @@
 import { logo } from "../../assets/Books/Imports"
 import { PhoneCall, Mail, MapPin } from "lucide-react"
 
+
+
 export const Footer = () => {
+
+
   return (
     <footer className="border-t border-line bg-cream-2">
 
-      
+
 
       <div className="mx-auto max-w-7xl items-center px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-10">
 
         <div className="md:col-span-3 flex flex-col gap-4">
-          <img src={logo} alt="Kesbryan Logo" className="h-12 w-36 block  mx-auto md:mx-0 " />
+          <div className="flex items-center gap-3">
+            <img src={logo} alt="Kesbryan Logo" className="h-12 w-36 block " />
+          </div>
           <p className="text-sm text-muted leading-relaxed max-w-xs">
             A book publishing company in Benin City, Edo State, producing titles that inform, educate, and inspire.
           </p>
@@ -20,7 +26,7 @@ export const Footer = () => {
           </div>
         </div>
 
-        
+
 
         <div className="hidden md:block md:col-span-1" />
 
@@ -69,7 +75,10 @@ export const Footer = () => {
       <div className="border-t border-line">
         <div className="mx-auto max-w-7xl px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-muted font-mono">
           <span>&copy; {new Date().getFullYear()} Kesbryan Limited. All rights reserved.</span>
-          <span className="hidden md:block">Benin City · Edo State · Nigeria</span>
+          <span className="md:block text-center">11B Nekpenekpen Street
+            Between First and 2nd East Circular Road
+            Benin City, Edo State
+            Nigeria</span>
         </div>
       </div>
 
