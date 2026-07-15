@@ -1,11 +1,42 @@
 import { motion } from "framer-motion"
-import { useState } from 'react';
+import { useState, type FormEvent } from 'react';
 import { ContactBoxes } from "../ui/ContactBoxes";
 
 export const Contact = () => {
 
+    const [isSubmitted, setIsSubmitted] = useState(false);
+    const [isSubmitting, setIsSubmitting] = useState(false);
+    const [error, setError] = useState<string | null>(null);
 
-    const [isSubmitted] = useState(false);
+    const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
+        e.preventDefault();
+        setIsSubmitting(true);
+        setError(null);
+
+        const form = e.currentTarget;
+        const formData = new FormData(form);
+        const params = new URLSearchParams();
+        formData.forEach((value, key) => {
+            if (typeof value === "string") params.append(key, value);
+        });
+
+        try {
+            const response = await fetch("/__forms.html", {
+                method: "POST",
+                headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                body: params.toString(),
+            });
+
+            if (!response.ok) throw new Error("Submission failed");
+
+            setIsSubmitted(true);
+            form.reset();
+        } catch {
+            setError("Something went wrong. Please try again.");
+        } finally {
+            setIsSubmitting(false);
+        }
+    };
 
 
 
@@ -110,8 +141,10 @@ export const Contact = () => {
                                 method="POST"
                                 data-netlify="true"
                                 netlify-honeypot="bot-field"
+                                onSubmit={handleSubmit}
                                 className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
 
+                                <input type="hidden" name="form-name" value="Contact" />
                                 <input type="hidden" name="contactpo" value="contact" />
                                 <p className="hidden">
                                     <label>
@@ -199,13 +232,18 @@ export const Contact = () => {
 
                                 <button
                                     type="submit"
-                                    className="col-span-1 md:col-span-2 bg-navy hover:bg-navy-2 text-white font-mono text-sm tracking-wide py-3 rounded-md transition-colors">
-                                    Submit Inquiry
+                                    disabled={isSubmitting}
+                                    className="col-span-1 md:col-span-2 bg-navy hover:bg-navy-2 text-white font-mono text-sm tracking-wide py-3 rounded-md transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
+                                    {isSubmitting ? "Sending..." : "Submit Inquiry"}
                                 </button>
 
                                 {isSubmitted ? (
                                     <div className="col-span-1 md:col-span-2 text-center text-navy-3 mt-2">
                                         Thank you for your inquiry! We will respond within a few business days.
+                                    </div>
+                                ) : error ? (
+                                    <div className="col-span-1 md:col-span-2 text-center text-burgundy mt-2">
+                                        {error}
                                     </div>
                                 ) : <h6 className="col-span-1 md:col-span-2 text-xs text-center text-navy-3 mt-2">
                                     We aim to respond within a few business days

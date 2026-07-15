@@ -1,16 +1,45 @@
 import { motion } from "framer-motion"
-import { useState, type ChangeEvent } from "react";
+import { useState, type ChangeEvent, type FormEvent } from "react";
 
 
 export const Submission = () => {
 
     const [fileName, setFileName] = useState<string | null>(null);
+    const [isSubmitted, setIsSubmitted] = useState(false);
+    const [isSubmitting, setIsSubmitting] = useState(false);
+    const [error, setError] = useState<string | null>(null);
 
     const handleFileChange = (e: ChangeEvent<HTMLInputElement>) => {
         if (e.target.files && e.target.files.length > 0) {
             setFileName(e.target.files[0].name);
         } else {
             setFileName(null);
+        }
+    };
+
+    const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
+        e.preventDefault();
+        setIsSubmitting(true);
+        setError(null);
+
+        const form = e.currentTarget;
+        const formData = new FormData(form);
+
+        try {
+            const response = await fetch("/__forms.html", {
+                method: "POST",
+                body: formData,
+            });
+
+            if (!response.ok) throw new Error("Submission failed");
+
+            setIsSubmitted(true);
+            form.reset();
+            setFileName(null);
+        } catch {
+            setError("Something went wrong. Please try again.");
+        } finally {
+            setIsSubmitting(false);
         }
     };
 
@@ -119,9 +148,11 @@ export const Submission = () => {
                                 data-netlify="true"
                                 netlify-honeypot="bot-field"
                                 encType="multipart/form-data"
+                                onSubmit={handleSubmit}
 
                             className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
 
+                                <input type="hidden" name="form-name" value="manuscript" />
                                 <input type="hidden" name="manuscriptpo" value="manuscript" />
                                 <p className="hidden">
                                     <label>
@@ -216,13 +247,22 @@ export const Submission = () => {
 
                                 <button
                                     type="submit"
-                                    className="col-span-1 md:col-span-2 bg-navy hover:bg-navy-2 text-white font-mono text-sm tracking-wide py-3 rounded-md transition-colors">
-                                    Submit Manuscript
+                                    disabled={isSubmitting}
+                                    className="col-span-1 md:col-span-2 bg-navy hover:bg-navy-2 text-white font-mono text-sm tracking-wide py-3 rounded-md transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
+                                    {isSubmitting ? "Uploading..." : "Submit Manuscript"}
                                 </button>
 
-                                <h6 className="col-span-1 md:col-span-2 text-xs text-center text-navy-3 mt-2">
+                                {isSubmitted ? (
+                                    <div className="col-span-1 md:col-span-2 text-center text-navy-3 mt-2">
+                                        Thank you for your submission! We will review your manuscript and be in touch.
+                                    </div>
+                                ) : error ? (
+                                    <div className="col-span-1 md:col-span-2 text-center text-burgundy mt-2">
+                                        {error}
+                                    </div>
+                                ) : <h6 className="col-span-1 md:col-span-2 text-xs text-center text-navy-3 mt-2">
                                     By submitting your manuscript, you agree to our terms and conditions and privacy policy.
-                                </h6>
+                                </h6>}
 
                             </form>
 
