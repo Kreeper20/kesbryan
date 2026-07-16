@@ -2,6 +2,7 @@ import Mobilenav from './Nav'
 import { logo } from '../../assets/Books/Imports'
 import { NavLink, Link as RouterLink } from 'react-router-dom'
 import { motion } from 'framer-motion'
+import { netlifyImage } from '../../utils/netlifyImage'
 
 export const Header = () => {
 
@@ -18,8 +19,10 @@ export const Header = () => {
             <motion.div className="mx-auto flex h-16 max-w-7xl items-center px-4">
                 <RouterLink to="/" onClick={handleRefresh} className="shrink-0">
                     <img
-                        src={logo}
+                        src={netlifyImage(logo, { w: 264, fm: 'webp', q: 80 })}
                         alt="Kesbryan Logo"
+                        loading="eager"
+                        decoding="async"
                         className="h-14 w-auto px-4 py-1 md:w-66 cursor-pointer mt-2"
                     />
                 </RouterLink>

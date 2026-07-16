@@ -1,3 +1,5 @@
+import { netlifyImage } from "../../utils/netlifyImage"
+
 type Book = {
     title: string;
     description: string;
@@ -10,12 +12,11 @@ export const Titles = ({ title, description, author, image }: Book) => {
         <div className="mt-5">
             <div className="items-center justify-center flex md:justify-start">
                 <img
-                    src={image}
+                    src={image && netlifyImage(image, { w: 600, fm: 'webp', q: 75 })}
                     loading="lazy"
                     alt={title}
-                    srcSet={`${image}?w=300 300w, ${image}?w=600 600w, ${image}?w=900 900w`}
+                    srcSet={image ? `${netlifyImage(image, { w: 300, fm: 'webp', q: 75 })} 300w, ${netlifyImage(image, { w: 600, fm: 'webp', q: 75 })} 600w, ${netlifyImage(image, { w: 900, fm: 'webp', q: 75 })} 900w` : undefined}
                     decoding="async"
-                    fetchPriority="high"
                     sizes="(max-width: 600px) 300px, (max-width: 900px) 600px, 900px"
                     className="w-full aspect-3/4 object-cover rounded-2xl shadow-lg shadow-navy hover:-translate-y-1.25 transition-transform duration-300"
                 />

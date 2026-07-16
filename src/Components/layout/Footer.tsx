@@ -1,5 +1,6 @@
 import { logo } from "../../assets/Books/Imports"
 import { PhoneCall, Mail, MapPin } from "lucide-react"
+import { netlifyImage } from "../../utils/netlifyImage"
 
 
 
@@ -15,7 +16,7 @@ export const Footer = () => {
 
         <div className="md:col-span-3 flex flex-col gap-4">
           <div className="flex items-center gap-3">
-            <img src={logo} alt="Kesbryan Logo" className="h-12 w-36 block " />
+            <img src={netlifyImage(logo, { w: 144, fm: 'webp', q: 80 })} loading="lazy" decoding="async" alt="Kesbryan Logo" className="h-12 w-36 block " />
           </div>
           <p className="text-sm text-muted leading-relaxed max-w-xs">
             A book publishing company in Benin City, Edo State, producing titles that inform, educate, and inspire.

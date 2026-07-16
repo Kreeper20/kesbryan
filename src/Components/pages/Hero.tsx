@@ -5,6 +5,7 @@ import { alphabet, book, book2, book3, book4 } from '../../assets/Books/Imports'
 import { Focusboxes } from '../ui/Focusboxes'
 import { motion } from 'framer-motion'
 import  { ContactBoxes } from '../ui/ContactBoxes'
+import { netlifyImage } from '../../utils/netlifyImage'
 
 export const Hero = () => {
     const fadeUp = {
@@ -99,8 +100,13 @@ export const Hero = () => {
                     <aside className="order-first md:order-last">
 
                         <motion.img
-                            src={book}
+                            src={netlifyImage(book, { w: 800, fm: 'webp', q: 75 })}
+                            srcSet={`${netlifyImage(book, { w: 500, fm: 'webp', q: 75 })} 500w, ${netlifyImage(book, { w: 800, fm: 'webp', q: 75 })} 800w, ${netlifyImage(book, { w: 1100, fm: 'webp', q: 75 })} 1100w`}
+                            sizes="(max-width: 768px) 90vw, 45vw"
                             alt="Books"
+                            loading="eager"
+                            fetchPriority="high"
+                            decoding="async"
                             className="w-full h-auto rounded-lg shadow-sm"
                             initial={{ opacity: 0, scale: 0.96 }}
                             animate={{ opacity: 1, scale: 1 }}
