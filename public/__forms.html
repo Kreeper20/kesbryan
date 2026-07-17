@@ -11,10 +11,14 @@
     <input name="email" type="email" />
     <input name="manuscript-title" />
     <select name="category">
-      <option value="childrens"></option>
-      <option value="ya"></option>
-      <option value="fiction"></option>
-      <option value="nonfiction"></option>
+      <option value="Educational"></option>
+      <option value="Children's"></option>
+      <option value="Fiction"></option>
+      <option value="Non-Fiction"></option>
+      <option value="Academic"></option>
+      <option value="Religious / Inspirational"></option>
+      <option value="General Interest"></option>
+      <option value="Other"></option>
     </select>
     <textarea name="synopsis"></textarea>
     <input name="file" type="file" />
@@ -23,16 +27,16 @@
   <form name="Contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data"
     hidden>
     <input type="hidden" name="form-name" value="Contact" />
-    <input type="hidden" name="contactpo" value="contact" />
+    <input type="hidden" name="contact" value="contact" />
     <input name="bot-field" />
     <input name="name" />
     <input name="email" type="email" />
     <input name="organisation" />
     <select name="inquiry">
-      <option value="childrens"></option>
-      <option value="school"></option>
+      <option value="manuscript"></option>
+      <option value="printing / print order"></option>
+      <option value="school supply"></option>
       <option value="bulk"></option>
-      <option value="media"></option>
       <option value="general"></option>
     </select>
     <textarea name="message"></textarea>

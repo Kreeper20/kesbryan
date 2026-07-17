@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { ValuesBoxes } from "../ui/ValuesBoxes"
 import { Link } from 'react-router-dom'
+import { valuesData } from "../../utils/ValueBoxesData";
 
 export const About = () => {
 
@@ -65,15 +66,15 @@ export const About = () => {
                             variants={fadeUp}
                             className="text-3xl font-semibold font-serif text-white md:text-5xl"
                         >
-                            A publishing house in Benin City
+                            A publishing and printing house in Benin City
                         </motion.h3>
                         <motion.p
                             variants={fadeUp}
                             className="mt-4 text-sm md:text-lg text-gold-soft"
                         >
-                            Kesbryan Limited is a book publishing firm in <br className="hidden lg:block" /> Benin City, Edo State, Nigeria.
-                            The company is dedicated to <br className="hidden lg:block" /> developing and distributing high‑quality publications
-                            <br className="hidden lg:block" /> that inform, educate, and inspire its audiences.
+                            Kesbryan Limited is a publishing and printing firm in Benin City, Edo State, Nigeria. <br className="hidden lg:block" /> The company develops
+                            and distributes high‑quality books and produces print work for <br className="hidden lg:block" /> businesses, schools, and events,
+                            helping to inform, educate, and inspire its audiences.
 
                         </motion.p>
                     </motion.section>
@@ -91,20 +92,19 @@ export const About = () => {
                     </div>
                     <h3 className="text-3xl font-semibold font-serif text-navy md:text-5xl">What we stand for</h3>
                     <p className=" text-sm md:text-lg text-wrap text-navy-soft">
-                        At Kesbryan Limited, we are committed to upholding the  highest standards of integrity,<br className="hidden lg:block" /> quality, and excellence in all  aspects of our work.
+                        At Kesbryan Limited, we are committed to upholding the  highest standards of integrity,<br className="hidden lg:block" /> quality, and excellence in every book we publish and every job we print.
                         We believe in fostering a culture of creativity, <br className="hidden lg:block" />  collaboration, and continuous learning, and we strive to make  a positive impact on the communities we serve.
                     </p>
 
-                    <div className="mt-3 grid md:grid-cols-2 lg:grid-cols-3 justify-evenly md:gap-3 gap-4">
-                        <ValuesBoxes num="01" title="Readers First" description="Every book is made with the reader, student, child, or general reader in mind." />
-                        <ValuesBoxes num="02" title="Quality & Craft" description="Careful editing, design, and production in everything that carries our name." />
-                        <ValuesBoxes num="03" title="Education & Access" description="Supporting learning by supplying schools and institutions with dependable titles." />
-                        <ValuesBoxes num="04" title="Nigerian Voices" description="Championing local authors and stories alongside a wider list." />
-                        <ValuesBoxes num="05" title="Trust & Integrity" description="Honest dealing with authors, partners, and readers alike." />
-                        <ValuesBoxes num="06" title="Growth" description="Building a catalogue and a community of readers, book by book." />
-
-
-
+                    <div className="mt-3 md:mt-6 grid md:grid-cols-2 lg:grid-cols-3 justify-evenly md:gap-3 gap-4">
+                        {valuesData.map((value) => (
+                            <ValuesBoxes
+                                key={value.num}
+                                num={value.num}
+                                title={value.title}
+                                description={value.description}
+                            />
+                        ))}
                     </div>
                 </div>
             </section>
@@ -128,10 +128,10 @@ export const About = () => {
                         <div className="mt-6 border-t border-white/10">
                             <dl className="w-full divide-y divide-white/20">
                                 {[
-                                    ["TYPE", "Book Publishing Company"],
+                                    ["TYPE", "Publishing & Printing Company"],
                                     ["LOCATION", "Benin City, Edo State"],
                                     ["COUNTRY", "Nigeria"],
-                                    ["FOCUS", "Books for Readers & Schools"],
+                                    ["FOCUS", "Books, Schools & Print for Business"],
                                 ].map(([title, value]) => (
                                     <div
                                         key={title}
@@ -169,4 +169,4 @@ export const About = () => {
             </section>
         </>
     )
-}    
+}

@@ -93,8 +93,8 @@ export const Contact = () => {
                             Contact us
                         </motion.h3>
                         <motion.p className=" text-sm md:text-lg text-gold-soft" variants={fadeUp}>
-                            Authors, schools, bookstores, institutions, and readers, we'd be glad to hear from you.
-
+                            Whether you're an author looking to publish, a business needing custom print, <br className="hidden lg:block" /> 
+                            a school or institution in need of educational materials, or a reader who loves great books, we’d love to hear from you.
                         </motion.p>
                     </motion.section>
                 </div>
@@ -126,8 +126,8 @@ export const Contact = () => {
                         <motion.p
                             variants={fadeUp}
                             className=" text-sm md:text-lg text-navy">
-                            Tell us a little about what you need, a <br className="hidden md:block" />manuscript question, a trade or school order, or a general inquiry.
-
+                            Tell us a little about what you need and we'll get back to you as soon as possible. 
+                             Whether it's a manuscript question, a print job, a trade or school order, or a general inquiry.
                         </motion.p>
                     </motion.section>
 
@@ -145,7 +145,7 @@ export const Contact = () => {
                                 className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
 
                                 <input type="hidden" name="form-name" value="Contact" />
-                                <input type="hidden" name="contactpo" value="contact" />
+                                <input type="hidden" name="contact" value="contact" />
                                 <p className="hidden">
                                     <label>
                                         Don't fill this out: <input name="bot-field" />
@@ -165,7 +165,7 @@ export const Contact = () => {
                                         autoComplete="name"
                                         autoCapitalize="words"
                                         required
-                                        
+
                                         placeholder="Your name"
                                         className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-gold transition" />
                                 </div>
@@ -209,10 +209,10 @@ export const Contact = () => {
                                         required
                                         className="border border-line rounded-md h-11 px-3 text-ink focus:outline-none focus:ring-2 focus:ring-gold  cursor-pointer transition">
                                         <option value="" disabled hidden>Select a category</option>
-                                        <option value="childrens">Author / Manuscript</option>
-                                        <option value="school">School Supply</option>
+                                        <option value="manuscript">Author / Manuscript</option>
+                                        <option value="printing / print order">Printing / Print Order</option>
+                                        <option value="school supply">School Supply</option>
                                         <option value="bulk">Bulk / Institutional</option>
-                                        <option value="media">Media / Press</option>
                                         <option value="general">General Inquiry</option>
                                     </select>
                                 </div>
@@ -234,7 +234,7 @@ export const Contact = () => {
                                     type="submit"
                                     disabled={isSubmitting}
                                     className="col-span-1 md:col-span-2 bg-navy hover:bg-navy-2 text-white font-mono text-sm tracking-wide py-3 rounded-md transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
-                                    {isSubmitting ? "Sending..." : "Submit Inquiry"}
+                                    {isSubmitting ? "Submitting..." : "Submit Inquiry"}
                                 </button>
 
                                 {isSubmitted ? (

@@ -208,10 +208,15 @@ export const Submission = () => {
                                         defaultValue=""
                                         className="border border-line rounded-md h-11 px-3 text-ink focus:outline-none focus:ring-2 focus:ring-gold  cursor-pointer transition">
                                         <option value="" disabled hidden>Select a category</option>
-                                        <option value="Childrens">Children</option>
-                                        <option value="Young Adult">Young Adult</option>
-                                        <option value="fiction">Fiction</option>
-                                        <option value="nonfiction">Non-Fiction</option>
+                                        <option value="Educational">Educational</option>
+                                        <option value="Children's">Children's</option>
+                                        <option value="Fiction">Fiction</option>
+                                        <option value="Non-Fiction">Non-Fiction</option>
+                                        <option value="Academic">Academic</option>
+                                        <option value="Religious / Inspirational">Religious / Inspirational</option>
+                                        <option value="General Interest">General Interest</option>
+                                        <option value="Other">Other</option>
+
                                     </select>
                                 </div>
 

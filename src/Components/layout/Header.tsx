@@ -15,7 +15,7 @@ export const Header = () => {
             transition={{ duration: 0.5 }}
             className="sticky top-0 z-100 w-full border-b border-line-light bg-cream-2 backdrop-blur-sm shadow-xs shadow-navy-3"
         >
-            <motion.div className="mx-auto flex h-16 max-w-7xl items-center px-4">
+            <motion.div className="mx-auto flex h-16 max-w-screen-2xl items-center  px-4">
                 <RouterLink to="/" onClick={handleRefresh} className="shrink-0">
                     <img
                         src={logo}

@@ -11,7 +11,7 @@ export const Services = () => {
 
     return (
         <>
-             <section id="Hero" className="relative overflow-hidden py-12 md:py-32 items-center bg-navy text-white">
+            <section id="Hero" className="relative overflow-hidden py-12 md:py-32 items-center bg-navy text-white">
                 <div
                     className="absolute inset-0 z-0 opacity-50"
                     style={{
@@ -37,13 +37,13 @@ export const Services = () => {
                             <span className="text-gold">SERVICES</span>
                         </div>
 
-                        <div className="flex items-center text-left justify-start gap-3 mb-2">
+                        <div className="flex items-center text-left justify-start gap-3 mb-4">
                             <span className="block w-7 h-0.5 bg-gold"></span>
                             <span className=" text-xs font-mono text-gold">WHO WE ARE</span>
                         </div>
-                        <h3 className="text-3xl font-semibold font-serif text-white md:text-5xl">Publishing Services</h3>
+                        <h3 className="text-3xl font-semibold font-serif text-white md:text-5xl">Publishing & Printing Services</h3>
                         <p className=" text-sm md:text-lg text-gold-soft">
-                            From manuscript to finished book — and onto shelves and <br className="hidden md:block" /> into classrooms. An overview of how we work.
+                            From first draft to final print, and everything printed in between. We publish <br className="hidden lg:block" /> books for shelves and schools, and produce quality print work for businesses and institutions.
 
                         </p>
                     </section>
@@ -93,11 +93,67 @@ export const Services = () => {
                                                 {description}
                                             </dd>
                                         </div>
+                                    </div>
+
+                                ))}
+                            </dl>
+                        </div>
+                    </div>
+
+
+                </motion.div>
+            </section>
+
+            <section className="py-16 bg-cream-2">
+                <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.5 }}
+                    className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36 text-left items-center "
+                >
+
+                    <div className="flex items-center gap-3 mb-2">
+                        <span className="block w-7 h-0.5 bg-gold"></span>
+                        <span className="text-xs uppercase font-mono text-gold">for businesses & individuals</span>
+                    </div>
+                    <h3 className="text-3xl font-semibold font-serif text-navy md:text-5xl">General Printing</h3>
+                    <p className="text-sm md:text-lg text-navy">
+                        Beyond books, delivering quality print production for businesses, churches, schools, and events.
+                    </p>
+
+                    <div className="mt-6 ">
+                        <div className=" border-t border-b border-navy/20 ">
+                            <dl className="w-full  divide-y divide-navy/20">
+                                {[
+                                    [0o1, "Business Cards & Stationery", "Letterheads, business cards, and complementary slips printed to a professional finish."],
+                                    [0o2, "Brochures & Flyers", "Marketing and event materials designed and printed for businesses, schools, and organizations."],
+                                    [0o3, "Banners & Large Format", "Roll-up banners, signage, and large-format prints for events, storefronts, and campaigns."],
+                                    [0o4, "Programs & Souvenirs", "Church programs, wedding souvenirs, school materials, and event booklets."],
+                                    [0o5, "Binding & Finishing", "Spiral, perfect, and saddle-stitch binding with lamination and finishing options."],
+                                ].map(([index, title, description]) => (
+                                    <div key={index} className="grid text-left grid-cols-1 text-navy py-4">
+
+                                        <div className="flex gap-4 items-center">
+                                            <dt className="uppercase font-mono text-sm  text-gold">
+                                                0{index}
+                                            </dt>
+                                            <dt className="uppercase font-serif text-sm md:text-lg font-bold text-navy">
+                                                {title}
+                                            </dt>
+                                        </div>
+                                        <div className="ml-8">
+                                            <dd className=" text-xs md:text-base font-sans text-navy-3 m-0">
+                                                {description}
+                                            </dd>
+                                        </div>
 
                                     </div>
                                 ))}
                             </dl>
                         </div>
+                        <Link to="/Contact" onClick={refreshPage} className="inline-block mt-6 bg-gold text-white font-semibold px-6 py-2 rounded-md hover:bg-gold/80 transition-colors duration-300">
+                            Get a printing quote
+                        </Link>
                     </div>
                 </motion.div>
             </section>
@@ -114,7 +170,7 @@ export const Services = () => {
                         We supply classrooms with dependable titles at trade terms.
                     </p>
 
-                    <div className="mt-6 md:px-35">
+                    <div className="mt-6 ">
                         <SupplyBoxes />
                         <Link to="/Contact" onClick={refreshPage} className="inline-block mt-6 bg-gold text-white font-semibold px-6 py-2 rounded-md hover:bg-gold/80 transition-colors duration-300">
                             Make an enquiry
@@ -136,10 +192,10 @@ export const Services = () => {
                     <div className="mt-6">
                         <dl className="grid grid-cols-1 md:grid-cols-4 gap-6 px-2">
                             {[
-                                ["01", "Submit", "Send your manuscript and a short synopsis through our form."],
-                                ["02", "Review", "Our editorial team reads and responds with next steps."],
-                                ["03", "Produce", "Editing, design, and printing bring the book to life."],
-                                ["04", "Publish", "We distribute to readers, schools, and bookstores."],
+                                ["01", "Submit", "Send your manuscript, or tell us about your print job."],
+                                ["02", "Review", "Our team reads and responds with next steps or a quote."],
+                                ["03", "Produce", "Editing and design, or prepress and printing, bring the job to life."],
+                                ["04", "Deliver", "We distribute your book, or deliver your finished print order."],
                             ].map(([num, title, description]) => (
                                 <div key={num} className="border-t border-navy/20 pt-4 text-left">
                                     <dt className="font-mono text-sm text-gold mb-3">
@@ -168,14 +224,14 @@ export const Services = () => {
                             <span className="block w-7 h-0.5 bg-gold"></span>
                             <span className=" text-xs uppercase font-mono text-gold">ready to start?</span>
                         </div>
-                        <h3 className="text-3xl font-semibold font-serif text-white md:text-5xl">Let's talk about your book or order.</h3>
+                        <h3 className="text-3xl font-semibold font-serif text-white md:text-5xl">Let's talk about your book or print order.</h3>
 
                         <div className=" mt-6 space-y-2 space-x-3">
                             <Link to="/Submission" onClick={refreshPage} className="inline-block border border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
                                 Submit a Manuscript
                             </Link>
                             <Link to="/Contact" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 transition-colors">
-                                Contact Us
+                                Request a Print Quote
                             </Link>
                         </div>
                     </div>

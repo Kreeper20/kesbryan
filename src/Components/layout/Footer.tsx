@@ -1,9 +1,14 @@
 import { logo } from "../../assets/Books/Imports"
 import { PhoneCall, Mail, MapPin } from "lucide-react"
+import { Link } from "react-router-dom"
 
 
 
 export const Footer = () => {
+
+  const handleRefresh = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
 
 
   return (
@@ -11,7 +16,7 @@ export const Footer = () => {
 
 
 
-      <div className="mx-auto max-w-7xl items-center px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-10">
+      <div className="mx-auto max-w-screen-2xl items-center px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-10">
 
         <div className="md:col-span-3 flex flex-col gap-4">
           <div className="flex items-center gap-3">
@@ -33,18 +38,18 @@ export const Footer = () => {
         <div className="md:col-span-2">
           <h6 className="text-xs font-mono font-bold uppercase tracking-widest text-ink mb-4">Explore</h6>
           <ul className="space-y-2 text-sm text-muted">
-            <li><a href="/books" className="hover:text-ink transition-colors">Books</a></li>
-            <li><a href="/services" className="hover:text-ink transition-colors">Services</a></li>
-            <li><a href="/about" className="hover:text-ink transition-colors">About Us</a></li>
+            <li><Link to="/books" onClick={handleRefresh} className="hover:text-ink transition-colors">Books</Link></li>
+            <li><Link to="/services" onClick={handleRefresh} className="hover:text-ink transition-colors">Services</Link></li>
+            <li><Link to="/about" onClick={handleRefresh} className="hover:text-ink transition-colors">About Us</Link></li>
           </ul>
         </div>
 
         <div className="md:col-span-2">
           <h6 className="text-xs font-mono font-bold uppercase tracking-widest text-ink mb-4">Work With Us</h6>
           <ul className="space-y-2 text-sm text-muted">
-            <li><a href="/submit" className="hover:text-ink transition-colors">Submit a Manuscript</a></li>
-            <li><a href="/contact" className="hover:text-ink transition-colors">Make an Inquiry</a></li>
-            <li><a href="/contact" className="hover:text-ink transition-colors">Contact</a></li>
+            <li><Link to="/submission" onClick={handleRefresh} className="hover:text-ink transition-colors">Submit a Manuscript</Link></li>
+            <li><Link to="/contact" onClick={handleRefresh} className="hover:text-ink transition-colors">Make an Inquiry</Link></li>
+            <li><Link to="/contact" onClick={handleRefresh} className="hover:text-ink transition-colors">Contact</Link></li>
           </ul>
         </div>
 
