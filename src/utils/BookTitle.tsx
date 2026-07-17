@@ -1,4 +1,4 @@
-import { alphabet, book10, book11, book12, book13, book14, book15, book17, book19, book2, book20, book21, book22, book3, book4, book5, book6, book7, book8, book9 } from "../assets/Books/Imports"
+import { alphabet, book10, book11, book12, book13, book15, book17, book19, book2, book20, book21, book22, book3, book4, book5, book6, book7, book8, book9 } from "../assets/Books/Imports"
 
 export const BookTitles = [
   {
