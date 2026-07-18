@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ValuesBoxes } from "../ui/ValuesBoxes"
 import { Link } from 'react-router-dom'
-import { valuesData } from "../../utils/ValueBoxesData";
+import { valuesData } from "../utils/ValueBoxesData";
 
 export const About = () => {
 

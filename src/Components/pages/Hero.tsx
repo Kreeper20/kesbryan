@@ -2,11 +2,11 @@ import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { Titles } from '../ui/Titles'
 import { book } from '../../assets/Books/Imports'
-import { BookTitles } from '../../utils/BookTitle'
+import { BookTitles } from '../utils/BookTitle'
 import { Focusboxes } from '../ui/Focusboxes'
 import { motion } from 'framer-motion'
 import { ContactBoxes } from '../ui/ContactBoxes'
-import { focusBoxesData } from '../../utils/FocusBoxesData'
+import { focusBoxesData } from '../utils/FocusBoxesData'
 
 export const Hero = () => {
     const fadeUp = {

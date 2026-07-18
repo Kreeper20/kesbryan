@@ -1,5 +1,5 @@
 import { Titles } from "../ui/Titles"
-import  { BookTitles } from "../../utils/BookTitle"
+import  { BookTitles } from "../utils/BookTitle"
 import { Link } from 'react-router-dom'
 import { motion } from "framer-motion"
 
