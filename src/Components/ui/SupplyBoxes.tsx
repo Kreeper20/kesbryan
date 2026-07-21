@@ -9,8 +9,8 @@ export const SupplyBoxes = () => {
             <div className="bg-navy-3 p-6 w-full rounded-lg shadow-md">
                 <h3 className="text-xl font-semibold mb-2 text-white">For Schools</h3>
                 <p className="text-gray-300">We supply curriculum-aligned, classroom-ready titles on reliable schedules and competitive trade terms.</p>
-            </div>
-            <div className="bg-gold p-6 w-full rounded-lg shadow-md">
+            </div> 
+            <div className="bg-gold p-6 w-full rounded-lg  shadow-md">
                 <h3 className="text-xl font-semibold mb-2 text-white">For Readers</h3>
                 <p className="text-white">We develop distinguished publications that meet the needs of diverse readerships and subject areas.</p>
             </div>

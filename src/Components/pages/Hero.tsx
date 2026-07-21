@@ -3,10 +3,9 @@ import { Link } from 'react-router-dom'
 import { Titles } from '../ui/Titles'
 import { book } from '../../assets/Books/Imports'
 import { BookTitles } from '../utils/BookTitle'
-import { Focusboxes } from '../ui/Focusboxes'
+import { PublishingFocus } from '../ui/PublishingFocus'
 import { motion } from 'framer-motion'
 import { ContactBoxes } from '../ui/ContactBoxes'
-import { focusBoxesData } from '../utils/FocusBoxesData'
 
 export const Hero = () => {
     const fadeUp = {
@@ -49,7 +48,7 @@ export const Hero = () => {
                 <motion.div
                     variants={fadeUp}
                     transition={{ duration: 0.5 }}
-                    className="relative z-10 items-center md:gap-x-32 grid lg:grid-cols-2 mx-auto px-6 md:px-16 lg:px-24 xl:px-36 "
+                    className="relative z-10 items-center md:gap-x-32 grid lg:grid-cols-2 mx-auto px-6 md:px-8 lg:px-24 xl:px-36 "
                 >
                     <section>
                         <motion.div variants={fadeUp} className="flex items-center gap-3 mt-6 mb-6">
@@ -113,7 +112,7 @@ export const Hero = () => {
 
 
             <section className="py-16 bg-cream-2">
-                <div className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-screen-2xl">
+                <div className="container mx-auto px-6 lg:px-24 xl:px-screen-2xl">
                     <div className="flex items-center gap-3 mb-4">
                         <span className="block w-7 h-0.5 bg-gold shrink-0"></span>
                         <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold">FROM THE CATALOGUE</span>
@@ -133,7 +132,7 @@ export const Hero = () => {
                         whileInView={{ opacity: 1, y: 0, scale: 1 }}
                         transition={{ duration: 2 }}
                     >
-                        {[1, 4, 13, 15].map((index) => {
+                        {[1, 4, 16, 21].map((index) => {
                             const book = BookTitles[index];
                             return (
                                 <Titles
@@ -151,7 +150,7 @@ export const Hero = () => {
             </section>
 
             <section className="py-16 bg-navy">
-                <div className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36">
+                <div className="container mx-auto px-6 md:[x] lg:px-24 xl:px-36">
                     <div className="flex items-center justify-center text-center gap-3 mb-4">
                         <span className="block w-7 h-0.5 bg-gold shrink-0"></span>
                         <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold">WHAT WE DO</span>
@@ -163,64 +162,21 @@ export const Hero = () => {
 
 
                     <div className="mt-8 flex flex-wrap justify-center gap-4">
-                        <Link to="/Books" onClick={refreshPage} className="inline-block bg-navy group text-white px-6 py-3 rounded-md border-line-light border hover:bg-navy-3 transition-colors text-sm lg:text-xl sm:text-base">
+                        <Link to="/Books" onClick={refreshPage} className="inline-block bg-navy group text-white px-6 py-3 rounded-md border-line-light border hover:bg-navy-3 transition-colors ">
                             Explore our books
                             <ArrowRight className="inline-block ml-2 hover:transition-transform group-hover:translate-x-1 duration-200" size={16} />
                         </Link>
-                        <Link to="/Services" onClick={refreshPage} className="inline-block border border-line-light text-navy bg-white px-6 py-3 rounded-md hover:bg-white/70 transition-colors text-sm lg:text-xl sm:text-base">
+                        <Link to="/Services" onClick={refreshPage} className="inline-block border border-line-light text-navy bg-white px-6 py-3 rounded-md hover:bg-white/70 transition-colors ">
                             Explore Services
                         </Link>
                     </div>
                 </div>
             </section>
 
-            <section className="py-16 bg-cream">
-                <div className="container mx-auto  px-6 md:px-6 text-center">
-                    <div className="flex items-center text-center justify-center gap-3 mb-4">
-                        <span className="block w-7 h-0.5 bg-gold shrink-0"></span>
-                        <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold">WHAT WE PUBLISH</span>
-                    </div>
-                    <h3 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-navy">Our Publishing Focus</h3>
-                    <p className="mt-4 text-sm sm:text-base lg:text-lg xl:text-xl text-navy/90">
-                        We publish a wide range of books, including fiction, non-fiction, educational materials, and children's literature.<br className="hidden md:block" /> Our titles cover various genres and topics, catering to diverse interests and age groups.
-                    </p>
-
-                    <motion.div
-                        className="mt-3 grid md:grid-cols-2 lg:grid-cols-4 justify-evenly md:gap-6 gap-4"
-                        initial="initial"
-                        whileInView="animate"
-                        viewport={{ once: true, amount: 0.18 }}
-                        variants={stagger}
-                    >
-                        {focusBoxesData.map((box) => (
-                            <Focusboxes
-                                key={box.num}
-                                num={box.num}
-                                title={box.title}
-                                description={box.description}
-                            />
-                        ))}
-
-                        <div className="h-full flex flex-col text-left relative overflow-hidden shadow-sm rounded-lg bg-navy-3 p-6 hover:shadow-lg before:absolute before:left-0 before:top-0 before:h-full before:w-1 before:bg-gold before:-translate-y-full before:transition-transform before:duration-300 before:ease-out hover:before:translate-y-0">
-                            <div className="h-full flex flex-col">
-                                <h6 className="text-gold font-mono">08</h6>
-                                <h3 className="text-lg sm:text-xl xl:text-2xl font-semibold text-white font-serif mb-1">Have another idea?</h3>
-                                <p className="text-gold-soft line-clamp-3">We welcome new and innovative concepts that align with our publishing mission.</p>
-
-                                <Link to="/Submission" onClick={refreshPage} className="mt-4 inline-flex items-center gap-2 text-gold font-mono text-sm hover:text-gold-2 transition-colors">
-                                    Submit Your Ideas
-                                    <ArrowRight size={16} />
-                                </Link>
-
-                            </div>
-                        </div>
-
-                    </motion.div>
-                </div>
-            </section>
+            <PublishingFocus />
 
             <section className="py-16 bg-cream-2">
-                <div className="container md:gap-x-32 items-center grid md:grid-cols-2 mx-auto px-6 md:px-16 lg:px-24 xl:px-36">
+                <div className="container md:gap-x-32 items-center grid md:grid-cols-2 mx-auto px-6 md:[x] lg:px-24 xl:px-36">
                     <section>
                         <div className="flex items-center gap-3 mb-4">
                             <span className="block w-7 h-0.5 bg-gold shrink-0"></span>
@@ -299,7 +255,7 @@ export const Hero = () => {
 
 
             <section className="py-12 md:py-18  bg-navy  text-white">
-                <div className="container items-center md:gap-x-32 grid md:grid-cols-2 mx-auto px-6 md:px-16 lg:px-24 xl:px-36">
+                <div className="container items-center md:gap-x-32 grid md:grid-cols-2 mx-auto px-6 md:[x] lg:px-24 xl:px-36">
                     <section>
 
                         <div className="flex items-center gap-3 mb-4">
@@ -309,7 +265,7 @@ export const Hero = () => {
                         <h1 className="text-left text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-white leading-tight">
                             Supporting education across Nigeria.
                         </h1>
-                        <p className="mt-3 font-sans text-sm sm:text-base lg:text-lg xl:text-xl text-white">
+                        <p className=" font-sans text-sm sm:text-base lg:text-lg xl:text-xl text-white">
                             We work with schools and institutions on curriculum supply, <br className="hidden md:block" /> educational materials, and bulk orders. <br className="" />  Tell us what you need and our team will respond.                        </p>
 
                         <motion.div variants={fadeUp} className=" mt-3 space-y-3 space-x-3">
@@ -362,7 +318,7 @@ export const Hero = () => {
 
             </section>
             <section className="py-16 bg-cream-2">
-                <div className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36">
+                <div className="container mx-auto px-6 md:[x] lg:px-24 xl:px-36">
                     <div className="flex items-center gap-3 mb-4">
                         <span className="block w-7 h-0.5 bg-gold shrink-0"></span>
                         <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold uppercase">get in touch</span>

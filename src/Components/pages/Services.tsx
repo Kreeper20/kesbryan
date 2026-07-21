@@ -1,6 +1,7 @@
 import { motion } from "framer-motion"
 import { SupplyBoxes } from "../ui/SupplyBoxes"
 import { Link } from 'react-router-dom'
+import { printer} from '../../assets/Books/Imports'
 
 export const Services = () => {
 
@@ -25,7 +26,7 @@ export const Services = () => {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5 }}
-                    className="relative z-10 container items-center md:gap-x-32 mx-auto px-6 md:px-16 lg:px-24 xl:px-36"
+                    className="relative z-10 container items-center md:gap-x-32 mx-auto px-6 lg:px-24 xl:px-36"
                 >
 
                     <section>
@@ -56,7 +57,7 @@ export const Services = () => {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5 }}
-                    className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36 text-left items-center "
+                    className="container mx-auto px-6  lg:px-24 xl:px-36 text-left items-center "
                 >
 
                     <div className="flex items-center gap-3 mb-2">
@@ -105,61 +106,79 @@ export const Services = () => {
             </section>
 
             <section className="py-16 bg-cream-2">
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.5 }}
-                    className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36 text-left items-center "
-                >
-
-                    <div className="flex items-center gap-3 mb-2">
-                        <span className="block w-7 h-0.5 bg-gold"></span>
-                        <span className="text-xs uppercase font-mono text-gold">for businesses & individuals</span>
+            <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5 }}
+                className="container mx-auto px-6 md:px-0 lg:px-24 xl:px-36"
+            >
+                <div className="rounded-xl overflow-hidden bg-white shadow-md md:flex">
+ 
+                    <div className="md:w-2/5 shrink-0">
+                        <img
+                            src={printer}
+                            alt="General printing services at Kesbryan"
+                            loading="lazy"
+                            className="h-64 w-full object-cover md:h-full"
+                        />
                     </div>
-                    <h3 className="text-3xl font-semibold font-serif text-navy md:text-5xl">General Printing</h3>
-                    <p className="text-sm md:text-lg text-navy">
-                        Beyond books, delivering quality print production for businesses, churches, schools, and events.
-                    </p>
-
-                    <div className="mt-6 ">
-                        <div className=" border-t border-b border-navy/20 ">
-                            <dl className="w-full  divide-y divide-navy/20">
-                                {[
-                                    [0o1, "Business Cards & Stationery", "Letterheads, business cards, and complementary slips printed to a professional finish."],
-                                    [0o2, "Brochures & Flyers", "Marketing and event materials designed and printed for businesses, schools, and organizations."],
-                                    [0o3, "Banners & Large Format", "Roll-up banners, signage, and large-format prints for events, storefronts, and campaigns."],
-                                    [0o4, "Programs & Souvenirs", "Church programs, wedding souvenirs, school materials, and event booklets."],
-                                    [0o5, "Binding & Finishing", "Spiral, perfect, and saddle-stitch binding with lamination and finishing options."],
-                                ].map(([index, title, description]) => (
-                                    <div key={index} className="grid text-left grid-cols-1 text-navy py-4">
-
-                                        <div className="flex gap-4 items-center">
-                                            <dt className="uppercase font-mono text-sm  text-gold">
-                                                0{index}
-                                            </dt>
-                                            <dt className="uppercase font-serif text-sm md:text-lg font-bold text-navy">
-                                                {title}
-                                            </dt>
-                                        </div>
-                                        <div className="ml-8">
-                                            <dd className=" text-xs md:text-base font-sans text-navy-3 m-0">
-                                                {description}
-                                            </dd>
-                                        </div>
-
-                                    </div>
-                                ))}
-                            </dl>
+ 
+                    <div className="p-8 md:p-12 text-left">
+                        <div className="flex items-center gap-3 mb-2">
+                            <span className="block w-7 h-0.5 bg-gold"></span>
+                            <span className="text-xs uppercase font-mono text-gold">for businesses & individuals</span>
                         </div>
-                        <Link to="/Contact" onClick={refreshPage} className="inline-block mt-6 bg-gold text-white font-semibold px-6 py-2 rounded-md hover:bg-gold/80 transition-colors duration-300">
-                            Get a printing quote
-                        </Link>
+                        <h3 className="text-3xl font-semibold font-serif text-navy md:text-5xl">General Printing</h3>
+                        <p className="mt-2 text-sm md:text-lg text-navy">
+                            Beyond books, delivering quality print production for businesses, churches, schools, and events.
+                        </p>
+ 
+                        <div className="mt-6">
+                            <div className="border-t border-b border-navy/20">
+                                <dl className="w-full divide-y divide-navy/20">
+                                    {[
+                                        [0o1, "Business Cards & Stationery", "Letterheads, business cards, and complementary slips printed to a professional finish."],
+                                        [0o2, "Brochures & Flyers", "Marketing and event materials designed and printed for businesses, schools, and organizations."],
+                                        [0o3, "Banners & Large Format", "Roll-up banners, signage, and large-format prints for events, storefronts, and campaigns."],
+                                        [0o4, "Programs & Souvenirs", "Church programs, wedding souvenirs, school materials, and event booklets."],
+                                        [0o5, "Binding & Finishing", "Spiral, perfect, and saddle-stitch binding with lamination and finishing options."],
+                                    ].map(([index, title, description]) => (
+                                        <div key={index} className="grid text-left grid-cols-1 text-navy py-4">
+                                            <div className="flex gap-4 items-center">
+                                                <dt className="uppercase font-mono text-sm text-gold">
+                                                    0{index}
+                                                </dt>
+                                                <dt className="uppercase font-serif text-sm md:text-lg font-bold text-navy">
+                                                    {title}
+                                                </dt>
+                                            </div>
+                                            <div className="ml-8">
+                                                <dd className="text-xs md:text-base font-sans text-navy-3 m-0">
+                                                    {description}
+                                                </dd>
+                                            </div>
+                                        </div>
+                                    ))}
+                                </dl>
+                            </div>
+                            <Link
+                                to="/Contact"
+                                onClick={refreshPage}
+                                className="inline-block mt-6 bg-gold text-white font-semibold px-6 py-2 rounded-md hover:bg-gold/80 transition-colors duration-300"
+                            >
+                                Get a printing quote
+                            </Link>
+                        </div>
                     </div>
-                </motion.div>
-            </section>
+ 
+                </div>
+            </motion.div>
+        </section>
+
+           
 
             <section className="py-16 bg-navy">
-                <motion.div className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36 text-left items-center ">
+                <motion.div className="container mx-auto px-6 md:px-0.5  lg:px-24 xl:px-36 text-left items-center ">
 
                     <div className="flex items-center text-left justify-left gap-3 mb-2">
                         <span className="block w-7 h-0.5 bg-gold"></span>
@@ -182,7 +201,7 @@ export const Services = () => {
             </section>
 
             <section className="py-16 bg-cream">
-                <motion.div className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36 text-center items-center ">
+                <motion.div className="container mx-auto px-6 md:px-0.5  lg:px-24 xl:px-36 text-center items-center ">
                     <div className="flex items-center text-center justify-center gap-3 mb-2">
                         <span className="block w-7 h-0.5 bg-gold"></span>
                         <span className=" text-xs uppercase font-mono text-gold">how we work</span>
@@ -218,7 +237,7 @@ export const Services = () => {
             </section >
 
             <section className="py-16 bg-cream-2">
-                <motion.div className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36 items-center ">
+                <motion.div className="container mx-auto px-6 md:px-0.5 lg:px-24 xl:px-36 items-center ">
                     <div className="bg-navy py-12 px-4 md:px-12 rounded-lg text-left">
                         <div className="flex items-center gap-3 mb-3">
                             <span className="block w-7 h-0.5 bg-gold"></span>

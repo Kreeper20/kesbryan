@@ -13,7 +13,7 @@ function App() {
   return (
     <>
      
-        <Header />
+    <Header />
         <main className="flex-1">
 
           <Routes>

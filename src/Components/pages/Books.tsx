@@ -70,7 +70,7 @@ export const Books = () => {
                     transition={{ duration: 0.55, ease: 'easeOut', delay: 0.15 }}
 
                     className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36 text-left items-center ">
-                    <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
                         {BookTitles.map((title, index) => (
                             <Titles key={index} title={title.title} description={title.description} author={title.author} image={title.image} />
                         ))}
