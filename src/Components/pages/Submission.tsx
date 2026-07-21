@@ -152,8 +152,8 @@ export const Submission = () => {
 
                             className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
 
-                                <input type="hidden" name="form-name" value="manuscript" />
-                                <input type="hidden" name="manuscriptpo" value="manuscript" />
+                                
+                                <input type="hidden" name="manuscript" value="manuscript" />
                                 <p className="hidden">
                                     <label>
                                         Don't fill this out: <input name="bot-field" />

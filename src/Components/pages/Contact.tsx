@@ -144,7 +144,6 @@ export const Contact = () => {
                                 onSubmit={handleSubmit}
                                 className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
 
-                                <input type="hidden" name="form-name" value="Contact" />
                                 <input type="hidden" name="contact" value="contact" />
                                 <p className="hidden">
                                     <label>
