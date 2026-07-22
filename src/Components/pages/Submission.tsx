@@ -62,10 +62,11 @@ export const Submission = () => {
 
     return (
         <>
-        <Helmet>
-            <title>Kesbryan Limited — Submit a Manuscript</title>
-            <meta name="description" content="Submit your manuscript to Kesbryan Limited for consideration. We welcome submissions from new and established authors across all categories." />
-        </Helmet>
+            <Helmet>
+                <title>Submit a Manuscript | Kesbryan Limited</title>
+                <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+                <meta name="description" content="Submit your manuscript to Kesbryan Limited for consideration. We welcome submissions from new and established authors across all categories." />
+            </Helmet>
             <motion.section
                 initial="initial"
                 animate="animate"
@@ -155,9 +156,9 @@ export const Submission = () => {
                                 encType="multipart/form-data"
                                 onSubmit={handleSubmit}
 
-                            className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
+                                className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
 
-                                
+
                                 <input type="hidden" name="manuscript" value="manuscript" />
                                 <p className="hidden">
                                     <label>
@@ -180,7 +181,7 @@ export const Submission = () => {
                                 </div>
 
                                 <div className="flex flex-col gap-1.5">
-                                    <label  className="font-semibold text-ink">
+                                    <label className="font-semibold text-ink">
                                         Email <span className="text-burgundy">*</span>
                                     </label>
                                     <input

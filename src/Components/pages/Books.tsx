@@ -28,7 +28,8 @@ export const Books = () => {
     return (
         <>
         <Helmet>
-                <title>Kesbryan Limited — Our Books</title>
+                <title>Our Books | Kesbryan Limited</title>
+                <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
                 <meta name="description" content="Explore Kesbryan Limited's collection of published works across various genres and categories. Discover educational, children's, academic, fiction, non-fiction, religious, and general interest books." />
         </Helmet>
             <motion.section

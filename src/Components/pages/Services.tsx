@@ -14,7 +14,8 @@ export const Services = () => {
     return (
         <>
         <Helmet>
-                <title>Kesbryan Limited — Printing & Publishing Services</title>
+                <title>Printing & Publishing Services | Kesbryan Limited</title>
+                <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
                 <meta name="description" content="Kesbryan Limited offers comprehensive printing and publishing services, including editorial, design, production, and distribution for authors, businesses, and schools." />
         </Helmet>
             <section id="Hero" className="relative overflow-hidden py-12 md:py-32 items-center bg-navy text-white">

@@ -61,7 +61,8 @@ export const Contact = () => {
     return (
         <>
          <Helmet>
-                <title>Kesbryan Limited — Contact Us</title>
+                <title>Contact Us | Kesbryan Limited</title>
+                <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
                 <meta name="description" content="Get in touch with Kesbryan Limited for inquiries about publishing, printing, school supplies, or general questions. We are here to assist you." />
          </Helmet>
             <motion.section
