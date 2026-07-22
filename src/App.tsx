@@ -7,13 +7,14 @@ import { Books } from './Components/pages/Books'
 import { Submission } from './Components/pages/Submission'
 import { Services } from './Components/pages/Services'
 import { Contact } from "./Components/pages/Contact";
+import { HelmetProvider } from "react-helmet-async";
 
 function App() {
 
   return (
     <>
-     
-    <Header />
+      <HelmetProvider>
+        <Header />
         <main className="flex-1">
 
           <Routes>
@@ -27,7 +28,8 @@ function App() {
 
         </main>
         <Footer />
-      
+      </HelmetProvider>
+
 
 
     </>

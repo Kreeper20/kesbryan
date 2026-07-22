@@ -1,7 +1,7 @@
 import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { FocusBook } from '../../assets/Books/Imports'
+import { FocusBook } from '../assets/Books/Imports'
 
 const refreshPage = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });

@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { ValuesBoxes } from "../ui/ValuesBoxes"
 import { Link } from 'react-router-dom'
 import { valuesData } from "../utils/ValueBoxesData";
+import { Helmet } from "react-helmet-async";
 
 export const About = () => {
 
@@ -27,6 +28,10 @@ export const About = () => {
     return (
 
         <>
+        <Helmet>
+                <title>Kesbryan Limited — About Us</title>
+                <meta name="description" content="Learn about Kesbryan Limited, a printing and publishing house in Benin City, Nigeria. Discover our values, mission, and the services we offer to authors, schools, and businesses." />
+        </Helmet>
             <motion.section id="Hero"
                 initial="initial"
                 animate="animate"
@@ -66,13 +71,13 @@ export const About = () => {
                             variants={fadeUp}
                             className="text-3xl font-semibold font-serif text-white md:text-5xl"
                         >
-                            A publishing and printing house in Benin City
+                            A printing & publishing house in Benin City
                         </motion.h3>
                         <motion.p
                             variants={fadeUp}
                             className="mt-4 text-sm md:text-lg text-gold-soft"
                         >
-                            Kesbryan Limited is a publishing and printing firm in Benin City, Edo State, Nigeria. <br className="hidden lg:block" /> The company develops
+                            Kesbryan Limited is a printing & publishing firm in Benin City, Edo State, Nigeria. <br className="hidden lg:block" /> The company develops
                             and distributes high‑quality books and produces print work for <br className="hidden lg:block" /> businesses, schools, and events,
                             helping to inform, educate, and inspire its audiences.
 
@@ -128,7 +133,7 @@ export const About = () => {
                         <div className="mt-6 border-t border-white/10">
                             <dl className="w-full divide-y divide-white/20">
                                 {[
-                                    ["TYPE", "Publishing & Printing Company"],
+                                    ["TYPE", "Printing & Publishing Company"],
                                     ["LOCATION", "Benin City, Edo State"],
                                     ["COUNTRY", "Nigeria"],
                                     ["FOCUS", "Books, Schools & Print for Business"],

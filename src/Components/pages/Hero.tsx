@@ -1,11 +1,13 @@
 import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { Titles } from '../ui/Titles'
-import { book } from '../../assets/Books/Imports'
+import { book, focus2, focus3, focus4 } from '../../assets/Books/Imports'
 import { BookTitles } from '../utils/BookTitle'
-import { PublishingFocus } from '../ui/PublishingFocus'
+import { PublishingFocus } from '../../Sections/PublishingFocus'
 import { motion } from 'framer-motion'
 import { ContactBoxes } from '../ui/ContactBoxes'
+import { PrintingFocus } from '../../Sections/PrintingFocus'
+import { Helmet } from 'react-helmet-async'
 
 export const Hero = () => {
     const fadeUp = {
@@ -29,6 +31,11 @@ export const Hero = () => {
     return (
 
         <>
+        <Helmet>
+                <title>Kesbryan Limited — Printing & Publishing House in Benin City</title>
+                <meta name="description" content="Kesbryan Limited publishes books and produces quality print work in Benin City, Edo State, for readers, schools, businesses, and events." />
+        </Helmet>
+            
             <motion.section
                 id="Hero"
                 className="relative overflow-hidden py-12 md:py-46 items-center bg-navy text-white"
@@ -53,13 +60,13 @@ export const Hero = () => {
                     <section>
                         <motion.div variants={fadeUp} className="flex items-center gap-3 mt-6 mb-6">
                             <span className="block w-7 h-0.5 bg-gold shrink-0"></span>
-                            <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold">PUBLISHERS & PRINTERS · EST. BENIN CITY</span>
+                            <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold">PRINTERS & PUBLISHERS · EST. BENIN CITY</span>
                         </motion.div>
                         <motion.h1 variants={fadeUp} className="text-left text-4xl font-bold font-serif text-white md:text-6xl">
-                            Nigerian stories & ideas, <br className="hidden" /> <span className="text-gold">published and printed to last.</span>
+                            Nigerian stories & ideas, <br className="hidden" /> <span className="text-gold">printed and published to last.</span>
                         </motion.h1>
                         <motion.p variants={fadeUp} className="mt-3 font-sans text-gold-soft text-lg">
-                            Kesbryan Limited is a publishing and printing house in <br className="hidden " /> Benin City, Edo State,
+                            Kesbryan Limited is a printing and printing house in <br className="hidden " /> Benin City, Edo State,
                             producing books that inform, educate, and inspire, <br className="hidden " /> alongside quality print work for businesses, schools, and events.
                         </motion.p>
 
@@ -132,7 +139,7 @@ export const Hero = () => {
                         whileInView={{ opacity: 1, y: 0, scale: 1 }}
                         transition={{ duration: 2 }}
                     >
-                        {[1, 4, 16, 21].map((index) => {
+                        {[1, 4, 16, 20].map((index) => {
                             const book = BookTitles[index];
                             return (
                                 <Titles
@@ -149,30 +156,8 @@ export const Hero = () => {
                 </div>
             </section>
 
-            <section className="py-16 bg-navy">
-                <div className="container mx-auto px-6 md:[x] lg:px-24 xl:px-36">
-                    <div className="flex items-center justify-center text-center gap-3 mb-4">
-                        <span className="block w-7 h-0.5 bg-gold shrink-0"></span>
-                        <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold">WHAT WE DO</span>
-                    </div>
-                    <h2 className="text-center text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-white">We publish. We print.</h2>
-                    <p className="mt-3 text-center text-sm sm:text-base lg:text-lg xl:text-xl text-white max-w-3xl mx-auto">
-                        Kesbryan Limited brings your manuscripts, business cards, banners, brochures, and school materials to print, one team, one standard, from first draft or design to finished copies in your hands.                    </p>
-
-
-
-                    <div className="mt-8 flex flex-wrap justify-center gap-4">
-                        <Link to="/Books" onClick={refreshPage} className="inline-block bg-navy group text-white px-6 py-3 rounded-md border-line-light border hover:bg-navy-3 transition-colors ">
-                            Explore our books
-                            <ArrowRight className="inline-block ml-2 hover:transition-transform group-hover:translate-x-1 duration-200" size={16} />
-                        </Link>
-                        <Link to="/Services" onClick={refreshPage} className="inline-block border border-line-light text-navy bg-white px-6 py-3 rounded-md hover:bg-white/70 transition-colors ">
-                            Explore Services
-                        </Link>
-                    </div>
-                </div>
-            </section>
-
+            
+            <PrintingFocus images={[focus2, focus4, focus3]} />
             <PublishingFocus />
 
             <section className="py-16 bg-cream-2">
@@ -214,7 +199,10 @@ export const Hero = () => {
 
                         </motion.div>
 
+
                     </section>
+
+
 
                     <aside className="order-last flex items-center justify-center md:order-last">
                         <article className="w-full max-w-md">

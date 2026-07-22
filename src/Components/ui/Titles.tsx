@@ -22,15 +22,15 @@ export const Titles = ({ title, description, author, image }: Book) => {
             </div>
             <div className="text mt-4">
                
-                <h5 className="mt-1 text-xl font-serif font-bold text-navy-3">
+                <h2 className="mt-1 text-xl font-serif font-bold text-navy-3">
                     {title}
-                </h5>
-                <p className="mt-1 text-sm italic font-mono text-navy/60">
+                </h2>
+                <h3 className="mt-1 text-sm italic font-mono text-navy/60">
                     by {author}
-                </p>
-                <p className="mt-2 text-sm font-sans text-navy/80">
+                </h3>
+                <h4 className="mt-2 text-sm font-sans text-navy/80">
                     {description}
-                </p>
+                </h4>
             </div>
         </div>
     )

@@ -2,6 +2,7 @@ import { Titles } from "../ui/Titles"
 import  { BookTitles } from "../utils/BookTitle"
 import { Link } from 'react-router-dom'
 import { motion } from "framer-motion"
+import { Helmet } from "react-helmet-async";
 
 
 const fadeUp = {
@@ -26,6 +27,10 @@ const refreshPage = () => {
 export const Books = () => {
     return (
         <>
+        <Helmet>
+                <title>Kesbryan Limited — Our Books</title>
+                <meta name="description" content="Explore Kesbryan Limited's collection of published works across various genres and categories. Discover educational, children's, academic, fiction, non-fiction, religious, and general interest books." />
+        </Helmet>
             <motion.section
                 initial="initial"
                 animate="animate"

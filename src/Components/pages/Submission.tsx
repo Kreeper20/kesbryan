@@ -1,5 +1,6 @@
 import { motion } from "framer-motion"
 import { useState, type ChangeEvent, type FormEvent } from "react";
+import { Helmet } from "react-helmet-async";
 
 
 export const Submission = () => {
@@ -61,6 +62,10 @@ export const Submission = () => {
 
     return (
         <>
+        <Helmet>
+            <title>Kesbryan Limited — Submit a Manuscript</title>
+            <meta name="description" content="Submit your manuscript to Kesbryan Limited for consideration. We welcome submissions from new and established authors across all categories." />
+        </Helmet>
             <motion.section
                 initial="initial"
                 animate="animate"

@@ -2,6 +2,7 @@ import { motion } from "framer-motion"
 import { SupplyBoxes } from "../ui/SupplyBoxes"
 import { Link } from 'react-router-dom'
 import { printer} from '../../assets/Books/Imports'
+import { Helmet } from "react-helmet-async"
 
 export const Services = () => {
 
@@ -12,6 +13,10 @@ export const Services = () => {
 
     return (
         <>
+        <Helmet>
+                <title>Kesbryan Limited — Printing & Publishing Services</title>
+                <meta name="description" content="Kesbryan Limited offers comprehensive printing and publishing services, including editorial, design, production, and distribution for authors, businesses, and schools." />
+        </Helmet>
             <section id="Hero" className="relative overflow-hidden py-12 md:py-32 items-center bg-navy text-white">
                 <div
                     className="absolute inset-0 z-0 opacity-50"
@@ -42,9 +47,9 @@ export const Services = () => {
                             <span className="block w-7 h-0.5 bg-gold"></span>
                             <span className=" text-xs font-mono text-gold">WHO WE ARE</span>
                         </div>
-                        <h3 className="text-3xl font-semibold font-serif text-white md:text-5xl">Publishing & Printing Services</h3>
+                        <h3 className="text-3xl font-semibold font-serif text-white md:text-5xl">Printing & Publishing Services</h3>
                         <p className=" text-sm md:text-lg text-gold-soft">
-                            From first draft to final print, and everything printed in between. We publish <br className="hidden lg:block" /> books for shelves and schools, and produce quality print work for businesses and institutions.
+                            From first draft to final print, and everything in between. We make <br className="hidden lg:block" />books for schools & readers  and handle top‑notch print jobs for businesses and institutions.
 
                         </p>
                     </section>

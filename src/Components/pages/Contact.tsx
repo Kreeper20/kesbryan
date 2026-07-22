@@ -1,6 +1,7 @@
 import { motion } from "framer-motion"
 import { useState, type FormEvent } from 'react';
 import { ContactBoxes } from "../ui/ContactBoxes";
+import { Helmet } from "react-helmet-async";
 
 export const Contact = () => {
 
@@ -59,6 +60,10 @@ export const Contact = () => {
 
     return (
         <>
+         <Helmet>
+                <title>Kesbryan Limited — Contact Us</title>
+                <meta name="description" content="Get in touch with Kesbryan Limited for inquiries about publishing, printing, school supplies, or general questions. We are here to assist you." />
+         </Helmet>
             <motion.section
                 id="Hero"
                 className="relative overflow-hidden py-12 md:py-32 items-center bg-navy text-white"

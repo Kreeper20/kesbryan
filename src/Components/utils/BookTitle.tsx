@@ -22,7 +22,7 @@ import {
   orphan,
   king,
   warlock,
-  littleMookra
+  tortise,
 } from "../../assets/Books/Imports"
 
 export const BookTitles = [
@@ -124,12 +124,7 @@ export const BookTitles = [
     author: "Josephine Asawanta",
     image: king
   },
-  {
-    title: "The Adventures of Little Mookra",
-    description: "Bryan Series illustrated story title.",
-    author: "John Emily Edwards",
-    image: littleMookra
-  },
+ 
   {
     title: "Age of Innocence",
     description: "Literary title by Okoemu Barnabas.",
@@ -172,5 +167,11 @@ export const BookTitles = [
     author: "Ebadan Itohan Stephanie",
     image: warlock
   },
+  {
+    title: "Tortise in the Market",
+    description: "Bryan Series illustrated story title.",
+    author: "Josephine Asawanta",
+    image: tortise
+  }
 ];
 
