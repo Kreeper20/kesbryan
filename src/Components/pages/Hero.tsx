@@ -32,7 +32,7 @@ export const Hero = () => {
 
         <>
         <Helmet>
-                <title>Kesbryan Limited — Printing & Publishing House in Benin City</title>
+                <title>Kesbryan Limited — Printers & Publishers</title>
                 <meta name="description" content="Kesbryan Limited publishes books and produces quality print work in Benin City, Edo State, for readers, schools, businesses, and events." />
         </Helmet>
             
