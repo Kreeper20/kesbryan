@@ -1,7 +1,7 @@
 import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { FocusBook } from '../assets/Books/Imports'
+import { FocusBook } from '../../assets/Books/Imports'
 
 const refreshPage = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -39,7 +39,7 @@ export const PublishingFocus = () => {
                             src={FocusBook}
                             alt="Publishing Focus"
                             loading="lazy"
-                            className="w-full h-auto rounded-lg shadow-sm"
+                            className="w-full h-auto rounded-lg shadow-sm hover:scale-101 transition-transform duration-500"
                         />
                     </motion.div>
 

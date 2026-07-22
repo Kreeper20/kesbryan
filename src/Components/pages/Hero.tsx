@@ -3,10 +3,10 @@ import { Link } from 'react-router-dom'
 import { Titles } from '../ui/Titles'
 import { book, focus2, focus3, focus4 } from '../../assets/Books/Imports'
 import { BookTitles } from '../utils/BookTitle'
-import { PublishingFocus } from '../../Sections/PublishingFocus'
+import { PublishingFocus } from '../Sections/PublishingFocus'
 import { motion } from 'framer-motion'
 import { ContactBoxes } from '../ui/ContactBoxes'
-import { PrintingFocus } from '../../Sections/PrintingFocus'
+import { PrintingFocus } from '../Sections/PrintingFocus'
 import { Helmet } from 'react-helmet-async'
 
 export const Hero = () => {
@@ -204,7 +204,7 @@ export const Hero = () => {
 
 
 
-                    <aside className="order-last flex items-center justify-center md:order-last">
+                    <aside className="order-last flex items-center justify-center md:order-last hover:scale-101 transition-transform duration-450">
                         <article className="w-full max-w-md">
                             <div className="h-full bg-navy p-6 md:p-12 rounded-lg shadow-sm hover:shadow-lg">
                                 <div className="flex items-center gap-3 mb-4">

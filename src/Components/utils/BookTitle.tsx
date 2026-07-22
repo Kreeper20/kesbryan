@@ -133,7 +133,7 @@ export const BookTitles = [
   },
   {
     title: "How Money Comes",
-    description: "Financial literacy title for children.",
+    description: "Financial literacy title.",
     author: "REV.Tony Tobore",
     image: moneycomes
   },
@@ -163,7 +163,7 @@ export const BookTitles = [
   },
   {
     title: "The War Lock",
-    description: "Fiction title with graphic cover art.",
+    description: "Fictional title.",
     author: "Ebadan Itohan Stephanie",
     image: warlock
   },
