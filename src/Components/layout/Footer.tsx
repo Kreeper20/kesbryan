@@ -26,8 +26,8 @@ export const Footer = () => {
             A book publishing company in Benin City, Edo State, producing titles that inform, educate, and inspire.
           </p>
           <div className="flex items-center gap-3 mt-2">
-            <span className="block w-6 h-0.5 bg-gold" />
-            <span className="text-xs font-mono text-gold tracking-widest">EST. BENIN CITY</span>
+            <span className="block w-6 h-0.5 bg-gold-slate" />
+            <span className="text-xs font-mono text-gold-slate tracking-widest">EST. BENIN CITY</span>
           </div>
         </div>
 
@@ -36,7 +36,7 @@ export const Footer = () => {
         <div className="hidden md:block md:col-span-1" />
 
         <div className="md:col-span-2">
-          <h6 className="text-xs font-mono font-bold uppercase tracking-widest text-ink mb-4">Explore</h6>
+          <h2 className="text-xs font-mono font-bold uppercase tracking-widest text-ink mb-4">Explore</h2>
           <ul className="space-y-2 text-sm text-muted">
             <li><Link to="/books" onClick={handleRefresh} className="hover:text-ink transition-colors">Books</Link></li>
             <li><Link to="/services" onClick={handleRefresh} className="hover:text-ink transition-colors">Services</Link></li>
@@ -45,7 +45,7 @@ export const Footer = () => {
         </div>
 
         <div className="md:col-span-2">
-          <h6 className="text-xs font-mono font-bold uppercase tracking-widest text-ink mb-4">Work With Us</h6>
+          <h2 className="text-xs font-mono font-bold uppercase tracking-widest text-ink mb-4">Work With Us</h2>
           <ul className="space-y-2 text-sm text-muted">
             <li><Link to="/submission" onClick={handleRefresh} className="hover:text-ink transition-colors">Submit a Manuscript</Link></li>
             <li><Link to="/contact" onClick={handleRefresh} className="hover:text-ink transition-colors">Make an Inquiry</Link></li>
@@ -54,21 +54,21 @@ export const Footer = () => {
         </div>
 
         <div className="md:col-span-3">
-          <h6 className="text-xs font-mono font-bold uppercase tracking-widest text-ink mb-4">Contact</h6>
+          <h2 className="text-xs font-mono font-bold uppercase tracking-widest text-ink mb-4">Contact</h2>
           <ul className="space-y-3 text-sm text-muted">
             <li className="flex items-start gap-2">
-              <MapPin size={15} className="mt-0.5 shrink-0 text-gold" />
+              <MapPin size={15} className="mt-0.5 shrink-0 text-gold-slate" />
               <span>Benin City, Edo State, Nigeria</span>
             </li>
             <li>
               <a href="mailto:kessbryan2007@gmail.com" className="flex items-center gap-2 hover:text-ink transition-colors">
-                <Mail size={15} className="shrink-0 text-gold" />
+                <Mail size={15} className="shrink-0 text-gold-slate" />
                 <span>kessbryan2007@gmail.com</span>
               </a>
             </li>
             <li>
               <a href="tel:+2348052484411" className="flex items-center gap-2 hover:text-ink transition-colors">
-                <PhoneCall size={15} className="shrink-0 text-gold" />
+                <PhoneCall size={15} className="shrink-0 text-gold-slate" />
                 <span>+234 805 248 4411</span>
               </a>
             </li>

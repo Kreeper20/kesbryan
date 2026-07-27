@@ -79,7 +79,7 @@ export const PublishingFocus = () => {
                             <Link
                                 to="/Books"
                                 onClick={refreshPage}
-                                className="inline-flex items-center gap-2 bg-navy text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors text-sm md:text-base"
+                                className="inline-flex duration-300 items-center gap-2 bg-navy text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors text-sm md:text-base"
                             >
                                 View all titles
                                 <ArrowRight size={16} />
@@ -87,7 +87,7 @@ export const PublishingFocus = () => {
                             <Link
                                 to="/Submission"
                                 onClick={refreshPage}
-                                className="inline-flex items-center gap-2 text-gold font-mono text-sm hover:text-gold-2 transition-colors"
+                                className="inline-flex duration-300 items-center gap-2 text-gold font-mono text-sm hover:text-gold-2 transition-colors"
                             >
                                 Have another idea? Submit it
                                 <ArrowRight size={16} />

@@ -1,8 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import "fonts.css";
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #faf6ee;
+   --color-paper: #faf6ee;
   --color-cream: #f3ece0;
   --color-cream-2: #ece1cf;
   --color-white: #fffdf8;
@@ -11,9 +11,10 @@
   --color-navy-2: #0e1d30;
   --color-navy-3: #1f3a59;
 
-  --color-gold: #b08433;
+  --color-gold: #B28737;
   --color-gold-2: #c79f53;
   --color-gold-soft: #e7d4a8;
+  --color-gold-slate: #886422;
 
   --color-brown: #6b5135;
   --color-burgundy: #6c2c33;
@@ -21,7 +22,7 @@
 
   --color-ink: #211f1a;
   --color-ink-2: #3c372f;
-  --color-muted: #756b5b;
+  --color-muted: #6b6153;
   --color-muted-2: #9a9080;
 
   --color-line: rgb(20 40 63 / 14%);
