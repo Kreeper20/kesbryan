@@ -27,6 +27,12 @@ export const Route = createRootRoute({
     ],
   }),
   component: RootComponent,
+    notFoundComponent: () => (
+      <RootDocument>
+        <h1>404 - Not Found</h1>
+      </RootDocument>
+    ),
+
 })
 
 function RootComponent() {
