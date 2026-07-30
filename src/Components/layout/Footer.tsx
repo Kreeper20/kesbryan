@@ -1,6 +1,6 @@
 import { logo } from "../../assets/Books/Imports"
 import { PhoneCall, Mail, MapPin } from "lucide-react"
-import { Link } from "react-router-dom"
+import { Link } from "@tanstack/react-router"
 
 
 
@@ -16,7 +16,7 @@ export const Footer = () => {
 
 
 
-      <div className="mx-auto max-w-screen-2xl items-center px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-10">
+      <div className="mx-auto max-w-7xl items-center px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-10">
 
         <div className="md:col-span-3 flex flex-col gap-4">
           <div className="flex items-center gap-3">

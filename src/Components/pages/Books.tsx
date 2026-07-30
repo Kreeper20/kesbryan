@@ -1,6 +1,6 @@
 import { Titles } from "../ui/Titles"
 import  { BookTitles } from "../utils/BookTitle"
-import { Link } from 'react-router-dom'
+import { Link } from '@tanstack/react-router'
 import { motion } from "framer-motion"
 import { Helmet } from "react-helmet-async";
 
@@ -94,10 +94,10 @@ export const Books = () => {
 
 
                     <div className=" mt-3 space-y-2 md:space-y-0 md:flex md:justify-center md:gap-4">
-                        <Link to="/Submission" onClick={refreshPage} className="inline-block border group border-line-light bg-navy w-2xs  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
+                        <Link to="/submission" onClick={refreshPage} className="inline-block border group border-line-light bg-navy w-2xs  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
                             Submit a Manuscript
                         </Link>
-                        <Link to="/Contact" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 w-2xs rounded-md hover:bg-white/70 transition-colors">
+                        <Link to="/contact" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 w-2xs rounded-md hover:bg-white/70 transition-colors">
                             Contact Us
                         </Link>
                     </div>

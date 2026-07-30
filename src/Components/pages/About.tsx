@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { ValuesBoxes } from "../ui/ValuesBoxes"
-import { Link } from 'react-router-dom'
+import { Link } from '@tanstack/react-router'
 import { valuesData } from "../utils/ValueBoxesData";
 import { Helmet } from "react-helmet-async";
 
@@ -164,10 +164,10 @@ export const About = () => {
                 <div className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36 text-center items-center ">
                     <h3 className="text-3xl font-semibold font-serif text-navy md:text-5xl">Work with Kesbryan</h3>
                     <div className=" mt-3 space-y-2 md:space-y-0 md:flex md:justify-center md:gap-4">
-                        <Link to="/Submission" onClick={refreshPage} className="inline-block border group border-line-light bg-navy w-2xs  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
+                        <Link to="/submission" onClick={refreshPage} className="inline-block border group border-line-light bg-navy w-2xs  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
                             Submit a Manuscript
                         </Link>
-                        <Link to="/Contact" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 w-2xs rounded-md hover:bg-white/70 transition-colors">
+                        <Link to="/contact" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 w-2xs rounded-md hover:bg-white/70 transition-colors">
                             Contact Us
                         </Link>
                     </div>

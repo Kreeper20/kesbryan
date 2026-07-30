@@ -1,4 +1,5 @@
-import { NavLink } from "react-router-dom"
+import { Link } from "@tanstack/react-router";
+import { NavLink } from "../utils/NavLink"
 import { useEffect, useRef, useState } from "react"
 
 
@@ -17,17 +18,17 @@ export const Nav = ({ onNavigate }: { onNavigate?: () => void }) => {
 
     return (
         <>
-            <NavLink className={linkClass} to="/Books" onClick={handleRefresh}>Books</NavLink>
-            <NavLink className={linkClass} to="/Services" onClick={handleRefresh}>Services</NavLink>
-            <NavLink className={linkClass} to="/About" onClick={handleRefresh}>About</NavLink>
-            <NavLink className={linkClass} to="/Contact" onClick={handleRefresh}>Contact</NavLink>
-            <NavLink
-                to="/Submission"
+            <NavLink  to="/books" >Books</NavLink>
+            <NavLink  to="/services" >Services</NavLink>
+            <NavLink  to="/about" >About</NavLink>
+            <NavLink to="/contact" >Contact</NavLink>
+            <Link
+                to="/submission"
                 onClick={handleRefresh}
                 className="lg:hidden bg-gold text-white text-center font-semibold px-6 py-2 rounded-md whitespace-nowrap hover:bg-gold/90 transition-colors shrink-0"
             >
                 Submit a Manuscript
-            </NavLink>
+            </Link>
 
 
         </>

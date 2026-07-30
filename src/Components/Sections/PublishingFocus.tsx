@@ -1,5 +1,5 @@
 import { ArrowRight } from 'lucide-react'
-import { Link } from 'react-router-dom'
+import { Link } from '@tanstack/react-router'
 import { motion } from 'framer-motion'
 import { FocusBook } from '../../assets/Books/Imports'
 
@@ -77,7 +77,7 @@ export const PublishingFocus = () => {
 
                         <motion.div variants={fadeUp} className="mt-8 flex flex-wrap items-center gap-6">
                             <Link
-                                to="/Books"
+                                to="/books"
                                 onClick={refreshPage}
                                 className="inline-flex duration-300 items-center gap-2 bg-navy text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors text-sm md:text-base"
                             >
@@ -85,7 +85,7 @@ export const PublishingFocus = () => {
                                 <ArrowRight size={16} />
                             </Link>
                             <Link
-                                to="/Submission"
+                                to="/submission"
                                 onClick={refreshPage}
                                 className="inline-flex duration-300 items-center gap-2 text-gold font-mono text-sm hover:text-gold-2 transition-colors"
                             >

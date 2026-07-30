@@ -1,5 +1,5 @@
 import { ArrowRight } from 'lucide-react'
-import { Link } from 'react-router-dom'
+import { Link } from '@tanstack/react-router'
 import { Titles } from '../ui/Titles'
 import { book, focus2, focus3, focus4 } from '../../assets/Books/Imports'
 import { BookTitles } from '../utils/BookTitle'
@@ -72,11 +72,11 @@ export const Hero = () => {
                         </motion.p>
 
                         <motion.div variants={fadeUp} className=" mt-3 md:mt-6 space-y-3 space-x-3">
-                            <Link to="/Books" onClick={refreshPage} className="inline-block bg-navy group text-white px-6 py-3 rounded-md border-line-light border hover:bg-navy-3 duration-300 transition-colors">
+                            <Link to="/books" onClick={refreshPage} className="inline-block bg-navy group text-white px-6 py-3 rounded-md border-line-light border hover:bg-navy-3 duration-300 transition-colors">
                                 Explore our books
                                 <ArrowRight className="inline-block ml-2 hover:transition-transform group-hover:translate-x-1 duration-200" size={16} />
                             </Link>
-                            <Link to="/Submission" onClick={refreshPage} className="inline-block border border-line-light text-navy bg-white px-6 py-3 rounded-md hover:bg-white/70 duration-300 transition-colors">
+                            <Link to="/submission" onClick={refreshPage} className="inline-block border border-line-light text-navy bg-white px-6 py-3 rounded-md hover:bg-white/70 duration-300 transition-colors">
                                 Submit a manuscript
                             </Link>
                         </motion.div>
@@ -129,7 +129,7 @@ export const Hero = () => {
                     <p className="text-base sm:text-lg xl:text-xl text-navy/90">
                         A selection of books from our list
                     </p>
-                    <Link to="/Books" onClick={refreshPage} className="mt-4 inline-flex items-center gap-2 text-gold-slate font-mono text-sm hover:text-gold-2 transition-colors">
+                    <Link to="/books" onClick={refreshPage} className="mt-4 inline-flex items-center gap-2 text-gold-slate font-mono text-sm hover:text-gold-2 transition-colors">
                         View all titles
                         <ArrowRight size={16} />
                     </Link>
@@ -190,11 +190,11 @@ export const Hero = () => {
                         </div>
 
                         <motion.div variants={fadeUp} className=" mt-4 space-y-2 space-x-3 mb-6">
-                            <Link to="/Submission" onClick={refreshPage} className="inline-block border group border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 duration-300 transition-colors text-sm sm:text-base">
+                            <Link to="/submission" onClick={refreshPage} className="inline-block border group border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 duration-300 transition-colors text-sm sm:text-base">
                                 Submit a manuscript
                                 <ArrowRight className="inline-block ml-2 hover:transition-transform group-hover:translate-x-1 duration-200" size={16} />
                             </Link>
-                            <Link to="/Services" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 duration-300 transition-colors text-sm sm:text-base">
+                            <Link to="/services" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 duration-300 transition-colors text-sm sm:text-base">
                                 Our Services
                             </Link>
 
@@ -258,11 +258,11 @@ export const Hero = () => {
                             We work with schools and institutions on curriculum supply, <br className="hidden md:block" /> educational materials, and bulk orders. <br className="" />  Tell us what you need and our team will respond.                        </p>
 
                         <motion.div variants={fadeUp} className=" mt-3 space-y-3 space-x-3">
-                            <Link to="/Contact" onClick={refreshPage} className="inline-block border group border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors text-sm sm:text-base duration-300">
+                            <Link to="/contact" onClick={refreshPage} className="inline-block border group border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors text-sm sm:text-base duration-300">
                                 Make an enquiry
                                 <ArrowRight className="inline-block ml-2 hover:transition-transform group-hover:translate-x-1 duration-200" size={16} />
                             </Link>
-                            <Link to="/Services" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 transition-colors text-sm sm:text-base duration-300">
+                            <Link to="/services" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 transition-colors text-sm sm:text-base duration-300">
                                 Trade & Bulk Orders
                             </Link>
 
@@ -314,7 +314,7 @@ export const Hero = () => {
                     </div>
                     <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-navy">Contact Kesbryan</h2>
 
-                    <Link to="/Contact" onClick={refreshPage} className="mt-4 inline-flex items-center gap-2 text-gold-slate font-mono text-sm duration-300 hover:text-gold-2 transition-colors">
+                    <Link to="/contact" onClick={refreshPage} className="mt-4 inline-flex items-center gap-2 text-gold-slate font-mono text-sm duration-300 hover:text-gold-2 transition-colors">
                         Contact
                         <ArrowRight size={16} />
                     </Link>

@@ -1,6 +1,6 @@
 import { motion } from "framer-motion"
 import { SupplyBoxes } from "../ui/SupplyBoxes"
-import { Link } from 'react-router-dom'
+import { Link } from '@tanstack/react-router'
 import { printer} from '../../assets/Books/Imports'
 import { Helmet } from "react-helmet-async"
 
@@ -168,7 +168,7 @@ export const Services = () => {
                                 </dl>
                             </div>
                             <Link
-                                to="/Contact"
+                                to="/contact"
                                 onClick={refreshPage}
                                 className="inline-block mt-6 bg-gold text-white font-semibold px-6 py-2 rounded-md hover:bg-gold/80 transition-colors duration-300"
                             >
@@ -197,7 +197,7 @@ export const Services = () => {
 
                     <div className="mt-6 ">
                         <SupplyBoxes />
-                        <Link to="/Contact" onClick={refreshPage} className="inline-block mt-6 bg-gold text-white font-semibold px-6 py-2 rounded-md hover:bg-gold/80 transition-colors duration-300">
+                        <Link to="/contact" onClick={refreshPage} className="inline-block mt-6 bg-gold text-white font-semibold px-6 py-2 rounded-md hover:bg-gold/80 transition-colors duration-300">
                             Make an enquiry
                         </Link>
                     </div>
@@ -252,10 +252,10 @@ export const Services = () => {
                         <h3 className="text-3xl font-semibold font-serif text-white md:text-5xl">Let's talk about your book or print order.</h3>
 
                         <div className=" mt-6 space-y-2 space-x-3">
-                            <Link to="/Submission" onClick={refreshPage} className="inline-block border border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
+                            <Link to="/submission" onClick={refreshPage} className="inline-block border border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
                                 Submit a Manuscript
                             </Link>
-                            <Link to="/Contact" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 transition-colors">
+                            <Link to="/contact" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 transition-colors">
                                 Request a Print Quote
                             </Link>
                         </div>
