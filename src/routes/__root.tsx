@@ -23,6 +23,7 @@ export const Route = createRootRoute({
       },
       {
         title: 'Kesbryan Limited',
+        description: "Kesbryan Limited publishes books and produces quality print work in Benin City, Edo State, for readers, schools, businesses, and events."
       },
     ],
   }),
