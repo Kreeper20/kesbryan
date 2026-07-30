@@ -6,11 +6,10 @@ import { tanstackStart } from '@tanstack/react-start/plugin/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  server: {
+  plugins: [tanstackStart(), react(), tailwindcss()], server: {
     port: 3000,
   },
   resolve: {
     tsconfigPaths: true,
-  },
-  plugins: [tanstackStart(), react(), tailwindcss()],
+  }
 })
