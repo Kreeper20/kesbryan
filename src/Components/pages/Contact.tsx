@@ -57,11 +57,11 @@ export const Contact = () => {
 
     return (
         <>
-         <Helmet>
+            <Helmet>
                 <title>Contact Us | Kesbryan Limited</title>
                 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
                 <meta name="description" content="Get in touch with Kesbryan Limited for inquiries about publishing, printing, school supplies, or general questions. We are here to assist you." />
-         </Helmet>
+            </Helmet>
             <motion.section
                 id="Hero"
                 className="relative overflow-hidden py-12 md:py-32 items-center bg-navy text-white"
@@ -96,7 +96,7 @@ export const Contact = () => {
                             Contact us
                         </motion.h3>
                         <motion.p className=" text-sm md:text-lg text-gold-soft" variants={fadeUp}>
-                            Whether you're an author looking to publish, a business needing custom print, <br className="hidden lg:block" /> 
+                            Whether you're an author looking to publish, a business needing custom print, <br className="hidden lg:block" />
                             a school or institution in need of educational materials, or a reader who loves great books, we’d love to hear from you.
                         </motion.p>
                     </motion.section>
@@ -129,8 +129,8 @@ export const Contact = () => {
                         <motion.p
                             variants={fadeUp}
                             className=" text-sm md:text-lg text-navy">
-                            Tell us a little about what you need and we'll get back to you as soon as possible. 
-                             Whether it's a manuscript question, a print job, a trade or school order, or a general inquiry.
+                            Tell us a little about what you need and we'll get back to you as soon as possible.
+                            Whether it's a manuscript question, a print job, a trade or school order, or a general inquiry.
                         </motion.p>
                     </motion.section>
 
@@ -140,7 +140,7 @@ export const Contact = () => {
                         <div className="bg-white rounded-lg shadow-md w-full max-w-2xl p-6 md:p-10">
 
                             <form
-                                name="Contact"
+                                name="contact"
                                 method="POST"
                                 data-netlify="true"
                                 netlify-honeypot="bot-field"
@@ -148,15 +148,6 @@ export const Contact = () => {
                                 className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
 
                                 <input type="hidden" name="contact" value="contact" />
-                                <p className="hidden">
-                                    <label>
-                                        Don't fill this out: <input name="bot-field" />
-                                    </label>
-                                </p>
-
-
-
-
                                 <div className="flex flex-col gap-1.5">
                                     <label className="font-semibold text-ink">
                                         Full Name <span className="text-burgundy">*</span>
