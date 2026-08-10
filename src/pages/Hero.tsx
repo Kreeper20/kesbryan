@@ -1,12 +1,12 @@
 import { ArrowRight } from 'lucide-react'
 import { Link } from '@tanstack/react-router'
-import { Titles } from '../ui/Titles'
-import { book, focus2, focus3, focus4 } from '../../assets/Books/Imports'
-import { BookTitles } from '../utils/BookTitle'
-import { PublishingFocus } from '../Sections/PublishingFocus'
+import { Titles } from '../Components/ui/Titles'
+import { book, focus2, focus3, focus4 } from '../assets/Books/Imports'
+import { BookTitles } from '../Components/utils/BookTitle'
+import { PublishingFocus } from '../Components/Sections/PublishingFocus'
 import { motion } from 'framer-motion'
-import { ContactBoxes } from '../ui/ContactBoxes'
-import { PrintingFocus } from '../Sections/PrintingFocus'
+import { ContactBoxes } from '../Components/ui/ContactBoxes'
+import { PrintingFocus } from '../Components/Sections/PrintingFocus'
 import { Helmet } from 'react-helmet-async'
 
 export const Hero = () => {

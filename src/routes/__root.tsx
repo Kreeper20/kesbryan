@@ -11,6 +11,7 @@ import {
 import { Header } from '../Components/layout/Header'
 import { Footer } from '../Components/layout/Footer'
 
+
 export const Route = createRootRoute({
   head: () => ({
     meta: [

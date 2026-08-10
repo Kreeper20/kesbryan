@@ -1,6 +1,6 @@
 import { motion } from "framer-motion"
 import { useState, type FormEvent } from 'react';
-import { ContactBoxes } from "../ui/ContactBoxes";
+import { ContactBoxes } from "../Components/ui/ContactBoxes";
 import { Helmet } from "react-helmet-async";
 
 export const Contact = () => {

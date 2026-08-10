@@ -1,5 +1,5 @@
-import { Titles } from "../ui/Titles"
-import  { BookTitles } from "../utils/BookTitle"
+import { Titles } from "../Components/ui/Titles"
+import  { BookTitles } from "../Components/utils/BookTitle"
 import { Link } from '@tanstack/react-router'
 import { motion } from "framer-motion"
 import { Helmet } from "react-helmet-async";

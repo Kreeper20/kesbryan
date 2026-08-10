@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
-import { ValuesBoxes } from "../ui/ValuesBoxes"
+import { ValuesBoxes } from "../Components/ui/ValuesBoxes"
 import { Link } from '@tanstack/react-router'
-import { valuesData } from "../utils/ValueBoxesData";
+import { valuesData } from "../Components/utils/ValueBoxesData";
 import { Helmet } from "react-helmet-async";
 
 export const About = () => {

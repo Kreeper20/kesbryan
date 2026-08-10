@@ -1,7 +1,7 @@
 import { motion } from "framer-motion"
-import { SupplyBoxes } from "../ui/SupplyBoxes"
+import { SupplyBoxes } from "../Components/ui/SupplyBoxes"
 import { Link } from '@tanstack/react-router'
-import { printer} from '../../assets/Books/Imports'
+import { printer} from '../assets/Books/Imports'
 import { Helmet } from "react-helmet-async"
 
 export const Services = () => {
