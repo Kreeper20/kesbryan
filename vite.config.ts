@@ -18,7 +18,7 @@ export default defineConfig({
     }),
     viteReact(),
     nitro({
-      preset: 'vercel',
+      preset: 'netlify',
     }),
   ],
 })
