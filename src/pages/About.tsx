@@ -30,7 +30,6 @@ export const About = () => {
         <>
         <Helmet>
                 <title>About Us | Kesbryan Limited</title>
-                <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
                 <meta name="description" content="Learn about Kesbryan Limited, a printing and publishing house in Benin City, Nigeria. Discover our values, mission, and the services we offer to authors, schools, and businesses." />
         </Helmet>
             <motion.section id="Hero"

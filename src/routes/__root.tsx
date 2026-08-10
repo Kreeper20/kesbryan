@@ -10,6 +10,7 @@ import {
 } from '@tanstack/react-router'
 import { Header } from '../Components/layout/Header'
 import { Footer } from '../Components/layout/Footer'
+import { Helmet } from 'react-helmet-async'
 
 
 export const Route = createRootRoute({
@@ -22,15 +23,17 @@ export const Route = createRootRoute({
         name: 'viewport',
         content: 'width=device-width, initial-scale=1',
       },
-      {
-        title: 'Kesbryan Limited',
-        description: "Kesbryan Limited publishes books and produces quality print work in Benin City, Edo State, for readers, schools, businesses, and events."
-      },
+    ],
+    links: [
+      { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
     ],
   }),
   component: RootComponent,
     notFoundComponent: () => (
       <RootDocument>
+        <Helmet>
+          <title>Page Not Found | Kesbryan Limited</title>
+        </Helmet>
         <h1>404 - Not Found</h1>
       </RootDocument>
     ),

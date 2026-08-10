@@ -59,7 +59,6 @@ export const Contact = () => {
         <>
             <Helmet>
                 <title>Contact Us | Kesbryan Limited</title>
-                <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
                 <meta name="description" content="Get in touch with Kesbryan Limited for inquiries about publishing, printing, school supplies, or general questions. We are here to assist you." />
             </Helmet>
             <motion.section
@@ -147,7 +146,7 @@ export const Contact = () => {
                                 onSubmit={handleSubmit}
                                 className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
 
-                                <input type="hidden" name="contact" value="contact" />
+                                <input type="hidden" name="form-name" value="contact" />
                                 <div className="flex flex-col gap-1.5">
                                     <label className="font-semibold text-ink">
                                         Full Name <span className="text-burgundy">*</span>

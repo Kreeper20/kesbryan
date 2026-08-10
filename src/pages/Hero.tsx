@@ -33,7 +33,6 @@ export const Hero = () => {
         <>
         <Helmet>
                 <title>Printers & Publishers | Kesbryan Limited</title>
-                <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
                 <meta name="description" content="Kesbryan Limited publishes books and produces quality print work in Benin City, Edo State, for readers, schools, businesses, and events." />
         </Helmet>
             

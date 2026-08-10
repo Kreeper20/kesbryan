@@ -64,7 +64,6 @@ export const Submission = () => {
         <>
             <Helmet>
                 <title>Submit a Manuscript | Kesbryan Limited</title>
-                <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
                 <meta name="description" content="Submit your manuscript to Kesbryan Limited for consideration. We welcome submissions from new and established authors across all categories." />
             </Helmet>
             <motion.section
@@ -157,7 +156,7 @@ export const Submission = () => {
                                 onSubmit={handleSubmit}
                                 className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-navy-3">
 
-                                <input type="hidden" name="manuscript" value="manuscript" />
+                               <input type="hidden" name="form-name" value="manuscript" />
                                 <div className="flex flex-col gap-1.5">
                                     <label className="font-semibold text-ink">
                                         Full Name <span className="text-burgundy">*</span>
