@@ -20,18 +20,14 @@ export const About = () => {
         },
     }
 
-    const refreshPage = () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    };
-
 
     return (
 
         <>
-        <Helmet>
+            <Helmet>
                 <title>About Us | Kesbryan Limited</title>
                 <meta name="description" content="Learn about Kesbryan Limited, a printing and publishing house in Benin City, Nigeria. Discover our values, mission, and the services we offer to authors, schools, and businesses." />
-        </Helmet>
+            </Helmet>
             <motion.section id="Hero"
                 initial="initial"
                 animate="animate"
@@ -47,11 +43,7 @@ export const About = () => {
                         maskImage: 'radial-gradient(120% 90% at 78% 18%, #000 0%, transparent 62%)',
                     }}
                 />
-                <motion.div
-
-                    className="relative z-10 container items-center md:gap-x-32 mx-auto px-6 md:px-16 lg:px-24 xl:px-36">
-
-
+                <motion.div className="container items-center mx-auto px-6 max-w-7xl lg:px-12">
                     <motion.section variants={stagger} initial="initial" animate="animate">
                         <div className="flex w-full gap-2 text-gold-soft group font-mono text-[10px] mb-4 md:mb-7">
                             <a href="/" className="">
@@ -69,16 +61,16 @@ export const About = () => {
                         </motion.div>
                         <motion.h3
                             variants={fadeUp}
-                            className="text-3xl font-semibold font-serif text-white md:text-5xl"
+                            className="text-3xl font-semibold font-serif text-white md:text-5xl max-w-2xl"
                         >
                             A printing & publishing house in Benin City
                         </motion.h3>
                         <motion.p
                             variants={fadeUp}
-                            className="mt-4 text-sm md:text-lg text-gold-soft"
+                            className="mt-4 text-base xl:text-lg text-gold-soft max-w-2xl"
                         >
-                            Kesbryan Limited is a printing & publishing firm in Benin City, Edo State, Nigeria. <br className="hidden lg:block" /> The company develops
-                            and distributes high‑quality books and produces print work for <br className="hidden lg:block" /> businesses, schools, and events,
+                            Kesbryan Limited is a printing & publishing firm in Benin City, Edo State, Nigeria. The company develops
+                            and distributes high‑quality books and produces print work for businesses, schools, and events,
                             helping to inform, educate, and inspire its audiences.
 
                         </motion.p>
@@ -90,15 +82,15 @@ export const About = () => {
 
 
             <section className="py-16 bg-cream">
-                <div className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36 text-center">
+                <div className="container mx-auto px-6 max-w-7xl lg:px-12 text-center">
                     <div className="flex items-center justify-center gap-3 mb-4">
                         <span className="block w-7 h-0.5 bg-gold"></span>
                         <span className=" text-xs font-mono text-gold">OUR VALUES</span>
                     </div>
                     <h3 className="text-3xl font-semibold font-serif text-navy md:text-5xl">What we stand for</h3>
-                    <p className=" text-sm md:text-lg text-wrap text-navy-soft">
-                        At Kesbryan Limited, we are committed to upholding the  highest standards of integrity,<br className="hidden lg:block" /> quality, and excellence in every book we publish and every job we print.
-                        We believe in fostering a culture of creativity, <br className="hidden lg:block" />  collaboration, and continuous learning, and we strive to make  a positive impact on the communities we serve.
+                    <p className=" text-base xl:text-lg max-w-4xl mx-auto text-wrap text-navy-3">
+                        At Kesbryan Limited, we are committed to upholding the  highest standards of integrity, quality, and excellence in every book we publish and every job we print.
+                        We believe in fostering a culture of creativity, collaboration, and continuous learning, and we strive to make  a positive impact on the communities we serve.
                     </p>
 
                     <div className="mt-3 md:mt-6 grid md:grid-cols-2 lg:grid-cols-3 justify-evenly md:gap-3 gap-4">
@@ -115,7 +107,7 @@ export const About = () => {
             </section>
 
             <section className="py-16 bg-navy">
-                <div className="container mx-auto grid grid-cols-2 px-6 md:px-16 lg:px-24 xl:px-36 items-center text-left justify-start">
+                <div className="container mx-auto grid grid-cols-2 px-6 max-w-7xl lg:px-12 items-center text-left justify-start">
                     <section className="col-span-2 md:col-span-1">
                         <div className="flex  items-center gap-3 mb-4">
                             <span className="block w-7 h-0.5 bg-gold"></span>
@@ -160,13 +152,13 @@ export const About = () => {
             </section>
 
             <section className="py-8 bg-cream">
-                <div className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36 text-center items-center ">
+                <div className="container mx-auto px-6 max-w-7xl lg:px-12 text-center items-center ">
                     <h3 className="text-3xl font-semibold font-serif text-navy md:text-5xl">Work with Kesbryan</h3>
                     <div className=" mt-3 space-y-2 md:space-y-0 md:flex md:justify-center md:gap-4">
-                        <Link to="/submission" onClick={refreshPage} className="inline-block border group border-line-light bg-navy w-2xs  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
+                        <Link to="/submission" className="inline-block border group border-line-light bg-navy w-2xs  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
                             Submit a Manuscript
                         </Link>
-                        <Link to="/contact" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 w-2xs rounded-md hover:bg-white/70 transition-colors">
+                        <Link to="/contact" className="inline-block bg-white text-navy px-6 py-3 w-2xs rounded-md hover:bg-white/70 transition-colors">
                             Contact Us
                         </Link>
                     </div>

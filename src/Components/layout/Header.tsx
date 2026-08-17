@@ -5,9 +5,6 @@ import { motion } from 'framer-motion'
 
 export const Header = () => {
 
-    const handleRefresh = () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
     return (
         <motion.header
             initial={{ opacity: 0, y: -20 }}
@@ -15,15 +12,14 @@ export const Header = () => {
             transition={{ duration: 0.5 }}
             className="sticky top-0 z-100 w-full border-b border-line-light bg-cream-2 backdrop-blur-sm shadow-xs shadow-navy-3"
         >
-            <motion.div className="mx-auto flex h-16 max-w-screen-2xl items-center  px-4">
-                <Link to="/" onClick={handleRefresh} className="shrink-0">
+            <motion.div className="mx-auto flex h-16 max-w-screen-2xl lg:px-12 items-center  px-4">
+                <Link to="/" className="shrink-0">
                     <img src={logo} alt="Kesbryan Logo" className="h-12 w-36 block cursor-pointer " />
                 </Link>
                 <div className="flex-1" />
                 <Mobilenav/>
                 <Link
                     to="/submission"
-                    onClick={handleRefresh}
                     className="hidden lg:inline-block bg-gold text-white font-semibold px-6 py-2 rounded-md whitespace-nowrap hover:bg-gold/90 transition-colors shrink-0"
                 >
                     Submit a Manuscript

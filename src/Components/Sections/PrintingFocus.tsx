@@ -7,10 +7,6 @@ type ListingHeroProps = {
     images: string[]
 }
 
-const refreshPage = () => {
-    window.scrollTo(0, 0);
-}
-
 const fadeUp = {
     initial: { opacity: 0, y: 20 },
     animate: { opacity: 1, y: 0 },
@@ -24,7 +20,7 @@ export const PrintingFocus = ({
 
     return (
         <section className="py-16 bg-navy">
-            <div className="container mx-auto px-6 md:[x] lg:px-24 xl:px-36">
+            <div className="container mx-auto px-6 max-w-7xl lg:px-12">
                 <div className="hidden md:grid md:grid-cols-2 gap-6 items-center">
                     <motion.div
                         initial="initial"
@@ -44,11 +40,11 @@ export const PrintingFocus = ({
                              and school materials to print, one team, one standard, from first draft or design to finished copies in your hands.
                         </motion.p>
                         <motion.div variants={fadeUp} className="mt-8 flex flex-wrap justify-start gap-4">
-                            <Link to="/contact" onClick={refreshPage} className="inline-block bg-navy group text-white px-6 py-3 rounded-md border-line-light border hover:bg-navy-3 duration-300 transition-colors ">
+                            <Link to="/contact" className="inline-block bg-navy group text-white px-6 py-3 rounded-md border-line-light border hover:bg-navy-3 duration-300 transition-colors ">
                                 Get Priniting Quote
                                 <ArrowRight className="inline-block ml-2 hover:transition-transform group-hover:translate-x-1 duration-200" size={16} />
                             </Link>
-                            <Link to="/services" onClick={refreshPage} className="inline-block border border-line-light text-navy bg-white px-6 py-3 rounded-md hover:bg-white/70 duration-300 transition-colors ">
+                            <Link to="/services" className="inline-block border border-line-light text-navy bg-white px-6 py-3 rounded-md hover:bg-white/70 duration-300 transition-colors ">
                                 Explore Services
                             </Link>
                         </motion.div>
@@ -103,11 +99,11 @@ export const PrintingFocus = ({
                         Kesbryan Limited brings your manuscripts, business cards, banners, brochures, and school materials to print, one team, one standard, from first draft or design to finished copies in your hands.
                     </p>
                     <motion.div variants={fadeUp} className="mt-4 grid grid-cols-1 text-center justify-center gap-4">
-                        <Link to="/contact" onClick={refreshPage} className="bg-navy group text-white px-6 py-3 rounded-md border-line-light border hover:bg-navy-3 duration-300 transition-colors ">
+                        <Link to="/contact" className="bg-navy group text-white px-6 py-3 rounded-md border-line-light border hover:bg-navy-3 duration-300 transition-colors ">
                             Get Printing Quote
                             <ArrowRight className="inline-block ml-2 hover:transition-transform group-hover:translate-x-1 duration-200" size={16} />
                         </Link>
-                        <Link to="/services" onClick={refreshPage} className="border border-line-light text-navy bg-white px-6 py-3 rounded-md hover:bg-white/70 duration-300 transition-colors ">
+                        <Link to="/services" className="border border-line-light text-navy bg-white px-6 py-3 rounded-md hover:bg-white/70 duration-300 transition-colors ">
                             Explore Services
                         </Link>
                     </motion.div>

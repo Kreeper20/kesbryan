@@ -6,10 +6,6 @@ import { Helmet } from "react-helmet-async"
 
 export const Services = () => {
 
-    const refreshPage = () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    };
-
 
     return (
         <>
@@ -31,7 +27,7 @@ export const Services = () => {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5 }}
-                    className="relative z-10 container items-center md:gap-x-32 mx-auto px-6 lg:px-24 xl:px-36"
+                    className="relative z-10 container items-center md:gap-x-32 mx-auto px-6 max-w-7xl lg:px-12"
                 >
 
                     <section>
@@ -48,8 +44,8 @@ export const Services = () => {
                             <span className=" text-xs font-mono text-gold">WHO WE ARE</span>
                         </div>
                         <h3 className="text-3xl font-semibold font-serif text-white md:text-5xl">Printing & Publishing Services</h3>
-                        <p className=" text-sm md:text-lg text-gold-soft">
-                            From first draft to final print, and everything in between. We make <br className="hidden lg:block" />books for schools & readers  and handle top‑notch print jobs for businesses and institutions.
+                        <p className=" text-base xl:text-lg text-gold-soft max-w-2xl">
+                            From first draft to final print, and everything in between. We make books for schools & readers  and handle top‑notch print jobs for businesses and institutions.
 
                         </p>
                     </section>
@@ -62,7 +58,7 @@ export const Services = () => {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5 }}
-                    className="container mx-auto px-6  lg:px-24 xl:px-36 text-left items-center "
+                    className="container mx-auto px-6  max-w-7xl lg:px-12 text-left items-center "
                 >
 
                     <div className="flex items-center gap-3 mb-2">
@@ -115,7 +111,7 @@ export const Services = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
-                className="container mx-auto px-6 md:px-0 lg:px-24 xl:px-36"
+                className="container mx-auto px-6 max-w-7xl lg:px-12"
             >
                 <div className="rounded-xl overflow-hidden bg-white shadow-md md:flex">
  
@@ -168,7 +164,6 @@ export const Services = () => {
                             </div>
                             <Link
                                 to="/contact"
-                                onClick={refreshPage}
                                 className="inline-block mt-6 bg-gold text-white font-semibold px-6 py-2 rounded-md hover:bg-gold/80 transition-colors duration-300"
                             >
                                 Get a printing quote
@@ -183,7 +178,7 @@ export const Services = () => {
            
 
             <section className="py-16 bg-navy">
-                <motion.div className="container mx-auto px-6 md:px-0.5  lg:px-24 xl:px-36 text-left items-center ">
+                <motion.div className="container mx-auto px-6 max-w-7xl lg:px-12 text-left items-center ">
 
                     <div className="flex items-center text-left justify-left gap-3 mb-2">
                         <span className="block w-7 h-0.5 bg-gold"></span>
@@ -196,7 +191,7 @@ export const Services = () => {
 
                     <div className="mt-6 ">
                         <SupplyBoxes />
-                        <Link to="/contact" onClick={refreshPage} className="inline-block mt-6 bg-gold text-white font-semibold px-6 py-2 rounded-md hover:bg-gold/80 transition-colors duration-300">
+                        <Link to="/contact" className="inline-block mt-6 bg-gold text-white font-semibold px-6 py-2 rounded-md hover:bg-gold/80 transition-colors duration-300">
                             Make an enquiry
                         </Link>
                     </div>
@@ -206,7 +201,7 @@ export const Services = () => {
             </section>
 
             <section className="py-16 bg-cream">
-                <motion.div className="container mx-auto px-6 md:px-0.5  lg:px-24 xl:px-36 text-center items-center ">
+                <motion.div className="container mx-auto px-6 max-w-7xl lg:px-12 text-center items-center ">
                     <div className="flex items-center text-center justify-center gap-3 mb-2">
                         <span className="block w-7 h-0.5 bg-gold"></span>
                         <span className=" text-xs uppercase font-mono text-gold">how we work</span>
@@ -242,19 +237,19 @@ export const Services = () => {
             </section >
 
             <section className="py-16 bg-cream-2">
-                <motion.div className="container mx-auto px-6 md:px-0.5 lg:px-24 xl:px-36 items-center ">
-                    <div className="bg-navy py-12 px-4 md:px-12 rounded-lg text-left">
+                <motion.div className="container mx-auto px-6 max-w-7xl lg:px-12 items-center ">
+                    <div className="bg-navy py-12 px-6 md:px-12 max-w-6xl mx-auto rounded-lg text-left">
                         <div className="flex items-center gap-3 mb-3">
                             <span className="block w-7 h-0.5 bg-gold"></span>
                             <span className=" text-xs uppercase font-mono text-gold">ready to start?</span>
                         </div>
-                        <h3 className="text-3xl font-semibold font-serif text-white md:text-5xl">Let's talk about your book or print order.</h3>
+                        <h3 className="text-3xl md:text-4xl font-semibold font-serif text-white">Let's talk about your book or print order.</h3>
 
-                        <div className=" mt-6 space-y-2 space-x-3">
-                            <Link to="/submission" onClick={refreshPage} className="inline-block border border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
+                        <div className="mt-4 grid grid-cols-1 md:grid-cols-2 text-center gap-4 mx-auto max-w-2xl">
+                            <Link to="/submission" className="inline-block border border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
                                 Submit a Manuscript
                             </Link>
-                            <Link to="/contact" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 transition-colors">
+                            <Link to="/contact" className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 transition-colors">
                                 Request a Print Quote
                             </Link>
                         </div>

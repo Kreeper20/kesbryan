@@ -59,7 +59,7 @@ export const Contact = () => {
         <>
             <Helmet>
                 <title>Contact Us | Kesbryan Limited</title>
-                <meta name="description" content="Get in touch with Kesbryan Limited for inquiries about publishing, printing, school supplies, or general questions. We are here to assist you." />
+                <meta name="description" content="Get in touch with Kesbryan Limited for enquiries about publishing, printing, school supplies, or general questions. We are here to assist you." />
             </Helmet>
             <motion.section
                 id="Hero"
@@ -77,7 +77,7 @@ export const Contact = () => {
                         maskImage: 'radial-gradient(120% 90% at 78% 18%, #000 0%, transparent 80%)',
                     }}
                 />
-                <div className="relative z-10 container items-center md:gap-x-32 mx-auto px-6 md:px-16 lg:px-24 xl:px-36">
+                <div className="relative z-10 container items-center md:gap-x-32 mx-auto px-6 max-w-7xl lg:px-12">
                     <motion.section>
                         <div className="flex w-full gap-2 text-gold-soft group font-mono text-[10px] mb-4 md:mb-7">
                             <a href="/" className="">
@@ -94,9 +94,8 @@ export const Contact = () => {
                         <motion.h3 className="text-3xl font-semibold font-serif text-white md:text-5xl" variants={fadeUp}>
                             Contact us
                         </motion.h3>
-                        <motion.p className=" text-sm md:text-lg text-gold-soft" variants={fadeUp}>
-                            Whether you're an author looking to publish, a business needing custom print, <br className="hidden lg:block" />
-                            a school or institution in need of educational materials, or a reader who loves great books, we’d love to hear from you.
+                        <motion.p className=" text-base xl:text-lg text-gold-soft max-w-2xl" variants={fadeUp}>
+                            Whether you're an author looking to publish, a business needing custom print, a school or institution in need of educational materials, or a reader who loves great books, we’d love to hear from you.
                         </motion.p>
                     </motion.section>
                 </div>
@@ -115,7 +114,7 @@ export const Contact = () => {
                     initial={{ opacity: 0, scale: 0.96 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.55, ease: 'easeOut', delay: 0.15 }}
-                    className="container grid md:grid-cols-2 grid-cols-1 gap-8 mx-auto px-6 md:px-16 lg:px-24 xl:px-36 text-left ">
+                    className="container grid lg:grid-cols-2 grid-cols-1 gap-8 mx-auto px-6 max-w-7xl lg:px-12 text-left">
                     <motion.section>
                         <div className="flex items-center gap-3 mb-2">
                             <span className="block w-7 h-0.5 bg-gold"></span>
@@ -123,20 +122,20 @@ export const Contact = () => {
                         </div>
                         <motion.h3 variants={fadeUp}
                             className="text-3xl font-semibold font-serif text-navy md:text-4xl">
-                            Make an inquiry
+                            Make an enquiry
                         </motion.h3>
                         <motion.p
                             variants={fadeUp}
-                            className=" text-sm md:text-lg text-navy">
+                            className=" text-base lg:text-lg text-navy">
                             Tell us a little about what you need and we'll get back to you as soon as possible.
-                            Whether it's a manuscript question, a print job, a trade or school order, or a general inquiry.
+                            Whether it's a manuscript question, a print job, a trade or school order, or a general enquiry.
                         </motion.p>
                     </motion.section>
 
 
 
                     <motion.aside>
-                        <div className="bg-white rounded-lg shadow-md w-full max-w-2xl p-6 md:p-10">
+                        <div className="bg-white rounded-lg w-full max-w-2xl mx-auto p-6 md:p-10">
 
                             <form
                                 name="contact"
@@ -194,7 +193,7 @@ export const Contact = () => {
                                 </div>
 
                                 <div className="flex flex-col gap-1.5">
-                                    <label className="font-semibold text-ink">Inquiry Type <span className="text-burgundy">*</span></label>
+                                    <label className="font-semibold text-ink">Enquiry Type <span className="text-burgundy">*</span></label>
                                     <select
                                         name="inquiry"
                                         defaultValue=""
@@ -205,7 +204,7 @@ export const Contact = () => {
                                         <option value="printing / print order">Printing / Print Order</option>
                                         <option value="school supply">School Supply</option>
                                         <option value="bulk">Bulk / Institutional</option>
-                                        <option value="general">General Inquiry</option>
+                                        <option value="general">General Enquiry</option>
                                     </select>
                                 </div>
 
@@ -226,12 +225,12 @@ export const Contact = () => {
                                     type="submit"
                                     disabled={isSubmitting}
                                     className="col-span-1 md:col-span-2 bg-navy hover:bg-navy-2 text-white font-mono text-sm tracking-wide py-3 rounded-md transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
-                                    {isSubmitting ? "Submitting..." : "Submit Inquiry"}
+                                    {isSubmitting ? "Submitting..." : "Submit Enquiry"}
                                 </button>
 
                                 {isSubmitted ? (
                                     <div className="col-span-1 md:col-span-2 text-center text-navy-3 mt-2">
-                                        Thank you for your inquiry! We will respond within a few business days.
+                                        Thank you for your enquiry! We will respond within a few business days.
                                     </div>
                                 ) : error ? (
                                     <div className="col-span-1 md:col-span-2 text-center text-burgundy mt-2">

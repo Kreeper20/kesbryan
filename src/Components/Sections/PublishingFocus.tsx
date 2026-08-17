@@ -3,9 +3,7 @@ import { Link } from '@tanstack/react-router'
 import { motion } from 'framer-motion'
 import { FocusBook } from '../../assets/Books/Imports'
 
-const refreshPage = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-};
+
 
 const fadeUp = {
     initial: { opacity: 0, y: 20 },
@@ -25,7 +23,7 @@ const fadeUp = {
 export const PublishingFocus = () => {
     return (
         <section className="py-16 bg-cream">
-            <div className="container mx-auto px-6 md:px-16 lg:px-24 xl:px-36">
+            <div className="container mx-auto px-6 max-w-7xl lg:px-12">
                 <div className="grid lg:grid-cols-2 gap-10 md:gap-16 items-center">
 
                     <motion.div
@@ -55,11 +53,11 @@ export const PublishingFocus = () => {
                             <span className="text-xs font-mono text-gold">WHAT WE PUBLISH</span>
                         </motion.div>
 
-                        <motion.h3 variants={fadeUp} className="text-3xl md:text-5xl font-semibold font-serif text-navy">
+                        <motion.h3 variants={fadeUp} className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-navy">
                             Our Publishing Focus
                         </motion.h3>
 
-                        <motion.p variants={fadeUp} className="mt-4 text-sm md:text-lg text-navy/90">
+                        <motion.p variants={fadeUp} className="mt-2 text-base xl:text-lg text-navy/90">
                            We publish a wide range of books, including fiction, non‑fiction, educational materials, 
                            and children’s literature, covering genres and topics for every age and interest.
                         </motion.p>
@@ -68,7 +66,7 @@ export const PublishingFocus = () => {
                             {genres.map((genre) => (
                                 <span
                                     key={genre}
-                                    className="text-xs md:text-sm font-mono text-navy border border-navy/20 bg-white px-3 py-1.5 rounded-full"
+                                    className="text-xs font-mono text-navy border border-navy/20 bg-white px-3 py-1.5 rounded-full"
                                 >
                                     {genre}
                                 </span>
@@ -78,7 +76,6 @@ export const PublishingFocus = () => {
                         <motion.div variants={fadeUp} className="mt-8 flex flex-wrap items-center gap-6">
                             <Link
                                 to="/books"
-                                onClick={refreshPage}
                                 className="inline-flex duration-300 items-center gap-2 bg-navy text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors text-sm md:text-base"
                             >
                                 View all titles
@@ -86,7 +83,6 @@ export const PublishingFocus = () => {
                             </Link>
                             <Link
                                 to="/submission"
-                                onClick={refreshPage}
                                 className="inline-flex duration-300 items-center gap-2 text-gold font-mono text-sm hover:text-gold-2 transition-colors"
                             >
                                 Have another idea? Submit it

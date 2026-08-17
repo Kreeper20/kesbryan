@@ -24,10 +24,6 @@ export const Hero = () => {
         },
     }
 
-    const refreshPage = () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    };
-
     return (
 
         <>
@@ -38,7 +34,7 @@ export const Hero = () => {
             
             <motion.section
                 id="Hero"
-                className="relative overflow-hidden py-12 md:py-46 items-center bg-navy text-white"
+                className="relative overflow-hidden py-12 md:py-32 items-center bg-navy text-white"
                 initial="initial"
                 animate="animate"
                 variants={stagger}
@@ -55,27 +51,27 @@ export const Hero = () => {
                 <motion.div
                     variants={fadeUp}
                     transition={{ duration: 0.5 }}
-                    className="relative z-10 items-center md:gap-x-32 grid lg:grid-cols-2 mx-auto px-6 md:px-8 lg:px-24 xl:px-36 "
+                    className="relative z-10 items-center md:gap-x-32 grid lg:grid-cols-2 mx-auto px-6 max-w-screen-2xl lg:px-12"
                 >
                     <section>
                         <motion.div variants={fadeUp} className="flex items-center gap-3 mt-6 mb-6">
                             <span className="block w-7 h-0.5 bg-gold shrink-0"></span>
                             <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold">PRINTERS & PUBLISHERS · EST. BENIN CITY</span>
                         </motion.div>
-                        <motion.h1 variants={fadeUp} className="text-left text-4xl font-bold font-serif text-white md:text-6xl">
-                            Nigerian stories & ideas, <br className="hidden" /> <span className="text-gold">printed and published to last.</span>
+                        <motion.h1 variants={fadeUp} className="text-left font-bold font-serif text-white text-4xl md:text-5xl xl:text-6xl">
+                            Nigerian stories & ideas, <span className="text-gold">printed and published to last.</span>
                         </motion.h1>
-                        <motion.p variants={fadeUp} className="mt-3 font-sans text-gold-soft text-lg">
-                            Kesbryan Limited is a printing and printing house in <br className="hidden " /> Benin City, Edo State,
-                            producing books that inform, educate, and inspire, <br className="hidden " /> alongside quality print work for businesses, schools, and events.
+                        <motion.p variants={fadeUp} className="mt-3 font-sans text-gold-soft text-base xl:text-lg">
+                            Kesbryan Limited is a printing and printing house in Benin City, Edo State,
+                            producing books that inform, educate, and inspire, alongside quality print work for businesses, schools, and events.
                         </motion.p>
 
-                        <motion.div variants={fadeUp} className=" mt-3 md:mt-6 space-y-3 space-x-3">
-                            <Link to="/books" onClick={refreshPage} className="inline-block bg-navy group text-white px-6 py-3 rounded-md border-line-light border hover:bg-navy-3 duration-300 transition-colors">
+                        <motion.div variants={fadeUp} className=" mt-3 md:mt-6 space-y-3 space-x-3 w-full">
+                            <Link to="/books" className="inline-block bg-navy group text-white px-6 py-3 rounded-md border-line-light border hover:bg-navy-3 duration-300 transition-colors">
                                 Explore our books
                                 <ArrowRight className="inline-block ml-2 hover:transition-transform group-hover:translate-x-1 duration-200" size={16} />
                             </Link>
-                            <Link to="/submission" onClick={refreshPage} className="inline-block border border-line-light text-navy bg-white px-6 py-3 rounded-md hover:bg-white/70 duration-300 transition-colors">
+                            <Link to="/submission" className="inline-block border border-line-light text-navy bg-white px-6 py-3 rounded-md hover:bg-white/70 duration-300 transition-colors">
                                 Submit a manuscript
                             </Link>
                         </motion.div>
@@ -83,20 +79,19 @@ export const Hero = () => {
                         <motion.div variants={fadeUp} className="block w-full mt-6 h-0.5 bg-gold" />
 
                         <motion.div variants={fadeUp} className="mt-6 flex font-serif flex-wrap gap-6 md:gap-8 text-xs md:text-sm">
-
                             <div className="flex  flex-col">
                                 <span className="text-gold font-mono">BASED IN</span>
-                                <span className='text-xl sm:text-2xl xl:text-3xl mt-1'>Benin City</span>
+                                <span className='text-xl xl:text-2xl mt-1'>Benin City</span>
                             </div>
 
                             <div className="flex flex-col">
                                 <span className="text-gold font-mono">FOUNDED IN</span>
-                                <span className='text-xl sm:text-2xl xl:text-3xl mt-1'>2010</span>
+                                <span className='text-xl  xl:text-2xl mt-1'>2010</span>
                             </div>
 
                             <div className="flex flex-col">
                                 <span className="text-gold font-mono">For</span>
-                                <span className='text-xl sm:text-2xl xl:text-3xl mt-1'>Readers & Schools</span>
+                                <span className='text-xl xl:text-2xl mt-1'>Readers & Schools</span>
                             </div>
 
                         </motion.div>
@@ -106,7 +101,7 @@ export const Hero = () => {
                         <motion.img
                             src={book}
                             alt="Books"
-                            className="w-full max-w-md lg:max-w-lg xl:max-w-xl mx-auto h-auto rounded-lg shadow-sm hover:scale-101 transition-transform duration-450"
+                            className="w-full max-w-md lg:max-w-xl xl:max-w-2xl mx-auto h-auto rounded-lg shadow-sm hover:scale-101 transition-transform duration-450"
                             initial={{ opacity: 0, scale: 0.96 }}
                             animate={{ opacity: 1, scale: 1 }}
                             transition={{ duration: 0.55, ease: 'easeOut', delay: 0.15 }}
@@ -119,7 +114,7 @@ export const Hero = () => {
 
 
             <section className="py-16 bg-cream-2">
-                <div className="container mx-auto px-6 lg:px-24 xl:px-screen-2xl">
+                <div className="container mx-auto px-6 max-w-7xl lg:px-12">
                     <div className="flex items-center gap-3 mb-4">
                         <span className="block w-7 h-0.5 bg-gold-slate shrink-0"></span>
                         <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold-slate">FROM THE CATALOGUE</span>
@@ -128,7 +123,7 @@ export const Hero = () => {
                     <p className="text-base sm:text-lg xl:text-xl text-navy/90">
                         A selection of books from our list
                     </p>
-                    <Link to="/books" onClick={refreshPage} className="mt-4 inline-flex items-center gap-2 text-gold-slate font-mono text-sm hover:text-gold-2 transition-colors">
+                    <Link to="/books" className="mt-4 inline-flex items-center gap-2 text-gold-slate font-mono text-sm hover:text-gold-2 transition-colors">
                         View all titles
                         <ArrowRight size={16} />
                     </Link>
@@ -161,7 +156,7 @@ export const Hero = () => {
             <PublishingFocus />
 
             <section className="py-16 bg-cream-2">
-                <div className="container md:gap-x-32 items-center grid md:grid-cols-2 mx-auto px-6 md:[x] lg:px-24 xl:px-36">
+                <div className="container md:gap-x-6 items-center grid md:grid-cols-2 mx-auto px-6 max-w-7xl lg:px-12">
                     <section>
                         <div className="flex items-center gap-3 mb-4">
                             <span className="block w-7 h-0.5 bg-gold-slate shrink-0"></span>
@@ -170,13 +165,13 @@ export const Hero = () => {
                         <h2 className="text-left text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-navy leading-tight">
                             Have a manuscript? <br /> We'd like to read it.
                         </h2>
-                        <p className="mt-3 font-sans text-sm sm:text-base text-navy lg:text-lg xl:text-xl">
+                        <p className="mt-3 font-sans text-navy text-base xl:text-lg">
                             Whether you write for children, classrooms, or general readers,<strong>
                                 Kesbryan</strong> welcomes new work. Send us your manuscript or get in touch to start
                             a conversation about bringing your book to print.
                         </p>
 
-                        <div className="mt-6 flex gap-1 text-gold-slate flex-wrap md:gap-2 text-[10px] md:text-xs">
+                        <div className="mt-6 flex gap-1 text-gold-slate flex-wrap md:gap-2 text-xs">
                             <span className="bg-cream border border-gold-slate px-2 md:py-1 rounded-full">
                                 CLEAR SUBMISSION PROCESS
                             </span>
@@ -189,11 +184,11 @@ export const Hero = () => {
                         </div>
 
                         <motion.div variants={fadeUp} className=" mt-4 space-y-2 space-x-3 mb-6">
-                            <Link to="/submission" onClick={refreshPage} className="inline-block border group border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 duration-300 transition-colors text-sm sm:text-base">
+                            <Link to="/submission" className="inline-block border group border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 duration-300 transition-colors text-sm sm:text-base">
                                 Submit a manuscript
                                 <ArrowRight className="inline-block ml-2 hover:transition-transform group-hover:translate-x-1 duration-200" size={16} />
                             </Link>
-                            <Link to="/services" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 duration-300 transition-colors text-sm sm:text-base">
+                            <Link to="/services" className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 duration-300 transition-colors text-sm sm:text-base">
                                 Our Services
                             </Link>
 
@@ -243,7 +238,7 @@ export const Hero = () => {
 
 
             <section className="py-12 md:py-18  bg-navy  text-white">
-                <div className="container items-center md:gap-x-32 grid md:grid-cols-2 mx-auto px-6 md:[x] lg:px-24 xl:px-36">
+                <div className="container items-center md:gap-x-32 grid md:grid-cols-2 mx-auto px-6 max-w-7xl lg:px-12 ">
                     <section>
 
                         <div className="flex items-center gap-3 mb-4">
@@ -253,18 +248,14 @@ export const Hero = () => {
                         <h2 className="text-left text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-white leading-tight">
                             Supporting education across Nigeria.
                         </h2>
-                        <p className=" font-sans text-sm sm:text-base lg:text-lg xl:text-xl text-white">
-                            We work with schools and institutions on curriculum supply, <br className="hidden md:block" /> educational materials, and bulk orders. <br className="" />  Tell us what you need and our team will respond.                        </p>
+                        <p className=" font-sans text-base xl:text-lg text-white">
+                            We work with schools and institutions on curriculum supply, educational materials, and bulk orders. Tell us what you need and our team will respond.                        </p>
 
                         <motion.div variants={fadeUp} className=" mt-3 space-y-3 space-x-3">
-                            <Link to="/contact" onClick={refreshPage} className="inline-block border group border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors text-sm sm:text-base duration-300">
+                            <Link to="/contact" className="inline-block border group border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors text-sm sm:text-base duration-300">
                                 Make an enquiry
                                 <ArrowRight className="inline-block ml-2 hover:transition-transform group-hover:translate-x-1 duration-200" size={16} />
                             </Link>
-                            <Link to="/services" onClick={refreshPage} className="inline-block bg-white text-navy px-6 py-3 rounded-md hover:bg-white/70 transition-colors text-sm sm:text-base duration-300">
-                                Trade & Bulk Orders
-                            </Link>
-
                         </motion.div>
 
                     </section>
@@ -306,14 +297,14 @@ export const Hero = () => {
 
             </section>
             <section className="py-16 bg-cream-2">
-                <div className="container mx-auto px-6 md:[x] lg:px-24 xl:px-36">
+                <div className="container mx-auto px-6 max-w-7xl lg:px-12">
                     <div className="flex items-center gap-3 mb-4">
                         <span className="block w-7 h-0.5 bg-gold-slate shrink-0"></span>
                         <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold-slate uppercase">get in touch</span>
                     </div>
                     <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-navy">Contact Kesbryan</h2>
 
-                    <Link to="/contact" onClick={refreshPage} className="mt-4 inline-flex items-center gap-2 text-gold-slate font-mono text-sm duration-300 hover:text-gold-2 transition-colors">
+                    <Link to="/contact" className="mt-4 inline-flex items-center gap-2 text-gold-slate font-mono text-sm duration-300 hover:text-gold-2 transition-colors">
                         Contact
                         <ArrowRight size={16} />
                     </Link>

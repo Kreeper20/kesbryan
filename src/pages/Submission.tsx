@@ -81,7 +81,7 @@ export const Submission = () => {
                         maskImage: 'radial-gradient(120% 90% at 78% 18%, #000 0%, transparent 80%)',
                     }}
                 />
-                <motion.div className="relative z-10 container items-center md:gap-x-32 mx-auto px-6 md:px-16 lg:px-24 xl:px-36">
+                <motion.div className="relative z-10 container items-center md:gap-x-32 mx-auto px-6 max-w-7xl lg:px-12">
                     <motion.section
 
                         variants={stagger}
@@ -99,9 +99,8 @@ export const Submission = () => {
                             <span className=" text-xs font-mono text-gold uppercase mb-">for authors</span>
                         </motion.div>
                         <motion.h3 variants={fadeUp} className="text-3xl font-semibold font-serif text-white md:text-5xl">Submit a manuscript</motion.h3>
-                        <motion.p variants={fadeUp} className=" text-sm md:text-lg text-gold-soft">
-                            We welcome manuscripts from new and established authors <br className="hidden lg:block" /> across every category we publish. Read the guidelines, then send us your work.
-
+                        <motion.p variants={fadeUp} className=" text-base xl:text-lg max-w-2xl text-gold-soft">
+                            We welcome manuscripts from new and established authors across every category we publish. Read the guidelines, then send us your work.
                         </motion.p>
                     </motion.section>
                 </motion.div>
@@ -112,14 +111,14 @@ export const Submission = () => {
                     initial={{ opacity: 0, scale: 0.96 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.55, ease: 'easeOut', delay: 0.15 }}
-                    className="container grid md:grid-cols-2 grid-cols-1 gap-8 mx-auto px-6 md:px-16 lg:px-24 xl:px-36 text-left ">
+                    className="container grid lg:grid-cols-2 grid-cols-1 gap-8 mx-auto px-6 max-w-7xl lg:px-12 text-left ">
                     <section>
                         <div className="flex items-center gap-3 mb-2">
                             <span className="block w-7 h-0.5 bg-gold"></span>
                             <span className=" text-xs uppercase font-mono text-gold">BEFORE YOU SUBMIT</span>
                         </div>
                         <h3 className="text-3xl font-semibold font-serif text-navy md:text-4xl">Submission guidelines</h3>
-                        <p className=" text-sm md:text-lg text-navy">
+                        <p className=" text-base xl:text-lg text-navy">
                             We guide a book through every stage of publishing with care and craft.
                         </p>
 
@@ -145,7 +144,7 @@ export const Submission = () => {
 
 
                     <aside className="flex flex-col items-center justify-center">
-                        <div className="bg-white rounded-lg shadow-md w-full max-w-2xl p-6 md:p-10">
+                        <div className="bg-white rounded-lg shadow-md w-full max-w-2xl mx-auto p-6 md:p-10">
 
                             <form
                                 name="manuscript"
@@ -213,7 +212,6 @@ export const Submission = () => {
                                         <option value="Religious / Inspirational">Religious / Inspirational</option>
                                         <option value="General Interest">General Interest</option>
                                         <option value="Other">Other</option>
-
                                     </select>
                                 </div>
 

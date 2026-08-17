@@ -5,24 +5,18 @@ import { useEffect, useRef, useState } from "react"
 
 export const Nav = ({ onNavigate }: { onNavigate?: () => void }) => {
 
-    const handleRefresh = () => {
     
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-        onNavigate?.();
-    }
-
     return (
         <>
-            <NavLink  to="/books" >Books</NavLink>
-            <NavLink  to="/services" >Services</NavLink>
-            <NavLink  to="/about" >About</NavLink>
-            <NavLink to="/contact" >Contact</NavLink>
+            <NavLink  to="/books" onNavigate={onNavigate} >Books</NavLink>
+            <NavLink  to="/services" onNavigate={onNavigate} >Services</NavLink>
+            <NavLink  to="/about" onNavigate={onNavigate} >About</NavLink>
+            <NavLink to="/contact" onNavigate={onNavigate} >Contact</NavLink>
             <Link
                 to="/submission"
-                onClick={handleRefresh}
-                className="lg:hidden bg-gold text-white text-center font-semibold px-6 py-2 rounded-md whitespace-nowrap hover:bg-gold/90 transition-colors shrink-0"
+                className="lg:hidden bg-gold text-white text-center font-semibold px-6 py-2 rounded-md whitespace-nowrap hover:bg-gold/90 transition-colors duration-300 shrink-0"
             >
-                Submit a Manuscript
+                <button onClick={onNavigate}>Submit a Manuscript</button>
             </Link>
 
 
@@ -44,7 +38,7 @@ const Mobilenav = () => {
                 setIsOpen(false);
             }
         };
-
+      
         document.addEventListener('mousedown', handleClickOutside);
         return () => document.removeEventListener('mousedown', handleClickOutside);
     }, []);
