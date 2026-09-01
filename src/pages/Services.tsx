@@ -31,20 +31,20 @@ export const Services = () => {
                 >
 
                     <section>
-                        <div className="flex w-full gap-2 text-gold-soft group font-mono text-[10px] mb-4 md:mb-7">
+                        <div className="flex w-full gap-2 text-accent-soft group font-mono text-[10px] mb-4 md:mb-7">
                             <a href="/" className="">
-                                <span className="group-hover:text-gold">HOME</span>
+                                <span className="group-hover:text-accent">HOME</span>
                             </a>
-                            <span className="text-gold-soft/70">/</span>
-                            <span className="text-gold">SERVICES</span>
+                            <span className="text-accent-soft/70">/</span>
+                            <span className="text-accent">SERVICES</span>
                         </div>
 
                         <div className="flex items-center text-left justify-start gap-3 mb-4">
-                            <span className="block w-7 h-0.5 bg-gold"></span>
-                            <span className=" text-xs font-mono text-gold">WHO WE ARE</span>
+                            <span className="block w-7 h-0.5 bg-accent"></span>
+                            <span className=" text-xs font-mono text-accent">WHO WE ARE</span>
                         </div>
                         <h3 className="text-3xl font-semibold font-serif text-white md:text-5xl">Printing & Publishing Services</h3>
-                        <p className=" text-base xl:text-lg text-gold-soft max-w-2xl">
+                        <p className=" text-base xl:text-lg text-white max-w-2xl mt-2">
                             From first draft to final print, and everything in between. We make books for schools & readers  and handle top‑notch print jobs for businesses and institutions.
 
                         </p>
@@ -62,8 +62,8 @@ export const Services = () => {
                 >
 
                     <div className="flex items-center gap-3 mb-2">
-                        <span className="block w-7 h-0.5 bg-gold"></span>
-                        <span className=" text-xs uppercase font-mono text-gold">for authors</span>
+                        <span className="block w-7 h-0.5 bg-accent-2"></span>
+                        <span className=" text-xs uppercase font-mono text-accent-2">for authors</span>
                     </div>
                     <h3 className="text-3xl font-semibold font-serif text-navy md:text-5xl">From manuscript to publication</h3>
                     <p className=" text-sm md:text-lg text-navy">
@@ -83,7 +83,7 @@ export const Services = () => {
                                     <div key={index} className="grid text-left grid-cols-1 text-navy py-4">
 
                                         <div className="flex gap-4 items-center">
-                                            <dt className="uppercase font-mono text-sm  text-gold">
+                                            <dt className="uppercase font-mono text-sm  text-accent-2">
                                                 0{index}
                                             </dt>
                                             <dt className="uppercase font-serif text-sm md:text-lg font-bold text-navy">
@@ -126,8 +126,8 @@ export const Services = () => {
  
                     <div className="p-8 md:p-12 text-left">
                         <div className="flex items-center gap-3 mb-2">
-                            <span className="block w-7 h-0.5 bg-gold"></span>
-                            <span className="text-xs uppercase font-mono text-gold">for businesses & individuals</span>
+                            <span className="block w-7 h-0.5 bg-accent-2"></span>
+                            <span className="text-xs uppercase font-mono text-accent-2">for businesses & individuals</span>
                         </div>
                         <h3 className="text-3xl font-semibold font-serif text-navy md:text-5xl">General Printing</h3>
                         <p className="mt-2 text-sm md:text-lg text-navy">
@@ -146,7 +146,7 @@ export const Services = () => {
                                     ].map(([index, title, description]) => (
                                         <div key={index} className="grid text-left grid-cols-1 text-navy py-4">
                                             <div className="flex gap-4 items-center">
-                                                <dt className="uppercase font-mono text-sm text-gold">
+                                                <dt className="uppercase font-mono text-sm text-accent-2">
                                                     0{index}
                                                 </dt>
                                                 <dt className="uppercase font-serif text-sm md:text-lg font-bold text-navy">
@@ -164,7 +164,7 @@ export const Services = () => {
                             </div>
                             <Link
                                 to="/contact"
-                                className="inline-block mt-6 bg-gold text-white font-semibold px-6 py-2 rounded-md hover:bg-gold/80 transition-colors duration-300"
+                                className="inline-block mt-6 bg-navy-3 text-white font-semibold px-6 py-2 rounded-md hover:bg-accent-2/80 transition-colors duration-300"
                             >
                                 Get a printing quote
                             </Link>
@@ -181,17 +181,17 @@ export const Services = () => {
                 <motion.div className="container mx-auto px-6 max-w-7xl lg:px-12 text-left items-center ">
 
                     <div className="flex items-center text-left justify-left gap-3 mb-2">
-                        <span className="block w-7 h-0.5 bg-gold"></span>
-                        <span className=" text-xs uppercase font-mono text-gold">for schools</span>
+                        <span className="block w-7 h-0.5 bg-accent"></span>
+                        <span className=" text-xs uppercase font-mono text-accent">for schools</span>
                     </div>
                     <h3 className="text-3xl font-semibold font-serif text-white md:text-5xl">Trade, supply & institutional orders</h3>
-                    <p className=" text-sm md:text-lg text-gold-soft">
+                    <p className=" text-sm md:text-lg text-accent-soft">
                         We supply classrooms with dependable titles at trade terms.
                     </p>
 
                     <div className="mt-6 ">
                         <SupplyBoxes />
-                        <Link to="/contact" className="inline-block mt-6 bg-gold text-white font-semibold px-6 py-2 rounded-md hover:bg-gold/80 transition-colors duration-300">
+                        <Link to="/contact" className="inline-block mt-6 bg-navy-3 text-white font-semibold px-6 py-2 rounded-md hover:bg-accent-2/80 transition-colors duration-300">
                             Make an enquiry
                         </Link>
                     </div>
@@ -203,8 +203,8 @@ export const Services = () => {
             <section className="py-16 bg-cream">
                 <motion.div className="container mx-auto px-6 max-w-7xl lg:px-12 text-center items-center ">
                     <div className="flex items-center text-center justify-center gap-3 mb-2">
-                        <span className="block w-7 h-0.5 bg-gold"></span>
-                        <span className=" text-xs uppercase font-mono text-gold">how we work</span>
+                        <span className="block w-7 h-0.5 bg-accent-2"></span>
+                        <span className=" text-xs uppercase font-mono text-accent-2">how we work</span>
                     </div>
                     <h3 className="text-3xl font-semibold font-serif text-navy md:text-5xl">A clear path to print</h3>
 
@@ -217,8 +217,8 @@ export const Services = () => {
                                 ["04", "Deliver", "We distribute your book, or deliver your finished print order."],
                             ].map(([num, title, description]) => (
                                 <div key={num} className="border-t border-navy/20 pt-4 text-left">
-                                    <dt className="font-mono text-sm text-gold mb-3">
-                                        {num} <span className="text-gold/60">—</span>
+                                    <dt className="font-mono text-sm text-accent-2 mb-3">
+                                        {num} <span className="text-accent-2/60">—</span>
                                     </dt>
                                     <dt className="font-serif text-lg font-bold text-navy mb-1">
                                         {title}
@@ -240,12 +240,12 @@ export const Services = () => {
                 <motion.div className="container mx-auto px-6 max-w-7xl lg:px-12 items-center ">
                     <div className="bg-navy py-12 px-6 md:px-12 max-w-6xl mx-auto rounded-lg text-left">
                         <div className="flex items-center gap-3 mb-3">
-                            <span className="block w-7 h-0.5 bg-gold"></span>
-                            <span className=" text-xs uppercase font-mono text-gold">ready to start?</span>
+                            <span className="block w-7 h-0.5 bg-accent"></span>
+                            <span className=" text-xs uppercase font-mono text-accent">ready to start?</span>
                         </div>
                         <h3 className="text-3xl md:text-4xl font-semibold font-serif text-white">Let's talk about your book or print order.</h3>
 
-                        <div className="mt-4 grid grid-cols-1 md:grid-cols-2 text-center gap-4 mx-auto max-w-2xl">
+                        <div className="mt-4 grid grid-cols-1 md:grid-cols-2 text-center gap-4 max-w-2xl">
                             <Link to="/submission" className="inline-block border border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors">
                                 Submit a Manuscript
                             </Link>

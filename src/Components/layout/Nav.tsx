@@ -5,18 +5,18 @@ import { useEffect, useRef, useState } from "react"
 
 export const Nav = ({ onNavigate }: { onNavigate?: () => void }) => {
 
-    
+
     return (
         <>
-            <NavLink  to="/books" onNavigate={onNavigate} >Books</NavLink>
-            <NavLink  to="/services" onNavigate={onNavigate} >Services</NavLink>
-            <NavLink  to="/about" onNavigate={onNavigate} >About</NavLink>
+            <NavLink to="/books" onNavigate={onNavigate} >Books</NavLink>
+            <NavLink to="/services" onNavigate={onNavigate} >Services</NavLink>
+            <NavLink to="/about" onNavigate={onNavigate} >About</NavLink>
             <NavLink to="/contact" onNavigate={onNavigate} >Contact</NavLink>
             <Link
                 to="/submission"
-                className="lg:hidden bg-gold text-white text-center font-semibold px-6 py-2 rounded-md whitespace-nowrap hover:bg-gold/90 transition-colors duration-300 shrink-0"
             >
-                <button onClick={onNavigate}>Submit a Manuscript</button>
+                <button className="lg:hidden w-full bg-navy text-white text-center font-semibold px-6 py-2 rounded-md whitespace-nowrap hover:bg-accent-2/90 transition-colors duration-300 shrink-0"
+                    onClick={onNavigate}>Submit a Manuscript</button>
             </Link>
 
 
@@ -38,7 +38,7 @@ const Mobilenav = () => {
                 setIsOpen(false);
             }
         };
-      
+
         document.addEventListener('mousedown', handleClickOutside);
         return () => document.removeEventListener('mousedown', handleClickOutside);
     }, []);

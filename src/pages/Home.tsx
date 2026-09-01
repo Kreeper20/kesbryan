@@ -55,13 +55,13 @@ export const Hero = () => {
                 >
                     <section>
                         <motion.div variants={fadeUp} className="flex items-center gap-3 mt-6 mb-6">
-                            <span className="block w-7 h-0.5 bg-gold shrink-0"></span>
-                            <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold">PRINTERS & PUBLISHERS · EST. BENIN CITY</span>
+                            <span className="block w-7 h-0.5 bg-accent shrink-0"></span>
+                            <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-accent">PRINTERS & PUBLISHERS · EST. BENIN CITY</span>
                         </motion.div>
                         <motion.h1 variants={fadeUp} className="text-left font-bold font-serif text-white text-4xl md:text-5xl xl:text-6xl">
-                            Nigerian stories & ideas, <span className="text-gold">printed and published to last.</span>
+                            Nigerian stories & ideas, <span className="text-accent italic">printed and published to last.</span>
                         </motion.h1>
-                        <motion.p variants={fadeUp} className="mt-3 font-sans text-gold-soft text-base xl:text-lg">
+                        <motion.p variants={fadeUp} className="mt-3 font-sans text-white text-base xl:text-lg">
                             Kesbryan Limited is a printing and printing house in Benin City, Edo State,
                             producing books that inform, educate, and inspire, alongside quality print work for businesses, schools, and events.
                         </motion.p>
@@ -76,21 +76,21 @@ export const Hero = () => {
                             </Link>
                         </motion.div>
 
-                        <motion.div variants={fadeUp} className="block w-full mt-6 h-0.5 bg-gold" />
+                        <motion.div variants={fadeUp} className="block w-full mt-6 h-[0.1px] bg-accent" />
 
                         <motion.div variants={fadeUp} className="mt-6 flex font-serif flex-wrap gap-6 md:gap-8 text-xs md:text-sm">
                             <div className="flex  flex-col">
-                                <span className="text-gold font-mono">BASED IN</span>
+                                <span className="text-accent font-mono">BASED IN</span>
                                 <span className='text-xl xl:text-2xl mt-1'>Benin City</span>
                             </div>
 
                             <div className="flex flex-col">
-                                <span className="text-gold font-mono">FOUNDED IN</span>
+                                <span className="text-accent  font-mono">FOUNDED IN</span>
                                 <span className='text-xl  xl:text-2xl mt-1'>2010</span>
                             </div>
 
                             <div className="flex flex-col">
-                                <span className="text-gold font-mono">For</span>
+                                <span className="text-accent  font-mono">For</span>
                                 <span className='text-xl xl:text-2xl mt-1'>Readers & Schools</span>
                             </div>
 
@@ -116,14 +116,14 @@ export const Hero = () => {
             <section className="py-16 bg-cream-2">
                 <div className="container mx-auto px-6 max-w-7xl lg:px-12">
                     <div className="flex items-center gap-3 mb-4">
-                        <span className="block w-7 h-0.5 bg-gold-slate shrink-0"></span>
-                        <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold-slate">FROM THE CATALOGUE</span>
+                        <span className="block w-7 h-0.5 bg-accent-2 shrink-0"></span>
+                        <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-accent-2">FROM THE CATALOGUE</span>
                     </div>
                     <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-navy">Featured Titles</h2>
-                    <p className="text-base sm:text-lg xl:text-xl text-navy/90">
-                        A selection of books from our list
+                    <p className="text-base sm:text-lg xl:text-xl text-navy/90 max-w-3xl">
+                        Titles from our list, including the Bryan Nursery Series for early learners and works of fiction, non-fiction, and inspiration for general readers.
                     </p>
-                    <Link to="/books" className="mt-4 inline-flex items-center gap-2 text-gold-slate font-mono text-sm hover:text-gold-2 transition-colors">
+                    <Link to="/books" className="mt-4 inline-flex items-center gap-2 text-brown font-mono text-sm hover:text-accent-2 transition-colors">
                         View all titles
                         <ArrowRight size={16} />
                     </Link>
@@ -159,8 +159,8 @@ export const Hero = () => {
                 <div className="container md:gap-x-6 items-center grid md:grid-cols-2 mx-auto px-6 max-w-7xl lg:px-12">
                     <section>
                         <div className="flex items-center gap-3 mb-4">
-                            <span className="block w-7 h-0.5 bg-gold-slate shrink-0"></span>
-                            <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold-slate">FOR AUTHORS</span>
+                            <span className="block w-7 h-0.5 bg-brown shrink-0"></span>
+                            <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-brown">FOR AUTHORS</span>
                         </div>
                         <h2 className="text-left text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-navy leading-tight">
                             Have a manuscript? <br /> We'd like to read it.
@@ -171,14 +171,14 @@ export const Hero = () => {
                             a conversation about bringing your book to print.
                         </p>
 
-                        <div className="mt-6 flex gap-1 text-gold-slate flex-wrap md:gap-2 text-xs">
-                            <span className="bg-cream border border-gold-slate px-2 md:py-1 rounded-full">
+                        <div className="mt-6 flex gap-1 text-brown flex-wrap md:gap-2 text-xs">
+                            <span className="bg-cream border border-brown px-2 md:py-1 rounded-full">
                                 CLEAR SUBMISSION PROCESS
                             </span>
-                            <span className="bg-cream border border-gold-slate px-2 md:py-1 rounded-full">
+                            <span className="bg-cream border border-brown px-2 md:py-1 rounded-full">
                                 EDITORIAL GUIDANCE
                             </span>
-                            <span className="bg-cream border border-gold-slate px-2 md:py-1 rounded-full">
+                            <span className="bg-cream border border-brown px-2 md:py-1 rounded-full">
                                 OPEN TO NEW VOICES
                             </span>
                         </div>
@@ -203,27 +203,27 @@ export const Hero = () => {
                         <article className="w-full max-w-md">
                             <div className="h-full bg-navy p-6 md:p-12 rounded-lg shadow-sm hover:shadow-lg">
                                 <div className="flex items-center gap-3 mb-4">
-                                    <span className="block w-7 h-0.5 bg-gold shrink-0"></span>
-                                    <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold">HOW IT WORKS</span>
+                                    <span className="block w-7 h-0.5 bg-accent shrink-0"></span>
+                                    <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-accent">HOW IT WORKS</span>
                                 </div>
                                 <div className="text-white grid gap-6 grid-cols-2">
                                     <div className="text-left">
-                                        <span className="block text-gold font-mono">01</span>
+                                        <span className="block text-accent font-mono">01</span>
                                         <h3 className="text-base sm:text-lg xl:text-xl font-semibold font-serif">Prepare</h3>
                                         <p className="text-sm text-white/90">Polish your manuscript and a short synopsis.</p>
                                     </div>
                                     <div className="text-left">
-                                        <span className="block text-gold font-mono">02</span>
+                                        <span className="block text-accent font-mono">02</span>
                                         <h3 className="text-base sm:text-lg xl:text-xl font-semibold font-serif">Submit</h3>
                                         <p className="text-sm text-white/90">Send your manuscript to our <br className="hidden md:block" /> editorial team.</p>
                                     </div>
                                     <div className="text-left">
-                                        <span className="block text-gold font-mono">03</span>
+                                        <span className="block text-accent font-mono">03</span>
                                         <h3 className="text-base sm:text-lg xl:text-xl font-semibold font-serif">Review</h3>
                                         <p className="text-sm text-white/90">Our editors will review your submission.</p>
                                     </div>
                                     <div className="text-left">
-                                        <span className="block text-gold font-mono">04</span>
+                                        <span className="block text-accent font-mono">04</span>
                                         <h3 className="text-base sm:text-lg xl:text-xl font-semibold font-serif">Publish</h3>
                                         <p className="text-sm text-white/90">If accepted, we will work with you to publish your book.</p>
                                     </div>
@@ -235,22 +235,19 @@ export const Hero = () => {
                 </div>
             </section>
 
-
-
             <section className="py-12 md:py-18  bg-navy  text-white">
                 <div className="container items-center md:gap-x-32 grid md:grid-cols-2 mx-auto px-6 max-w-7xl lg:px-12 ">
                     <section>
-
                         <div className="flex items-center gap-3 mb-4">
-                            <span className="block w-7 h-0.5 bg-gold shrink-0"></span>
-                            <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold">FOR SCHOOLS & INSTITUTIONS</span>
+                            <span className="block w-7 h-0.5 bg-accent shrink-0"></span>
+                            <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-accent">FOR SCHOOLS & INSTITUTIONS</span>
                         </div>
                         <h2 className="text-left text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-white leading-tight">
                             Supporting education across Nigeria.
                         </h2>
                         <p className=" font-sans text-base xl:text-lg text-white">
-                            We work with schools and institutions on curriculum supply, educational materials, and bulk orders. Tell us what you need and our team will respond.                        </p>
-
+                            We work with schools and institutions on curriculum supply, educational materials, and bulk orders. Tell us what you need and our team will respond.
+                         </p>
                         <motion.div variants={fadeUp} className=" mt-3 space-y-3 space-x-3">
                             <Link to="/contact" className="inline-block border group border-line-light bg-navy  text-white px-6 py-3 rounded-md hover:bg-navy-3 transition-colors text-sm sm:text-base duration-300">
                                 Make an enquiry
@@ -262,12 +259,12 @@ export const Hero = () => {
 
                     <aside className="order-first md:order-first">
                         <article>
-                            <div className="text-gold-2 flex gap-4 md:gap-6 md:grid-cols-3 flex-wrap">
+                            <div className="text-accent-2 flex gap-4 md:gap-6 md:grid-cols-3 flex-wrap">
                                 <div>
                                     <h3 className="text-left text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif">
                                         Schools
                                     </h3>
-                                    <p className="text-gold-soft text-sm sm:text-base">
+                                    <p className="text-accent-soft text-sm sm:text-base">
                                         Curriculum & supply
                                     </p>
                                 </div>
@@ -275,7 +272,7 @@ export const Hero = () => {
                                     <h3 className="text-left text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif">
                                         Institutions
                                     </h3>
-                                    <p className="text-gold-soft text-sm sm:text-base">
+                                    <p className="text-accent-soft text-sm sm:text-base">
                                         Educational materials/partnerships
                                     </p>
                                 </div>
@@ -283,14 +280,12 @@ export const Hero = () => {
                                     <h3 className="text-left text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif">
                                         Bulk
                                     </h3>
-                                    <p className="text-gold-soft text-sm sm:text-base">
+                                    <p className="text-accent-soft text-sm sm:text-base">
                                         Orders & distribution
                                     </p>
                                 </div>
                             </div>
-
-                            <div className="h-3 mt-6 mb-6 w-full opacity-70 bg-[radial-gradient(circle,var(--color-gold-2)_2px,transparent_2px)] bg-size-[25px] bg-repeat-x" />
-
+                            <div className="h-3 mt-6 mb-6 w-full opacity-70 bg-[radial-gradient(circle,var(--color-accent-2)_2px,transparent_2px)] bg-size-[25px] bg-repeat-x" />
                         </article>
                     </aside>
                 </div>
@@ -299,12 +294,12 @@ export const Hero = () => {
             <section className="py-16 bg-cream-2">
                 <div className="container mx-auto px-6 max-w-7xl lg:px-12">
                     <div className="flex items-center gap-3 mb-4">
-                        <span className="block w-7 h-0.5 bg-gold-slate shrink-0"></span>
-                        <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold-slate uppercase">get in touch</span>
+                        <span className="block w-7 h-0.5 bg-brown shrink-0"></span>
+                        <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-brown uppercase">get in touch</span>
                     </div>
                     <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-navy">Contact Kesbryan</h2>
 
-                    <Link to="/contact" className="mt-4 inline-flex items-center gap-2 text-gold-slate font-mono text-sm duration-300 hover:text-gold-2 transition-colors">
+                    <Link to="/contact" className="mt-4 inline-flex items-center gap-2 text-brown font-mono text-sm duration-300 hover:text-accent-2 transition-colors">
                         Contact
                         <ArrowRight size={16} />
                     </Link>

@@ -45,19 +45,19 @@ export const About = () => {
                 />
                 <motion.div className="container items-center mx-auto px-6 max-w-7xl lg:px-12">
                     <motion.section variants={stagger} initial="initial" animate="animate">
-                        <div className="flex w-full gap-2 text-gold-soft group font-mono text-[10px] mb-4 md:mb-7">
+                        <div className="flex w-full gap-2 text-accent-soft group font-mono text-[10px] mb-4 md:mb-7">
                             <a href="/" className="">
-                                <span className="group-hover:text-gold">HOME</span>
+                                <span className="group-hover:text-accent">HOME</span>
                             </a>
-                            <span className="text-gold-soft/70">/</span>
-                            <span className="text-gold">ABOUT</span>
+                            <span className="text-accent-soft/70">/</span>
+                            <span className="text-accent">ABOUT</span>
                         </div>
 
                         <motion.div
                             variants={fadeUp}
                             className="flex items-center text-left justify-start gap-3 mb-4">
-                            <span className="block w-7 h-0.5 bg-gold"></span>
-                            <span className=" text-xs font-mono text-gold">WHO WE ARE</span>
+                            <span className="block w-7 h-0.5 bg-accent"></span>
+                            <span className=" text-xs font-mono text-accent">WHO WE ARE</span>
                         </motion.div>
                         <motion.h3
                             variants={fadeUp}
@@ -67,7 +67,7 @@ export const About = () => {
                         </motion.h3>
                         <motion.p
                             variants={fadeUp}
-                            className="mt-4 text-base xl:text-lg text-gold-soft max-w-2xl"
+                            className="mt-4 text-base xl:text-lg text-white max-w-2xl"
                         >
                             Kesbryan Limited is a printing & publishing firm in Benin City, Edo State, Nigeria. The company develops
                             and distributes high‑quality books and produces print work for businesses, schools, and events,
@@ -84,8 +84,8 @@ export const About = () => {
             <section className="py-16 bg-cream">
                 <div className="container mx-auto px-6 max-w-7xl lg:px-12 text-center">
                     <div className="flex items-center justify-center gap-3 mb-4">
-                        <span className="block w-7 h-0.5 bg-gold"></span>
-                        <span className=" text-xs font-mono text-gold">OUR VALUES</span>
+                        <span className="block w-7 h-0.5 bg-accent-2"></span>
+                        <span className=" text-xs font-mono text-accent-2">OUR VALUES</span>
                     </div>
                     <h3 className="text-3xl font-semibold font-serif text-navy md:text-5xl">What we stand for</h3>
                     <p className=" text-base xl:text-lg max-w-4xl mx-auto text-wrap text-navy-3">
@@ -110,11 +110,11 @@ export const About = () => {
                 <div className="container mx-auto grid grid-cols-2 px-6 max-w-7xl lg:px-12 items-center text-left justify-start">
                     <section className="col-span-2 md:col-span-1">
                         <div className="flex  items-center gap-3 mb-4">
-                            <span className="block w-7 h-0.5 bg-gold"></span>
-                            <span className=" text-xs font-mono text-gold">AT A GLANCE</span>
+                            <span className="block w-7 h-0.5 bg-accent"></span>
+                            <span className=" text-xs font-mono text-accent">AT A GLANCE</span>
                         </div>
                         <h3 className="text-3xl font-semibold font-serif text-white md:text-5xl">Kesbryan Limited</h3>
-                        <p className=" text-sm md:text-lg text-wrap text-gold-soft">
+                        <p className=" text-sm md:text-lg text-wrap text-accent-soft">
                             A snapshot of the company.
                         </p>
 
@@ -134,7 +134,7 @@ export const About = () => {
                                         key={title}
                                         className="grid grid-cols-2 items-center py-4"
                                     >
-                                        <dt className="uppercase text-xs tracking-[0.2em] text-gold">
+                                        <dt className="uppercase text-xs tracking-[0.2em] text-accent">
                                             {title}
                                         </dt>
 

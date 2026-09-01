@@ -43,20 +43,20 @@ export const Books = () => {
                 />
                 <motion.div className="relative z-10 container items-center md:gap-x-32 mx-auto px-6 max-w-7xl lg:px-12">
                     <motion.section variants={stagger}>
-                        <div className="flex w-full gap-2 text-gold-soft group font-mono text-[10px] mb-4 md:mb-7">
+                        <div className="flex w-full gap-2 text-accent-soft group font-mono text-[10px] mb-4 md:mb-7">
                             <a href="/" className="">
-                                <span className="group-hover:text-gold">HOME</span>
+                                <span className="group-hover:text-accent">HOME</span>
                             </a>
-                            <span className="text-gold-soft/70">/</span>
-                            <span className="text-gold">BOOKS</span>
+                            <span className="text-accent-soft/70">/</span>
+                            <span className="text-accent">BOOKS</span>
                         </div>
 
                         <motion.div variants={fadeUp} className="flex items-center text-left justify-start gap-3 mb-4">
-                            <span className="block w-7 h-0.5 bg-gold"></span>
-                            <span className=" text-xs font-mono text-gold uppercase mb-">the catalogue</span>
+                            <span className="block w-7 h-0.5 bg-accent"></span>
+                            <span className=" text-xs font-mono text-accent uppercase mb-">the catalogue</span>
                         </motion.div>
                         <motion.h3 variants={fadeUp} className="text-3xl font-semibold font-serif text-white md:text-5xl">Our Books</motion.h3>
-                        <motion.p variants={fadeUp} className=" text-base xl:text-lg text-gold-soft">
+                        <motion.p variants={fadeUp} className=" text-base xl:text-lg text-accent-soft">
                             Explore our collection of published works across various genres and categories.
 
                         </motion.p>
@@ -71,7 +71,7 @@ export const Books = () => {
                     transition={{ duration: 0.55, ease: 'easeOut', delay: 0.15 }}
 
                     className="container mx-auto px-6 max-w-7xl lg:px-12 text-left items-center ">
-                    <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div className="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-8">
                         {BookTitles.map((title, index) => (
                             <Titles key={index} title={title.title} description={title.description} author={title.author} image={title.image} />
                         ))}
@@ -84,7 +84,7 @@ export const Books = () => {
             <section className="py-16 bg-navy">
                 <div className="container mx-auto px-6 max-w-7xl lg:px-12 text-center items-center ">
                     <h3 className="text-3xl font-semibold font-serif text-white md:text-5xl">Want your book published?</h3>
-                    <p className=" text-sm md:text-lg text-gold-soft mt-2">
+                    <p className=" text-sm md:text-lg text-white mt-2">
                         We're always reading new manuscripts from Nigerian and international authors.</p>
 
 

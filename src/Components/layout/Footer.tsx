@@ -18,8 +18,8 @@ export const Footer = () => {
               A book publishing company in Benin City, Edo State, producing titles that inform, educate, and inspire.
             </p>
             <div className="mt-4 flex items-center gap-3">
-              <span className="block h-0.5 w-6 shrink-0 bg-gold-slate" />
-              <span className="font-mono text-xs tracking-widest text-gold-slate">EST. BENIN CITY</span>
+              <span className="block h-0.5 w-6 shrink-0 bg-brown" />
+              <span className="font-mono text-xs tracking-widest text-brown">EST. BENIN CITY</span>
             </div>
           </div>
 
@@ -45,18 +45,18 @@ export const Footer = () => {
             <h2 className={heading}>Contact</h2>
             <ul className="flex flex-col gap-3 text-sm font-extralight text-muted">
               <li className="flex items-start gap-2">
-                <MapPin size={15} className="mt-1 shrink-0 text-gold-slate" />
+                <MapPin size={15} className="mt-1 shrink-0 text-brown" />
                 <span className="min-w-0">Benin City, Edo State, Nigeria</span>
               </li>
               <li>
                 <a href="mailto:kessbryan2007@gmail.com" className={`flex items-start gap-2 ${navLink}`}>
-                  <Mail size={15} className="mt-1 shrink-0 text-gold-slate" />
+                  <Mail size={15} className="mt-1 shrink-0 text-brown" />
                   <span className="min-w-0 wrap-break-word">kessbryan2007@gmail.com</span>
                 </a>
               </li>
               <li>
                 <a href="tel:+2348052484411" className={`flex items-start gap-2 ${navLink}`}>
-                  <PhoneCall size={15} className="mt-1 shrink-0 text-gold-slate" />
+                  <PhoneCall size={15} className="mt-1 shrink-0 text-brown" />
                   <span className="min-w-0">+234 805 248 4411</span>
                 </a>
               </li>

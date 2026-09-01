@@ -5,22 +5,22 @@ export const ContactBoxes = () => {
             <div className="container grid mt-6 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 md:gap-8 gap-3 mx-auto mb-12 grid-cols-1 px-6 text-left max-w-7xl lg:px-12">
                 <div className="p-6 bg-white rounded-lg  w-full h-full flex flex-col wrap-break-word">
 
-                    <MapPin size={30} className="text-gold mb-3" />
+                    <MapPin size={30} className="text-navy-3 mb-3" />
                     <h6 className="text-lg font-serif font-bold text-navy-3">Location</h6>
                     <p className="text-navy/80 whitespace-normal wrap-break-word">11B , Nekpenekpen street</p>
                 </div>
                  <div className="p-6 bg-white rounded-lg  w-full h-full flex flex-col wrap-break-word">
-                    <Mail size={30} className="text-gold mb-3" />
+                    <Mail size={30} className="text-navy-3 mb-3" />
                     <h6 className="text-lg font-serif font-bold text-navy-3">Email</h6>
                     <p className="text-navy/80 whitespace-normal wrap-break-word">kessbryan2007@gmail.com</p>
                 </div>
                  <div className="p-6 bg-white rounded-lg  w-full h-full flex flex-col wrap-break-word">
-                    <PhoneCall size={30} className="text-gold mb-3" />
+                    <PhoneCall size={30} className="text-navy-3 mb-3" />
                     <h6 className="text-lg font-serif font-bold text-navy-3 ">Phone</h6>
                     <p className="text-navy/80 whitespace-normal wrap-break-word">+234 805 248 4411</p>
                 </div>
                  <div className="p-6 bg-white rounded-lg  w-full h-full flex flex-col wrap-break-word">
-                    <Clock size={30} className="text-gold mb-3" />
+                    <Clock size={30} className="text-navy-3 mb-3" />
                     <h6 className="text-lg font-serif font-bold text-navy-3">Office Hours</h6>
                     <p className="text-navy/80 whitespace-normal wrap-break-word">Monday - Friday: 9AM - 5PM</p>
                 </div>

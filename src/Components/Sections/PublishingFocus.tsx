@@ -49,8 +49,8 @@ export const PublishingFocus = () => {
                         className="text-left"
                     >
                         <motion.div variants={fadeUp} className="flex items-center gap-3 mb-4">
-                            <span className="block w-7 h-0.5 bg-gold shrink-0"></span>
-                            <span className="text-xs font-mono text-gold">WHAT WE PUBLISH</span>
+                            <span className="block w-7 h-0.5 bg-accent-2 shrink-0"></span>
+                            <span className="text-xs font-mono text-accent-2">WHAT WE PUBLISH</span>
                         </motion.div>
 
                         <motion.h3 variants={fadeUp} className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-navy">
@@ -83,7 +83,7 @@ export const PublishingFocus = () => {
                             </Link>
                             <Link
                                 to="/submission"
-                                className="inline-flex duration-300 items-center gap-2 text-gold font-mono text-sm hover:text-gold-2 transition-colors"
+                                className="inline-flex duration-300 items-center gap-2 text-accent-2 font-mono text-sm hover:text-accent-2 transition-colors"
                             >
                                 Have another idea? Submit it
                                 <ArrowRight size={16} />

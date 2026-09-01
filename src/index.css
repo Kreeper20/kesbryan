@@ -2,58 +2,66 @@
 @import "tailwindcss";
 
 @theme {
-   --color-paper: #faf6ee;
-  --color-cream: #f3ece0;
-  --color-cream-2: #ece1cf;
-  --color-white: #fffdf8;
+  /* Surfaces */
+  --color-paper: #f7f6f2;
+  --color-cream: #ecebe4;
+  --color-cream-2: #e0dfd6;
+  --color-white: #fffefb;
 
+  /* Brand */
   --color-navy: #14283f;
   --color-navy-2: #0e1d30;
   --color-navy-3: #1f3a59;
+  --color-accent: #6cc2d1;
+  --color-accent-2: #17788c;
+  --color-accent-soft: #cfe5ea;
+  /* aliases retained so existing markup keeps working */
+  --color-gold: var(--color-accent);
+  --color-gold-2: var(--color-accent-2);
+  --color-gold-soft: var(--color-accent-soft);
 
-  --color-gold: #B28737;
-  --color-gold-2: #c79f53;
-  --color-gold-soft: #e7d4a8;
-  --color-gold-slate: #886422;
-
-  --color-brown: #6b5135;
+  /* Secondary tones */
+  --color-brown: #5a4a3c;
   --color-burgundy: #6c2c33;
-  --color-green: #294a32;
+  --color-green: #1f6b4f;
 
-  --color-ink: #211f1a;
-  --color-ink-2: #3c372f;
-  --color-muted: #6b6153;
-  --color-muted-2: #9a9080;
+  /* Ink */
+  --color-ink: #17201f;
+  --color-ink-2: #333c3f;
+  --color-muted: #66727a;
+  --color-muted-2: #93a0a6;
 
-  --color-line: rgb(20 40 63 / 14%);
-  --color-line-soft: rgb(20 40 63 / 8%);
-  --color-line-light: rgb(247 243 234 / 18%);
+  /* Lines */
+  --color-line: rgba(20, 40, 63, 0.14);
+  --color-line-soft: rgba(20, 40, 63, 0.08);
+  --color-line-light: rgba(230, 240, 243, 0.18);
 
-  --font-serif: "Newsreader", Georgia, serif;
-  --font-sans: "Public Sans", sans-serif;
-  --font-mono: "IBM Plex Mono", monospace;
+  /* Type */
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Public Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
 
+  /* Layout */
   --spacing-container: 1240px;
   --spacing-container-narrow: 880px;
-  --radius-sm: 4px;
+  --radius: 4px;
   --radius-lg: 8px;
+  --shadow-sm: 0 1px 2px rgba(20, 40, 63, 0.06), 0 2px 8px rgba(20, 40, 63, 0.05);
+  --shadow-md: 0 6px 20px rgba(20, 40, 63, 0.10), 0 2px 6px rgba(20, 40, 63, 0.06);
+  --shadow-cover: 0 18px 40px -18px rgba(14, 29, 48, 0.55), 0 2px 6px rgba(14, 29, 48, 0.12);
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-default: cubic-bezier(.22, .61, .36, 1);
 
-  --shadow-sm: 0 1px 2px rgb(20 40 63 / .06), 0 2px 8px rgb(20 40 63 / .05);
-  --shadow-md: 0 6px 20px rgb(20 40 63 / .10), 0 2px 6px rgb(20 40 63 / .06);
-  --shadow-cover: 0 18px 40px -18px rgb(14 29 48 / .55), 0 2px 6px rgb(14 29 48 / .12);
-
-  --ease-default: cubic-bezier(.22,.61,.36,1);
-
-   --motif: linear-gradient(45deg, rgba(199,159,83,0.10) 25%, transparent 25%, transparent 75%, rgba(199,159,83,0.10) 75%),
-           linear-gradient(-45deg, rgba(199,159,83,0.10) 25%, transparent 25%, transparent 75%, rgba(199,159,83,0.10) 75%);
-  --stripe: repeating-linear-gradient(45deg, rgba(20,40,63,0.05), rgba(20,40,63,0.05) 1px, transparent 1px, transparent 10px);
+  --motif: linear-gradient(45deg, rgba(199, 159, 83, 0.10) 25%, transparent 25%, transparent 75%, rgba(199, 159, 83, 0.10) 75%),
+    linear-gradient(-45deg, rgba(199, 159, 83, 0.10) 25%, transparent 25%, transparent 75%, rgba(199, 159, 83, 0.10) 75%);
+  --stripe: repeating-linear-gradient(45deg, rgba(20, 40, 63, 0.05), rgba(20, 40, 63, 0.05) 1px, transparent 1px, transparent 10px);
   --motif-rule: radial-gradient(circle at 12px 8px, var(--gold) 1.5px, transparent 2px);
+
 
 }
 
 
 @layer base {
-  *, *::before, *::after { box-sizing: border-box; }
   body {
     margin: 0;
     font-family: var(--font-sans);
@@ -71,12 +79,21 @@ button {
   cursor: pointer;
   transition: all .2s var(--ease-default);
 }
-.hero { position: relative; background: var(--navy); color: var(--paper); overflow: hidden; }
+
+.hero {
+  position: relative;
+  background: var(--navy);
+  color: var(--paper);
+  overflow: hidden;
+}
+
 .hero__pattern {
-  position: absolute; inset: 0; opacity: 0.5; z-index: 0;
+  position: absolute;
+  inset: 0;
+  opacity: 0.5;
+  z-index: 0;
   background-image: var(--motif);
   background-size: 46px 46px;
   -webkit-mask-image: radial-gradient(120% 90% at 78% 18%, #000 0%, transparent 62%);
   mask-image: radial-gradient(120% 90% at 78% 18%, #000 0%, transparent 62%);
 }
-

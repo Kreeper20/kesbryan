@@ -29,8 +29,8 @@ export const PrintingFocus = ({
                         variants={{ animate: { transition: { staggerChildren: 0.1 } } }}
                         className="text-left">
                         <motion.div variants={fadeUp} className="flex items-center justify-left gap-3 mb-4">
-                            <span className="block w-7 h-0.5 bg-gold shrink-0"></span>
-                            <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-gold">WHAT WE DO</span>
+                            <span className="block w-7 h-0.5 bg-accent shrink-0"></span>
+                            <span className="text-[11px] sm:text-xs xl:text-sm font-mono text-accent">WHAT WE DO</span>
                         </motion.div>
                         <motion.h2 variants={fadeUp} className=" text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold font-serif text-white">We print.
                          We publish.

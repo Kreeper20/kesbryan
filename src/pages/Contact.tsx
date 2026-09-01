@@ -79,22 +79,22 @@ export const Contact = () => {
                 />
                 <div className="relative z-10 container items-center md:gap-x-32 mx-auto px-6 max-w-7xl lg:px-12">
                     <motion.section>
-                        <div className="flex w-full gap-2 text-gold-soft group font-mono text-[10px] mb-4 md:mb-7">
+                        <div className="flex w-full gap-2 text-accent-soft group font-mono text-[10px] mb-4 md:mb-7">
                             <a href="/" className="">
-                                <span className="group-hover:text-gold">HOME</span>
+                                <span className="group-hover:text-accent">HOME</span>
                             </a>
-                            <span className="text-gold-soft/70">/</span>
-                            <span className="text-gold">CONTACT</span>
+                            <span className="text-accent-soft/70">/</span>
+                            <span className="text-accent">CONTACT</span>
                         </div>
 
                         <motion.div variants={fadeUp} className="flex items-center text-left justify-start gap-3 mb-4">
-                            <span className="block w-7 h-0.5 bg-gold"></span>
-                            <span className=" text-xs font-mono text-gold uppercase">get in touch</span>
+                            <span className="block w-7 h-0.5 bg-accent"></span>
+                            <span className=" text-xs font-mono text-accent uppercase">get in touch</span>
                         </motion.div>
                         <motion.h3 className="text-3xl font-semibold font-serif text-white md:text-5xl" variants={fadeUp}>
                             Contact us
                         </motion.h3>
-                        <motion.p className=" text-base xl:text-lg text-gold-soft max-w-2xl" variants={fadeUp}>
+                        <motion.p className=" text-base xl:text-lg text-white max-w-2xl" variants={fadeUp}>
                             Whether you're an author looking to publish, a business needing custom print, a school or institution in need of educational materials, or a reader who loves great books, we’d love to hear from you.
                         </motion.p>
                     </motion.section>
@@ -117,8 +117,8 @@ export const Contact = () => {
                     className="container grid lg:grid-cols-2 grid-cols-1 gap-8 mx-auto px-6 max-w-7xl lg:px-12 text-left">
                     <motion.section>
                         <div className="flex items-center gap-3 mb-2">
-                            <span className="block w-7 h-0.5 bg-gold"></span>
-                            <span className=" text-xs uppercase font-mono text-gold">send a message</span>
+                            <span className="block w-7 h-0.5 bg-accent-2"></span>
+                            <span className=" text-xs uppercase font-mono text-accent-2">send a message</span>
                         </div>
                         <motion.h3 variants={fadeUp}
                             className="text-3xl font-semibold font-serif text-navy md:text-4xl">
@@ -158,7 +158,7 @@ export const Contact = () => {
                                         required
 
                                         placeholder="Your name"
-                                        className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-gold transition" />
+                                        className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-accent transition" />
                                 </div>
 
                                 <div className="flex flex-col gap-1.5">
@@ -173,13 +173,13 @@ export const Contact = () => {
                                         autoCapitalize="none"
                                         required
                                         placeholder="you@email.com"
-                                        className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-gold transition" />
+                                        className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-accent transition" />
                                 </div>
 
                                 <div className="flex flex-col gap-1.5">
                                     <label className="font-semibold text-ink">
                                         Organisation
-                                        <span className="text-xs font-normal text-gold">— Optional</span>
+                                        <span className="text-xs font-normal text-accent">— Optional</span>
                                     </label>
 
                                     <input
@@ -188,7 +188,7 @@ export const Contact = () => {
                                         autoComplete="organisation"
                                         autoCapitalize="words"
                                         placeholder="School, Company, or Organisation"
-                                        className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-gold transition"
+                                        className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-accent transition"
                                     />
                                 </div>
 
@@ -198,7 +198,7 @@ export const Contact = () => {
                                         name="inquiry"
                                         defaultValue=""
                                         required
-                                        className="border border-line rounded-md h-11 px-3 text-ink focus:outline-none focus:ring-2 focus:ring-gold  cursor-pointer transition">
+                                        className="border border-line rounded-md h-11 px-3 text-ink focus:outline-none focus:ring-2 focus:ring-accent  cursor-pointer transition">
                                         <option value="" disabled hidden>Select a category</option>
                                         <option value="manuscript">Author / Manuscript</option>
                                         <option value="printing / print order">Printing / Print Order</option>
@@ -217,7 +217,7 @@ export const Contact = () => {
                                         autoCapitalize="words"
                                         required
                                         placeholder="How can we help?"
-                                        className="border border-line rounded-md p-3 required text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-gold resize-none transition" />
+                                        className="border border-line rounded-md p-3 required text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-accent resize-none transition" />
                                 </div>
 
 

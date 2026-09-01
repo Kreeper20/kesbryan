@@ -20,7 +20,7 @@ export const Header = () => {
                 <Mobilenav/>
                 <Link
                     to="/submission"
-                    className="hidden lg:inline-block bg-gold text-white font-semibold px-6 py-2 rounded-md whitespace-nowrap hover:bg-gold/90 transition-colors shrink-0"
+                    className="hidden lg:inline-block bg-navy text-white font-semibold px-6 py-2 rounded-md whitespace-nowrap hover:bg-accent-2/90 transition-colors duration-300 shrink-0"
                 >
                     Submit a Manuscript
                 </Link>

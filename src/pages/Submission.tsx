@@ -86,20 +86,20 @@ export const Submission = () => {
 
                         variants={stagger}
                     >
-                        <div className="flex w-full gap-2 text-gold-soft group font-mono text-[10px] mb-4 md:mb-7">
+                        <div className="flex w-full gap-2 text-accent-soft group font-mono text-[10px] mb-4 md:mb-7">
                             <a href="/" className="">
-                                <span className="group-hover:text-gold">HOME</span>
+                                <span className="group-hover:text-accent">HOME</span>
                             </a>
-                            <span className="text-gold-soft/70">/</span>
-                            <span className="text-gold">SUBMISSION</span>
+                            <span className="text-accent-soft/70">/</span>
+                            <span className="text-accent">SUBMISSION</span>
                         </div>
 
                         <motion.div variants={fadeUp} className="flex items-center text-left justify-start gap-3 mb-4">
-                            <span className="block w-7 h-0.5 bg-gold"></span>
-                            <span className=" text-xs font-mono text-gold uppercase mb-">for authors</span>
+                            <span className="block w-7 h-0.5 bg-accent"></span>
+                            <span className=" text-xs font-mono text-accent uppercase mb-">for authors</span>
                         </motion.div>
                         <motion.h3 variants={fadeUp} className="text-3xl font-semibold font-serif text-white md:text-5xl">Submit a manuscript</motion.h3>
-                        <motion.p variants={fadeUp} className=" text-base xl:text-lg max-w-2xl text-gold-soft">
+                        <motion.p variants={fadeUp} className=" text-base xl:text-lg max-w-2xl text-white">
                             We welcome manuscripts from new and established authors across every category we publish. Read the guidelines, then send us your work.
                         </motion.p>
                     </motion.section>
@@ -114,8 +114,8 @@ export const Submission = () => {
                     className="container grid lg:grid-cols-2 grid-cols-1 gap-8 mx-auto px-6 max-w-7xl lg:px-12 text-left ">
                     <section>
                         <div className="flex items-center gap-3 mb-2">
-                            <span className="block w-7 h-0.5 bg-gold"></span>
-                            <span className=" text-xs uppercase font-mono text-gold">BEFORE YOU SUBMIT</span>
+                            <span className="block w-7 h-0.5 bg-accent-2"></span>
+                            <span className=" text-xs uppercase font-mono text-accent-2">BEFORE YOU SUBMIT</span>
                         </div>
                         <h3 className="text-3xl font-semibold font-serif text-navy md:text-4xl">Submission guidelines</h3>
                         <p className=" text-base xl:text-lg text-navy">
@@ -132,7 +132,7 @@ export const Submission = () => {
                                         [0o4, "Contact Information", "Include your full name, email address, and phone number so we can reach you regarding your submission."],
                                     ].map(([num, title, description]) => (
                                         <div key={num} className="flex flex-col gap-2 py-4">
-                                            <dt className="text-sm font-mono text-gold">{title}</dt>
+                                            <dt className="text-sm font-mono text-accent-2">{title}</dt>
                                             <dd className="mt-1 text-sm text-navy">{description}</dd>
                                         </div>
                                     ))}
@@ -167,7 +167,7 @@ export const Submission = () => {
                                         autoComplete="username"
                                         autoCapitalize="words"
                                         placeholder="Your name"
-                                        className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-gold transition" />
+                                        className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-accent transition" />
                                 </div>
 
                                 <div className="flex flex-col gap-1.5">
@@ -182,7 +182,7 @@ export const Submission = () => {
                                         autoComplete="email"
                                         autoCapitalize="none"
                                         placeholder="you@email.com"
-                                        className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-gold transition" />
+                                        className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-accent transition" />
                                 </div>
 
                                 <div className="flex flex-col gap-1.5">
@@ -192,7 +192,7 @@ export const Submission = () => {
                                         type="text"
                                         required
                                         placeholder="Working title"
-                                        className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-gold transition"
+                                        className="border border-line rounded-md h-11 px-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-accent transition"
                                     />
                                 </div>
 
@@ -202,7 +202,7 @@ export const Submission = () => {
                                         name="category"
                                         required
                                         defaultValue=""
-                                        className="border border-line rounded-md h-11 px-3 text-ink focus:outline-none focus:ring-2 focus:ring-gold  cursor-pointer transition">
+                                        className="border border-line rounded-md h-11 px-3 text-ink focus:outline-none focus:ring-2 focus:ring-accent  cursor-pointer transition">
                                         <option value="" disabled hidden>Select a category</option>
                                         <option value="Educational">Educational</option>
                                         <option value="Children's">Children's</option>
@@ -218,7 +218,7 @@ export const Submission = () => {
                                 <div className="col-span-1 md:col-span-2 flex flex-col gap-1.5">
                                     <label className="font-semibold text-ink">
                                         Synopsis <span className="text-burgundy">*</span>
-                                        <span className="text-xs font-normal text-gold">— a short summary of your book</span>
+                                        <span className="text-xs font-normal text-accent">— a short summary of your book</span>
                                     </label>
                                     <textarea
                                         name="synopsis"
@@ -226,19 +226,19 @@ export const Submission = () => {
                                         rows={4}
                                         required
                                         placeholder="What is the book about?"
-                                        className="border border-line rounded-md p-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-gold resize-none transition" />
+                                        className="border border-line rounded-md p-3 text-ink placeholder:text-muted-2 focus:outline-none focus:ring-2 focus:ring-accent resize-none transition" />
                                 </div>
                                 <div className="col-span-1 md:col-span-2 flex flex-col gap-1.5">
                                     <label htmlFor="file-upload" className="font-semibold text-ink">
                                         Manuscript File <span className="text-burgundy">*</span>
-                                        <span className="text-xs font-normal text-gold"> — PDF, DOC, or DOCX</span>
+                                        <span className="text-xs font-normal text-accent"> — PDF, DOC, or DOCX</span>
                                     </label>
                                     <label htmlFor="file-upload" className="relative cursor-pointer bg-white border border-line rounded-md h-11 px-3 flex items-center text-muted-2 focus-within:ring-2 focus-within:ring-gold transition">
                                         <span className="block truncate">
                                             {fileName || "Select your manuscript file"}
                                         </span>
                                         <input id="file-upload" name="file" type="file" className="sr-only" onChange={handleFileChange} required accept=".pdf,.doc,.docx" />
-                                        <span className="absolute inset-y-0 right-0 flex items-center pr-3 text-sm font-medium text-navy hover:text-gold">
+                                        <span className="absolute inset-y-0 right-0 flex items-center pr-3 text-sm font-medium text-navy hover:text-accent">
                                             Browse
                                         </span>
                                     </label>
